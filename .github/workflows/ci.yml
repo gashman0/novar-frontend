@@ -1,4 +1,4 @@
-name: Avend Frontend CI
+name: Novar Frontend CI
 
 on:
   push:
