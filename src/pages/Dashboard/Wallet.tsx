@@ -140,11 +140,11 @@ const Wallet = () => {
       </div>
 
       {/* Total balance */}
-      <div className="relative overflow-hidden rounded-2xl border border-white/10 bg-gradient-to-br from-[#242932] to-[#191d24] p-7">
-        <div className="absolute -right-12 -top-20 h-64 w-64 rounded-full bg-[#9B0F06]/10 blur-3xl" />
+      <div className="relative overflow-hidden rounded-2xl border border-[#EED9B9]/20 bg-gradient-to-br from-[#351418] to-[#1C0B0E] p-7">
+        <div className="absolute -right-12 -top-20 h-64 w-64 rounded-full bg-[#D53E0F]/20 blur-3xl" />
 
         <div className="relative">
-          <div className="flex items-center gap-2 text-sm text-white/55">
+          <div className="flex items-center gap-2 text-sm text-[#EED9B9]/75">
             <WalletIcon size={18} />
             Total Wallet Balance
           </div>
@@ -153,7 +153,7 @@ const Wallet = () => {
             {formatCurrency(wallet?.totalBalanceUSD ?? 0)}
           </h3>
 
-          <p className="mt-2 text-sm text-white/40">
+          <p className="mt-2 text-sm text-[#EED9B9]/55">
             Combined USD value of your available crypto assets
           </p>
 
@@ -170,7 +170,7 @@ const Wallet = () => {
             <button
               type="button"
               onClick={() => navigate("/dashboard/wallet/withdraw")}
-              className="flex items-center gap-2 rounded-lg border border-white/15 px-5 py-2.5 text-sm font-medium text-white/75 transition hover:bg-white/5"
+              className="flex items-center gap-2 rounded-lg border border-[#EED9B9]/25 px-5 py-2.5 text-sm font-medium text-[#EED9B9] transition hover:bg-[#EED9B9]/10"
             >
               <ArrowUpFromLine size={17} />
               Withdraw
@@ -179,7 +179,7 @@ const Wallet = () => {
             <button
               type="button"
               onClick={() => navigate("/dashboard/transactions")}
-              className="flex items-center gap-2 rounded-lg border border-white/15 px-5 py-2.5 text-sm font-medium text-white/75 transition hover:bg-white/5"
+              className="flex items-center gap-2 rounded-lg border border-[#EED9B9]/25 px-5 py-2.5 text-sm font-medium text-[#EED9B9] transition hover:bg-[#EED9B9]/10"
             >
               <ArrowUpFromLine size={17} />
               View Transactions
@@ -202,13 +202,13 @@ const Wallet = () => {
           </span>
         </div>
 
-        <div className="overflow-hidden rounded-xl border border-white/10 bg-[#1B1F27]">
+        <div className="overflow-hidden rounded-xl border border-[#EED9B9]/20 bg-[#291316]">
           {assets.map((asset, index) => (
             <div
               key={asset.symbol}
-              className={`flex flex-col gap-4 px-5 py-5 transition hover:bg-white/[0.02] sm:flex-row sm:items-center sm:justify-between ${
+              className={`flex flex-col gap-4 px-5 py-5 transition hover:bg-[#EED9B9]/[0.06] sm:flex-row sm:items-center sm:justify-between ${
                 index !== assets.length - 1
-                  ? "border-b border-white/10"
+                  ? "border-b border-[#EED9B9]/15"
                   : ""
               }`}
             >
@@ -252,10 +252,10 @@ const Wallet = () => {
           </p>
         </div>
 
-        <div className="overflow-x-auto rounded-xl border border-white/10 bg-[#1B1F27]">
+        <div className="overflow-x-auto rounded-xl border border-[#EED9B9]/20 bg-[#291316]">
           <table className="w-full min-w-[650px] text-left">
             <thead>
-              <tr className="border-b border-white/10 text-xs uppercase tracking-wider text-white/40">
+              <tr className="border-b border-[#EED9B9]/15 text-xs uppercase tracking-wider text-[#EED9B9]/65">
                 <th className="px-5 py-4 font-medium">Reference</th>
                 <th className="px-5 py-4 font-medium">Asset</th>
                 <th className="px-5 py-4 font-medium">Amount</th>
@@ -269,7 +269,7 @@ const Wallet = () => {
                 recentDeposits.map((deposit) => (
                   <tr
                     key={deposit._id}
-                    className="border-b border-white/5 last:border-0"
+                    className="border-b border-[#EED9B9]/10 last:border-0"
                   >
                     <td className="px-5 py-4 text-sm text-white/70">
                       {deposit.transactionId}

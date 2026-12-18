@@ -134,19 +134,19 @@ const Referrals = () => {
           {[1, 2, 3, 4].map((item) => (
             <div
               key={item}
-              className="h-32 animate-pulse rounded-xl border border-white/10 bg-[#1B1F27]"
+              className="h-32 animate-pulse rounded-xl border border-[#EED9B9]/20 bg-[#291316]"
             />
           ))}
         </div>
 
-        <div className="h-48 animate-pulse rounded-xl border border-white/10 bg-[#1B1F27]" />
+        <div className="h-48 animate-pulse rounded-xl border border-[#EED9B9]/20 bg-[#291316]" />
       </div>
     );
   }
 
   if (isError) {
     return (
-      <div className="rounded-xl border border-red-500/20 bg-[#1B1F27] p-8 text-white">
+      <div className="rounded-xl border border-red-500/20 bg-[#291316] p-8 text-white">
         <div className="flex items-center gap-3">
           <CircleAlert className="text-red-400" size={22} />
 
@@ -186,15 +186,15 @@ const Referrals = () => {
       </div>
 
       {/* Referral reward banner */}
-      <div className="relative overflow-hidden rounded-2xl border border-white/10 bg-gradient-to-br from-[#242932] to-[#191d24] p-7 sm:p-8">
-        <div className="absolute -right-10 -top-20 h-64 w-64 rounded-full bg-[#9B0F06]/10 blur-3xl" />
+      <div className="relative overflow-hidden rounded-2xl border border-[#EED9B9]/20 bg-gradient-to-br from-[#351418] to-[#160609] p-7 sm:p-8">
+        <div className="absolute -right-10 -top-20 h-64 w-64 rounded-full bg-[#D53E0F]/20 blur-3xl" />
 
         <div className="relative max-w-2xl">
-          <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-[#9B0F06]/15 text-[#D53E0F]">
+          <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-[#D53E0F]/15 text-[#EED9B9]">
             <Gift size={25} />
           </div>
 
-          <p className="mt-5 text-sm text-white/50">
+          <p className="mt-5 text-sm text-[#EED9B9]/65">
             Fixed reward per successful referral
           </p>
 
@@ -202,7 +202,7 @@ const Referrals = () => {
             80.00 USDT
           </h3>
 
-          <p className="mt-3 max-w-lg text-sm leading-6 text-white/50">
+          <p className="mt-3 max-w-lg text-sm leading-6 text-white/55">
             Share your unique referral link or code. Earn 80 USDT
             whenever someone registers through your referral and
             completes their first approved deposit.
@@ -229,10 +229,10 @@ const Referrals = () => {
             return (
               <div
                 key={stat.label}
-                className="rounded-xl border border-white/10 bg-[#1B1F27] p-5"
+                className="rounded-xl border border-[#EED9B9]/20 bg-[#291316] p-5"
               >
                 <div className="flex items-center justify-between">
-                  <p className="text-sm text-white/45">
+                  <p className="text-sm text-[#EED9B9]/65">
                     {stat.label}
                   </p>
 
@@ -243,7 +243,7 @@ const Referrals = () => {
                   {stat.value}
                 </h3>
 
-                <p className="mt-2 text-xs text-white/35">
+                <p className="mt-2 text-xs text-[#EED9B9]/45">
                   {stat.description}
                 </p>
               </div>
@@ -253,24 +253,24 @@ const Referrals = () => {
       </section>
 
       {/* Referral link */}
-      <section className="rounded-xl border border-white/10 bg-[#1B1F27] p-6">
+      <section className="rounded-xl border border-[#EED9B9]/20 bg-[#291316] p-6">
         <div className="flex items-center gap-3">
-          <div className="flex h-10 w-10 items-center justify-center rounded-lg bg-[#9B0F06]/10 text-[#D53E0F]">
+          <div className="flex h-10 w-10 items-center justify-center rounded-lg bg-[#D53E0F]/10 text-[#EED9B9]">
             <Share2 size={20} />
           </div>
 
           <div>
             <h3 className="font-semibold">Your Referral Link</h3>
 
-            <p className="mt-1 text-xs text-white/40">
+            <p className="mt-1 text-xs text-[#EED9B9]/50">
               Share this link with people you want to invite.
             </p>
           </div>
         </div>
 
         <div className="mt-5 flex flex-col gap-3 sm:flex-row">
-          <div className="flex min-w-0 flex-1 items-center rounded-lg border border-white/10 bg-[#15181E] px-4 py-3">
-            <span className="truncate text-sm text-white/65">
+          <div className="flex min-w-0 flex-1 items-center rounded-lg border border-[#EED9B9]/15 bg-[#160609] px-4 py-3">
+            <span className="truncate text-sm text-[#EED9B9]/75">
               {referralLink || "Referral link unavailable"}
             </span>
           </div>
@@ -289,7 +289,7 @@ const Referrals = () => {
             type="button"
             onClick={handleShare}
             disabled={!referralLink}
-            className="flex items-center justify-center gap-2 rounded-lg border border-white/15 px-5 py-3 text-sm font-medium text-white/75 transition hover:bg-white/5 disabled:cursor-not-allowed disabled:opacity-50"
+            className="flex items-center justify-center gap-2 rounded-lg border border-[#EED9B9]/25 px-5 py-3 text-sm font-medium text-[#EED9B9]/80 transition hover:bg-[#EED9B9]/[0.06] disabled:cursor-not-allowed disabled:opacity-50"
           >
             <Share2 size={17} />
             Share
@@ -297,9 +297,9 @@ const Referrals = () => {
         </div>
 
         <div className="mt-4 flex flex-wrap items-center justify-between gap-3">
-          <p className="text-xs text-white/35">
+          <p className="text-xs text-[#EED9B9]/50">
             Your referral code:{" "}
-            <span className="font-semibold text-white/75">
+            <span className="font-semibold text-[#EED9B9]">
               {referralCode || "Unavailable"}
             </span>
           </p>
@@ -308,7 +308,7 @@ const Referrals = () => {
             type="button"
             onClick={() => handleCopy(referralCode)}
             disabled={!referralCode}
-            className="flex items-center gap-2 text-xs font-medium text-white/55 transition hover:text-white disabled:opacity-40"
+            className="flex items-center gap-2 text-xs font-medium text-[#EED9B9]/60 transition hover:text-[#EED9B9] disabled:opacity-40"
           >
             <Copy size={13} />
             Copy Code
@@ -328,10 +328,10 @@ const Referrals = () => {
           </p>
         </div>
 
-        <div className="overflow-x-auto rounded-xl border border-white/10 bg-[#1B1F27]">
+        <div className="overflow-x-auto rounded-xl border border-[#EED9B9]/20 bg-[#291316]">
           <table className="w-full min-w-[650px] text-left">
             <thead>
-              <tr className="border-b border-white/10 text-xs uppercase tracking-wider text-white/40">
+              <tr className="border-b border-[#EED9B9]/15 text-xs uppercase tracking-wider text-[#EED9B9]/55">
                 <th className="px-5 py-4 font-medium">Referral</th>
                 <th className="px-5 py-4 font-medium">Reference</th>
                 <th className="px-5 py-4 font-medium">Join Date</th>
@@ -345,17 +345,17 @@ const Referrals = () => {
                 referrals.map((referral) => (
                   <tr
                     key={referral.id}
-                    className="border-b border-white/5 last:border-0"
+                    className="border-b border-[#EED9B9]/10 last:border-0 transition hover:bg-[#EED9B9]/[0.04]"
                   >
                     <td className="px-5 py-4 text-sm font-medium">
                       {referral.referredUser?.name || "User unavailable"}
                     </td>
 
-                    <td className="px-5 py-4 text-sm text-white/50">
+                    <td className="px-5 py-4 text-sm text-[#EED9B9]/55">
                       {referral.id.slice(-8).toUpperCase()}
                     </td>
 
-                    <td className="px-5 py-4 text-sm text-white/50">
+                    <td className="px-5 py-4 text-sm text-[#EED9B9]/55">
                       {formatDate(referral.joinedAt)}
                     </td>
 
@@ -394,14 +394,14 @@ const Referrals = () => {
                   >
                     <Users
                       size={30}
-                      className="mx-auto text-white/20"
+                      className="mx-auto text-[#EED9B9]/30"
                     />
 
-                    <p className="mt-3 text-sm font-medium text-white/65">
+                    <p className="mt-3 text-sm font-medium text-[#EED9B9]/75">
                       No referrals yet
                     </p>
 
-                    <p className="mt-1 text-xs text-white/35">
+                    <p className="mt-1 text-xs text-[#EED9B9]/45">
                       Share your referral link to start inviting people.
                     </p>
                   </td>
@@ -424,7 +424,7 @@ const Referrals = () => {
                 type="button"
                 disabled={!data.pagination.hasPreviousPage}
                 onClick={() => setPage((current) => Math.max(current - 1, 1))}
-                className="rounded-lg border border-white/10 px-4 py-2 text-sm text-white/70 transition hover:bg-white/5 disabled:cursor-not-allowed disabled:opacity-30"
+                className="rounded-lg border border-[#EED9B9]/20 px-4 py-2 text-sm text-[#EED9B9]/75 transition hover:bg-[#EED9B9]/[0.06] disabled:cursor-not-allowed disabled:opacity-30"
               >
                 Previous
               </button>
@@ -433,7 +433,7 @@ const Referrals = () => {
                 type="button"
                 disabled={!data.pagination.hasNextPage}
                 onClick={() => setPage((current) => current + 1)}
-                className="rounded-lg border border-white/10 px-4 py-2 text-sm text-white/70 transition hover:bg-white/5 disabled:cursor-not-allowed disabled:opacity-30"
+                className="rounded-lg border border-[#EED9B9]/20 px-4 py-2 text-sm text-[#EED9B9]/75 transition hover:bg-[#EED9B9]/[0.06] disabled:cursor-not-allowed disabled:opacity-30"
               >
                 Next
               </button>
@@ -452,10 +452,10 @@ const Referrals = () => {
           </p>
         </div>
 
-        <div className="overflow-x-auto rounded-xl border border-white/10 bg-[#1B1F27]">
+        <div className="overflow-x-auto rounded-xl border border-[#EED9B9]/20 bg-[#291316]">
           <table className="w-full min-w-[600px] text-left">
             <thead>
-              <tr className="border-b border-white/10 text-xs uppercase tracking-wider text-white/40">
+              <tr className="border-b border-[#EED9B9]/15 text-xs uppercase tracking-wider text-[#EED9B9]/55">
                 <th className="px-5 py-4 font-medium">Referral</th>
                 <th className="px-5 py-4 font-medium">Date</th>
                 <th className="px-5 py-4 font-medium">Amount</th>
@@ -468,13 +468,13 @@ const Referrals = () => {
                 rewardHistory.map((reward) => (
                   <tr
                     key={reward.id}
-                    className="border-b border-white/5 last:border-0"
+                    className="border-b border-[#EED9B9]/10 last:border-0 transition hover:bg-[#EED9B9]/[0.04]"
                   >
                     <td className="px-5 py-4 text-sm font-medium">
                       {reward.referredUser?.name || "User unavailable"}
                     </td>
 
-                    <td className="px-5 py-4 text-sm text-white/50">
+                    <td className="px-5 py-4 text-sm text-[#EED9B9]/55">
                       {formatDate(reward.rewardedAt || reward.joinedAt)}
                     </td>
 
@@ -499,14 +499,14 @@ const Referrals = () => {
                   >
                     <Wallet
                       size={30}
-                      className="mx-auto text-white/20"
+                      className="mx-auto text-[#EED9B9]/30"
                     />
 
-                    <p className="mt-3 text-sm font-medium text-white/65">
+                    <p className="mt-3 text-sm font-medium text-[#EED9B9]/75">
                       No rewards yet
                     </p>
 
-                    <p className="mt-1 text-xs text-white/35">
+                    <p className="mt-1 text-xs text-[#EED9B9]/45">
                       Your referral rewards will appear here after successful referrals.
                     </p>
                   </td>
@@ -518,11 +518,11 @@ const Referrals = () => {
       </section>
 
       {/* Referral information */}
-      <div className="rounded-xl border border-white/10 bg-[#1B1F27] p-5">
+      <div className="rounded-xl border border-[#EED9B9]/20 bg-[#291316] p-5">
         <div className="flex items-start gap-3">
           <CircleAlert
             size={20}
-            className="mt-0.5 shrink-0 text-white/45"
+            className="mt-0.5 shrink-0 text-[#EED9B9]/65"
           />
 
           <div>
