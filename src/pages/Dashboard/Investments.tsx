@@ -61,7 +61,7 @@ const Investments = () => {
 
       {/* Error state */}
       {isError && (
-        <div className="flex min-h-[350px] flex-col items-center justify-center rounded-xl border border-white/10 bg-[#1B1F27] px-5 text-center">
+        <div className="flex min-h-[350px] flex-col items-center justify-center rounded-xl border border-[#EED9B9]/20 bg-[#291316] px-5 text-center">
           <CircleAlert size={36} className="mb-4 text-red-400" />
 
           <h3 className="text-lg font-semibold">
@@ -145,12 +145,12 @@ const Investments = () => {
                       key={investment._id}
                       type="button"
                       onClick={() => openInvestment(investment.id || investment._id)}
-                      className="group w-full rounded-xl border border-white/10 bg-[#1B1F27] p-4 text-left transition hover:border-white/20 hover:bg-[#20252E] sm:p-5"
+                      className="group w-full rounded-xl border border-[#EED9B9]/20 bg-[#291316] p-4 text-left transition hover:border-[#EED9B9]/40 hover:bg-[#351418] sm:p-5"
                     >
                       <div className="flex items-center justify-between gap-4">
                         {/* Investment information */}
                         <div className="flex min-w-0 items-center gap-3 sm:gap-4">
-                          <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-[#9B0F06]/10 text-sm font-bold text-[#D53E0F]">
+                          <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-[#D53E0F]/10 text-sm font-bold text-[#EED9B9]">
                             {investment.asset}
                           </div>
 
@@ -175,7 +175,7 @@ const Investments = () => {
                               </span>
                             </div>
 
-                            <p className="mt-1 text-xs text-white/40">
+                            <p className="mt-1 text-xs text-[#EED9B9]/55">
                               {investment.asset} · Ref: {investment.id}
                             </p>
                           </div>
@@ -184,7 +184,7 @@ const Investments = () => {
                         {/* Principal and maturity */}
                         <div className="flex shrink-0 items-center gap-3">
                           <div className="text-right">
-                            <p className="text-[10px] text-white/40 sm:text-xs">
+                            <p className="text-[10px] text-[#EED9B9]/55 sm:text-xs">
                               Invested
                             </p>
 
@@ -192,14 +192,14 @@ const Investments = () => {
                               {formatCurrency(investment.principal)}
                             </p>
 
-                            <p className="mt-1 text-[10px] text-white/40 sm:text-xs">
+                            <p className="mt-1 text-[10px] text-[#EED9B9]/55 sm:text-xs">
                               Matures {formatDate(investment.maturityDate)}
                             </p>
                           </div>
 
                           <ChevronRight
                             size={19}
-                            className="text-white/30 transition group-hover:translate-x-1 group-hover:text-white"
+                            className="text-[#EED9B9]/40 transition group-hover:translate-x-1 group-hover:text-[#EED9B9]"
                           />
                         </div>
                       </div>
@@ -208,8 +208,8 @@ const Investments = () => {
                 })}
               </div>
             ) : (
-              <div className="flex min-h-[250px] flex-col items-center justify-center rounded-xl border border-white/10 bg-[#1B1F27] px-5 text-center">
-                <Wallet size={36} className="mb-4 text-white/30" />
+              <div className="flex min-h-[250px] flex-col items-center justify-center rounded-xl border border-[#EED9B9]/20 bg-[#291316] px-5 text-center">
+                <Wallet size={36} className="mb-4 text-[#EED9B9]/40" />
 
                 <h4 className="font-semibold">
                   No investments yet
@@ -224,11 +224,11 @@ const Investments = () => {
           </section>
 
           {/* Investment note */}
-          <div className="rounded-xl border border-white/10 bg-[#1B1F27] p-5">
+          <div className="rounded-xl border border-[#EED9B9]/20 bg-[#291316] p-5">
             <div className="flex items-start gap-3">
               <ArrowUpRight
                 size={20}
-                className="mt-0.5 shrink-0 text-white/50"
+                className="mt-0.5 shrink-0 text-[#EED9B9]/60"
               />
 
               <div>
@@ -266,17 +266,17 @@ const SummaryCard = ({
   icon,
   valueClass = "",
 }: SummaryCardProps) => (
-  <div className="rounded-xl border border-white/10 bg-[#1B1F27] p-5">
+  <div className="rounded-xl border border-[#EED9B9]/20 bg-[#291316] p-5">
     <div className="flex items-center justify-between">
-      <p className="text-sm text-white/45">{label}</p>
-      <span className="text-white/40">{icon}</span>
+      <p className="text-sm text-[#EED9B9]/65">{label}</p>
+      <span className="text-[#EED9B9]/60">{icon}</span>
     </div>
 
     <h3 className={`mt-4 text-2xl font-semibold ${valueClass}`}>
       {value}
     </h3>
 
-    <p className="mt-2 text-xs text-white/35">{description}</p>
+    <p className="mt-2 text-xs text-[#EED9B9]/45">{description}</p>
   </div>
 );
 

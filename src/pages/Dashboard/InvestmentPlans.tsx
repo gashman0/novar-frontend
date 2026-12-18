@@ -46,11 +46,11 @@ const InvestmentPlans = () => {
       </div>
 
       {/* Intro banner */}
-      <div className="relative overflow-hidden rounded-2xl border border-white/10 bg-gradient-to-br from-[#242932] to-[#191d24] p-6 sm:p-8">
-        <div className="absolute -right-10 -top-20 h-64 w-64 rounded-full bg-[#9B0F06]/10 blur-3xl" />
+      <div className="relative overflow-hidden rounded-2xl border border-[#EED9B9]/20 bg-gradient-to-br from-[#351418] to-[#160609] p-6 sm:p-8">
+        <div className="absolute -right-10 -top-20 h-64 w-64 rounded-full bg-[#D53E0F]/20 blur-3xl" />
 
         <div className="relative max-w-2xl">
-          <div className="mb-4 flex h-11 w-11 items-center justify-center rounded-xl bg-[#9B0F06]/15 text-[#D53E0F]">
+          <div className="mb-4 flex h-11 w-11 items-center justify-center rounded-xl bg-[#D53E0F]/15 text-[#EED9B9]">
             <Layers size={22} />
           </div>
 
@@ -76,7 +76,7 @@ const InvestmentPlans = () => {
 
         {/* Loading state */}
         {isLoading && (
-          <div className="flex min-h-[250px] flex-col items-center justify-center rounded-xl border border-white/10 bg-[#1B1F27]">
+          <div className="flex min-h-[250px] flex-col items-center justify-center rounded-xl border border-[#EED9B9]/20 bg-[#291316]">
             <div className="mb-4 h-8 w-8 animate-spin rounded-full border-2 border-white/20 border-t-[#9B0F06]" />
             <p className="text-sm text-white/50">
               Loading investment plans...
@@ -86,7 +86,7 @@ const InvestmentPlans = () => {
 
         {/* Error state */}
         {isError && (
-          <div className="flex min-h-[250px] flex-col items-center justify-center rounded-xl border border-white/10 bg-[#1B1F27] px-5 text-center">
+          <div className="flex min-h-[250px] flex-col items-center justify-center rounded-xl border border-[#EED9B9]/20 bg-[#291316] px-5 text-center">
             <CircleAlert size={34} className="mb-4 text-red-400" />
 
             <h4 className="font-semibold">
@@ -109,8 +109,8 @@ const InvestmentPlans = () => {
 
         {/* Empty state */}
         {!isLoading && !isError && plans.length === 0 && (
-          <div className="flex min-h-[250px] flex-col items-center justify-center rounded-xl border border-white/10 bg-[#1B1F27] px-5 text-center">
-            <Layers size={34} className="mb-4 text-white/30" />
+          <div className="flex min-h-[250px] flex-col items-center justify-center rounded-xl border border-[#EED9B9]/20 bg-[#291316] px-5 text-center">
+            <Layers size={34} className="mb-4 text-[#EED9B9]/40" />
 
             <h4 className="font-semibold">
               No investment plans available
@@ -129,10 +129,10 @@ const InvestmentPlans = () => {
             {plans.map((plan) => (
               <div
                 key={plan._id}
-                className={`relative flex flex-col rounded-2xl border bg-[#1B1F27] p-6 ${
+                className={`relative flex flex-col rounded-2xl border bg-[#291316] p-6 ${
                   plan.featured
-                    ? "border-[#9B0F06]/60 shadow-lg shadow-[#9B0F06]/5"
-                    : "border-white/10"
+                    ? "border-[#D53E0F]/60 shadow-lg shadow-[#D53E0F]/10"
+                    : "border-[#EED9B9]/20"
                 }`}
               >
                 {plan.featured && (
@@ -149,8 +149,8 @@ const InvestmentPlans = () => {
                   </p>
                 </div>
 
-                <div className="rounded-xl bg-white/[0.04] p-4">
-                  <p className="text-xs text-white/45">Daily ROI rate</p>
+                <div className="rounded-xl border border-[#EED9B9]/10 bg-[#160609] p-4">
+                  <p className="text-xs text-[#EED9B9]/60">Daily ROI rate</p>
 
                   <p className="mt-1 text-3xl font-semibold text-[#D53E0F]">
                     {plan.dailyRoi}%
@@ -162,7 +162,7 @@ const InvestmentPlans = () => {
 
                 <div className="mt-5 space-y-4">
                   <div className="flex items-center justify-between gap-3">
-                    <span className="text-sm text-white/45">
+                    <span className="text-sm text-[#EED9B9]/65">
                       Minimum investment
                     </span>
 
@@ -172,7 +172,7 @@ const InvestmentPlans = () => {
                   </div>
 
                   <div className="flex items-center justify-between gap-3">
-                    <span className="text-sm text-white/45">
+                    <span className="text-sm text-[#EED9B9]/65">
                       Maximum investment
                     </span>
 
@@ -182,7 +182,7 @@ const InvestmentPlans = () => {
                   </div>
 
                   <div className="flex items-center justify-between gap-3">
-                    <span className="flex items-center gap-2 text-sm text-white/45">
+                    <span className="flex items-center gap-2 text-sm text-[#EED9B9]/65">
                       <Clock3 size={15} />
                       Duration
                     </span>
@@ -193,7 +193,7 @@ const InvestmentPlans = () => {
                   </div>
 
                   <div className="flex items-center justify-between gap-3">
-                    <span className="flex items-center gap-2 text-sm text-white/45">
+                    <span className="flex items-center gap-2 text-sm text-[#EED9B9]/65">
                       <TrendingUp size={15} />
                       Projected ROI*
                     </span>
@@ -204,17 +204,17 @@ const InvestmentPlans = () => {
                   </div>
                 </div>
 
-                <div className="my-6 border-t border-white/10" />
+                <div className="my-6 border-t border-[#EED9B9]/15" />
 
                 <div className="flex-1 space-y-3">
-                  <p className="mb-3 text-xs font-semibold uppercase tracking-wider text-white/40">
+                  <p className="mb-3 text-xs font-semibold uppercase tracking-wider text-[#EED9B9]/55">
                     Plan Features
                   </p>
 
                   {plan.features.map((feature, index) => (
                     <div
                       key={`${plan._id}-${index}`}
-                      className="flex items-start gap-2.5 text-sm text-white/65"
+                      className="flex items-start gap-2.5 text-sm text-[#EED9B9]/75"
                     >
                       <Check
                         size={16}
@@ -231,7 +231,7 @@ const InvestmentPlans = () => {
                   className={`mt-7 flex w-full items-center justify-center gap-2 rounded-lg px-4 py-3 text-sm font-semibold transition ${
                     plan.featured
                       ? "bg-[#9B0F06] text-white hover:bg-[#D53E0F]"
-                      : "border border-white/15 text-white hover:bg-white/5"
+                      : "border border-[#EED9B9]/25 text-[#EED9B9] hover:bg-[#EED9B9]/[0.06]"
                   }`}
                 >
                   Choose Plan
@@ -251,8 +251,8 @@ const InvestmentPlans = () => {
       </section>
 
       {/* Important information */}
-      <div className="flex items-start gap-3 rounded-xl border border-white/10 bg-[#1B1F27] p-5">
-        <ShieldCheck className="mt-0.5 shrink-0 text-white/50" size={20} />
+      <div className="flex items-start gap-3 rounded-xl border border-[#EED9B9]/20 bg-[#291316] p-5">
+        <ShieldCheck className="mt-0.5 shrink-0 text-[#EED9B9]/65" size={20} />
 
         <div>
           <h4 className="text-sm font-semibold">Before you invest</h4>

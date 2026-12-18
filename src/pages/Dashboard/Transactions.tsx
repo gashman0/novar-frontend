@@ -286,54 +286,54 @@ const Transactions = () => {
 
       {/* Summary cards */}
       <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 xl:grid-cols-4">
-        <div className="rounded-xl border border-white/10 bg-[#1B1F27] p-5">
+        <div className="rounded-xl border border-[#EED9B9]/20 bg-[#291316] p-5">
           <div className="flex items-center justify-between">
-            <p className="text-sm text-white/45">Total Deposits</p>
+            <p className="text-sm text-[#EED9B9]/65">Total Deposits</p>
             <ArrowDownToLine size={19} className="text-emerald-400" />
           </div>
           <h3 className="mt-4 text-2xl font-semibold">
             {formatCurrency(totalDeposits)}
           </h3>
-          <p className="mt-2 text-xs text-white/35">
+          <p className="mt-2 text-xs text-[#EED9B9]/45">
             Successfully credited deposits
           </p>
         </div>
 
-        <div className="rounded-xl border border-white/10 bg-[#1B1F27] p-5">
+        <div className="rounded-xl border border-[#EED9B9]/20 bg-[#291316] p-5">
           <div className="flex items-center justify-between">
-            <p className="text-sm text-white/45">Total Withdrawals</p>
+            <p className="text-sm text-[#EED9B9]/65">Total Withdrawals</p>
             <ArrowUpFromLine size={19} className="text-orange-400" />
           </div>
           <h3 className="mt-4 text-2xl font-semibold">
             {formatCurrency(totalWithdrawals)}
           </h3>
-          <p className="mt-2 text-xs text-white/35">
+          <p className="mt-2 text-xs text-[#EED9B9]/45">
             Successfully completed withdrawals
           </p>
         </div>
 
-        <div className="rounded-xl border border-white/10 bg-[#1B1F27] p-5">
+        <div className="rounded-xl border border-[#EED9B9]/20 bg-[#291316] p-5">
           <div className="flex items-center justify-between">
-            <p className="text-sm text-white/45">Total ROI Credits</p>
+            <p className="text-sm text-[#EED9B9]/65">Total ROI Credits</p>
             <TrendingUp size={19} className="text-purple-400" />
           </div>
           <h3 className="mt-4 text-2xl font-semibold">
             {formatCurrency(totalRoi)}
           </h3>
-          <p className="mt-2 text-xs text-white/35">
+          <p className="mt-2 text-xs text-[#EED9B9]/45">
             Successfully credited ROI
           </p>
         </div>
 
-        <div className="rounded-xl border border-white/10 bg-[#1B1F27] p-5">
+        <div className="rounded-xl border border-[#EED9B9]/20 bg-[#291316] p-5">
           <div className="flex items-center justify-between">
-            <p className="text-sm text-white/45">Referral Rewards</p>
+            <p className="text-sm text-[#EED9B9]/65">Referral Rewards</p>
             <Gift size={19} className="text-pink-400" />
           </div>
           <h3 className="mt-4 text-2xl font-semibold">
             {formatCurrency(totalReferralRewards)}
           </h3>
-          <p className="mt-2 text-xs text-white/35">
+          <p className="mt-2 text-xs text-[#EED9B9]/45">
             Successfully credited rewards
           </p>
         </div>
@@ -353,24 +353,24 @@ const Transactions = () => {
           <div className="relative flex-1">
             <Search
               size={18}
-              className="absolute left-4 top-1/2 -translate-y-1/2 text-white/35"
+              className="absolute left-4 top-1/2 -translate-y-1/2 text-[#EED9B9]/40"
             />
             <input
               type="text"
               value={search}
               onChange={(event) => setSearch(event.target.value)}
               placeholder="Search transaction reference, asset, or type..."
-              className="w-full rounded-lg border border-white/10 bg-[#1B1F27] py-3 pl-11 pr-4 text-sm text-white outline-none placeholder:text-white/30 focus:border-[#9B0F06]/60"
+              className="w-full rounded-lg border border-[#EED9B9]/20 bg-[#291316] py-3 pl-11 pr-4 text-sm text-white outline-none placeholder:text-white/30 focus:border-[#D53E0F]/60"
             />
           </div>
 
           <select
             value={selectedType}
             onChange={(event) => setSelectedType(event.target.value)}
-            className="rounded-lg border border-white/10 bg-[#1B1F27] px-4 py-3 text-sm text-white outline-none focus:border-[#9B0F06]/60"
+            className="rounded-lg border border-[#EED9B9]/20 bg-[#291316] px-4 py-3 text-sm text-white outline-none focus:border-[#D53E0F]/60"
           >
             {typeOptions.map((option) => (
-              <option key={option} value={option} className="bg-[#1B1F27]">
+              <option key={option} value={option} className="bg-[#291316]">
                 {option}
               </option>
             ))}
@@ -379,10 +379,10 @@ const Transactions = () => {
           <select
             value={selectedStatus}
             onChange={(event) => setSelectedStatus(event.target.value)}
-            className="rounded-lg border border-white/10 bg-[#1B1F27] px-4 py-3 text-sm text-white outline-none focus:border-[#9B0F06]/60"
+            className="rounded-lg border border-[#EED9B9]/20 bg-[#291316] px-4 py-3 text-sm text-white outline-none focus:border-[#D53E0F]/60"
           >
             {statusOptions.map((option) => (
-              <option key={option} value={option} className="bg-[#1B1F27]">
+              <option key={option} value={option} className="bg-[#291316]">
                 {option}
               </option>
             ))}
@@ -391,7 +391,7 @@ const Transactions = () => {
 
         {/* Loading state */}
         {isLoading && (
-          <div className="rounded-xl border border-white/10 bg-[#1B1F27] px-5 py-16 text-center">
+          <div className="rounded-xl border border-[#EED9B9]/20 bg-[#291316] px-5 py-16 text-center">
             <div className="mx-auto h-8 w-8 animate-spin rounded-full border-2 border-white/20 border-t-[#9B0F06]" />
             <p className="mt-4 text-sm text-white/45">
               Loading your transactions...
@@ -401,7 +401,7 @@ const Transactions = () => {
 
         {/* Error state */}
         {isError && (
-          <div className="rounded-xl border border-red-500/20 bg-[#1B1F27] px-5 py-12 text-center">
+          <div className="rounded-xl border border-red-500/20 bg-[#291316] px-5 py-12 text-center">
             <CircleX size={30} className="mx-auto text-red-400" />
             <p className="mt-3 text-sm text-white/70">
               We couldn't load your transactions.
@@ -420,10 +420,10 @@ const Transactions = () => {
         {/* Transactions table */}
         {!isLoading && !isError && (
           <>
-            <div className="overflow-x-auto rounded-xl border border-white/10 bg-[#1B1F27]">
+            <div className="overflow-x-auto rounded-xl border border-[#EED9B9]/20 bg-[#291316]">
               <table className="w-full min-w-[900px] text-left">
                 <thead>
-                  <tr className="border-b border-white/10 text-xs uppercase tracking-wider text-white/40">
+                  <tr className="border-b border-[#EED9B9]/15 text-xs uppercase tracking-wider text-[#EED9B9]/55">
                     <th className="px-5 py-4 font-medium">Transaction</th>
                     <th className="px-5 py-4 font-medium">Asset</th>
                     <th className="px-5 py-4 font-medium">Amount</th>
@@ -438,7 +438,7 @@ const Transactions = () => {
                   {filteredTransactions.map((transaction) => (
                     <tr
                       key={transaction.id}
-                      className="border-b border-white/5 last:border-0 transition hover:bg-white/[0.02]"
+                      className="border-b border-[#EED9B9]/10 last:border-0 transition hover:bg-[#EED9B9]/[0.04]"
                     >
                       <td className="px-5 py-4">
                         <div className="flex items-center gap-3">
@@ -453,7 +453,7 @@ const Transactions = () => {
                             <p className="text-sm font-medium">
                               {transaction.type}
                             </p>
-                            <p className="mt-1 text-xs text-white/40">
+                            <p className="mt-1 text-xs text-[#EED9B9]/50">
                               {transaction.id}
                             </p>
                           </div>
@@ -491,7 +491,7 @@ const Transactions = () => {
                         <button
                           type="button"
                           onClick={() => setSelectedTransaction(transaction)}
-                          className="flex items-center gap-1.5 text-sm text-white/50 transition hover:text-white"
+                          className="flex items-center gap-1.5 text-sm text-[#EED9B9]/60 transition hover:text-[#EED9B9]"
                         >
                           <Eye size={16} />
                           View
@@ -531,7 +531,7 @@ const Transactions = () => {
             role="dialog"
             aria-modal="true"
             aria-labelledby="transaction-details-title"
-            className="w-full max-w-lg rounded-2xl border border-white/10 bg-[#1B1F27] p-6 shadow-2xl"
+            className="w-full max-w-lg rounded-2xl border border-[#EED9B9]/20 bg-[#291316] p-6 shadow-2xl"
             onClick={(event) => event.stopPropagation()}
           >
             <div className="flex items-center justify-between">
@@ -546,13 +546,13 @@ const Transactions = () => {
                 type="button"
                 aria-label="Close transaction details"
                 onClick={() => setSelectedTransaction(null)}
-                className="rounded-lg p-2 text-white/50 transition hover:bg-white/5 hover:text-white"
+                className="rounded-lg p-2 text-[#EED9B9]/60 transition hover:bg-[#EED9B9]/[0.06] hover:text-[#EED9B9]"
               >
                 <X size={19} />
               </button>
             </div>
 
-            <div className="mt-6 rounded-xl bg-white/[0.04] p-5 text-center">
+            <div className="mt-6 rounded-xl border border-[#EED9B9]/10 bg-[#160609] p-5 text-center">
               <div
                 className={`mx-auto flex h-12 w-12 items-center justify-center rounded-full ${getTypeColor(
                   selectedTransaction.type
@@ -588,29 +588,29 @@ const Transactions = () => {
 
             <div className="mt-5 space-y-4">
               <div className="flex justify-between gap-4 text-sm">
-                <span className="text-white/40">Reference</span>
+                <span className="text-[#EED9B9]/50">Reference</span>
                 <span className="font-medium">
                   {selectedTransaction.id}
                 </span>
               </div>
 
               <div className="flex justify-between gap-4 text-sm">
-                <span className="text-white/40">Date</span>
+                <span className="text-[#EED9B9]/50">Date</span>
                 <span className="text-right">
                   {formatDate(selectedTransaction.date)}
                 </span>
               </div>
 
-              <div className="border-t border-white/10 pt-4">
-                <p className="text-xs text-white/40">Description</p>
+              <div className="border-t border-[#EED9B9]/15 pt-4">
+                <p className="text-xs text-[#EED9B9]/50">Description</p>
                 <p className="mt-2 text-sm leading-6 text-white/75">
                   {selectedTransaction.description}
                 </p>
               </div>
 
               {selectedTransaction.txid && (
-                <div className="border-t border-white/10 pt-4">
-                  <p className="text-xs text-white/40">
+                <div className="border-t border-[#EED9B9]/15 pt-4">
+                  <p className="text-xs text-[#EED9B9]/50">
                     Blockchain Transaction ID
                   </p>
                   <p className="mt-2 break-all text-xs leading-5 text-white/70">

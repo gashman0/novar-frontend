@@ -1,4 +1,3 @@
-
 import { useState } from "react";
 import { Loader2 } from "lucide-react";
 import { Outlet, Navigate } from "react-router-dom";
@@ -13,8 +12,8 @@ const LoggedInLayout = () => {
 
   if (isPending) {
     return (
-      <div className="flex min-h-[100vh] items-center justify-center text-white/60 bg-[#15181E]">
-        <Loader2 size={60} className="animate-spin text-[#E1161F]" />
+      <div className="flex min-h-[100vh] items-center justify-center text-white/60 bg-[#160609]">
+        <Loader2 size={60} className="animate-spin text-[#9B0F06]" />
         {/* <span className="ml-3 text-sm">Loading deposits...</span> */}
       </div>
     );
@@ -25,7 +24,7 @@ const LoggedInLayout = () => {
   }
 
   return (
-    <div className="min-h-screen bg-[#15181E]">
+    <div className="min-h-screen bg-[#160609]">
       <Sidebar
         isOpen={isSidebarOpen}
         onClose={() => setIsSidebarOpen(false)}
