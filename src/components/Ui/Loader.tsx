@@ -1,4 +1,3 @@
-
 interface LoaderProps {
   size?: number;
   color?: string;
@@ -7,7 +6,7 @@ interface LoaderProps {
 
 const Loader = ({
   size = 40,
-  color = "#D91222",
+  color = "#9B0F06",
   className = "",
 }: LoaderProps) => {
   return (

@@ -1,4 +1,3 @@
-
 import React from "react";
 import { Link } from "react-router-dom";
 import {
@@ -74,26 +73,26 @@ const marketFactors = [
 
 const Markets = () => {
   return (
-    <main className="min-h-screen overflow-hidden bg-[#15181E] text-white">
+    <main className="min-h-screen overflow-hidden bg-[#160609] text-white">
       {/* Hero */}
-      <section className="relative overflow-hidden border-b border-white/10 bg-[#0f1115]">
-        <div className="absolute -right-32 -top-40 h-[480px] w-[480px] rounded-full bg-[#D91222]/10 blur-[130px]" />
-        <div className="absolute -bottom-40 -left-32 h-[400px] w-[400px] rounded-full bg-blue-500/10 blur-[130px]" />
+      <section className="relative overflow-hidden border-b border-white/10 bg-[#1C0B0E]">
+        <div className="absolute -right-32 -top-40 h-[480px] w-[480px] rounded-full bg-[#9B0F06]/10 blur-[130px]" />
+        <div className="absolute -bottom-40 -left-32 h-[400px] w-[400px] rounded-full bg-[#5E0006]/10 blur-[130px]" />
 
         <div className="relative mx-auto max-w-7xl px-5 py-20 sm:px-8 lg:px-12 lg:py-28">
           <div className="max-w-3xl">
-            <div className="mb-6 inline-flex items-center gap-2 rounded-full border border-[#D91222]/30 bg-[#D91222]/10 px-4 py-2 text-sm text-red-300">
+            <div className="mb-6 inline-flex items-center gap-2 rounded-full border border-[#9B0F06]/30 bg-[#9B0F06]/10 px-4 py-2 text-sm text-[#EED9B9]">
               <BarChart3 size={17} />
               Digital Asset Markets
             </div>
 
             <h1 className="text-4xl font-bold leading-tight sm:text-5xl lg:text-6xl">
               Explore the world of{" "}
-              <span className="text-[#D91222]">digital assets.</span>
+              <span className="text-[#D53E0F]">digital assets.</span>
             </h1>
 
             <p className="mt-6 max-w-2xl text-base leading-8 text-[#ADAEB0] sm:text-lg">
-              Discover the digital assets supported by AvendCrest, understand
+              Discover the digital assets supported by InvestNovar, understand
               the factors that influence their markets, and learn why market
               movements matter when managing your digital asset portfolio.
             </p>
@@ -101,7 +100,7 @@ const Markets = () => {
             <div className="mt-9 flex flex-wrap gap-4">
               <Link
                 to="/#investment-plans"
-                className="inline-flex items-center gap-2 rounded-lg bg-[#D91222] px-6 py-3.5 text-sm font-semibold transition hover:bg-red-700"
+                className="inline-flex items-center gap-2 rounded-lg bg-[#9B0F06] px-6 py-3.5 text-sm font-semibold transition hover:bg-[#D53E0F]"
               >
                 Explore Investment Plans
                 <ArrowRight size={18} />
@@ -109,7 +108,7 @@ const Markets = () => {
 
               <Link
                 to="/how-it-works"
-                className="inline-flex items-center gap-2 rounded-lg border border-white/15 px-6 py-3.5 text-sm font-semibold transition hover:border-[#D91222] hover:text-[#D91222]"
+                className="inline-flex items-center gap-2 rounded-lg border border-white/15 px-6 py-3.5 text-sm font-semibold transition hover:border-[#D53E0F] hover:text-[#D53E0F]"
               >
                 How It Works
               </Link>
@@ -120,10 +119,10 @@ const Markets = () => {
 
       {/* Market data placeholder */}
       <section className="mx-auto max-w-7xl px-5 py-16 sm:px-8 lg:px-12 lg:py-20">
-        <div className="overflow-hidden rounded-3xl border border-white/10 bg-gradient-to-br from-[#191f2a] to-[#10141c]">
+        <div className="overflow-hidden rounded-3xl border border-white/10 bg-gradient-to-br from-[#351418] to-[#1C0B0E]">
           <div className="grid gap-8 p-7 sm:p-10 lg:grid-cols-[1fr_auto] lg:items-center">
             <div>
-              <div className="inline-flex items-center gap-2 rounded-full border border-amber-400/20 bg-amber-400/5 px-3 py-1.5 text-xs font-medium text-amber-300">
+              <div className="inline-flex items-center gap-2 rounded-full border border-[#D53E0F]/20 bg-[#D53E0F]/5 px-3 py-1.5 text-xs font-medium text-[#EED9B9]">
                 <Clock3 size={14} />
                 Live market data coming soon
               </div>
@@ -144,7 +143,7 @@ const Markets = () => {
               </p>
             </div>
 
-            <div className="flex h-28 w-28 items-center justify-center rounded-3xl border border-[#D91222]/20 bg-[#D91222]/10 text-[#D91222]">
+            <div className="flex h-28 w-28 items-center justify-center rounded-3xl border border-[#9B0F06]/20 bg-[#9B0F06]/10 text-[#D53E0F]">
               <TrendingUp size={52} strokeWidth={1.4} />
             </div>
           </div>
@@ -159,7 +158,7 @@ const Markets = () => {
                 key={feature}
                 className="flex items-center gap-3 border-b border-white/10 px-6 py-5 text-sm text-[#ADAEB0] last:border-b-0 sm:border-b-0 sm:border-r sm:last:border-r-0"
               >
-                <Clock3 size={17} className="shrink-0 text-[#D91222]" />
+                <Clock3 size={17} className="shrink-0 text-[#D53E0F]" />
                 {feature}
               </div>
             ))}
@@ -168,15 +167,15 @@ const Markets = () => {
       </section>
 
       {/* Supported assets */}
-      <section className="border-y border-white/10 bg-[#0f1115]">
+      <section className="border-y border-white/10 bg-[#1C0B0E]">
         <div className="mx-auto max-w-7xl px-5 py-20 sm:px-8 lg:px-12 lg:py-24">
           <div className="max-w-2xl">
-            <p className="text-sm font-semibold uppercase tracking-[0.2em] text-[#D91222]">
+            <p className="text-sm font-semibold uppercase tracking-[0.2em] text-[#D53E0F]">
               Supported Assets
             </p>
 
             <h2 className="mt-4 text-3xl font-bold sm:text-4xl">
-              Explore the assets available on AvendCrest.
+              Explore the assets available on InvestNovar.
             </h2>
 
             <p className="mt-5 text-sm leading-8 text-[#ADAEB0] sm:text-base">
@@ -192,10 +191,10 @@ const Markets = () => {
               return (
                 <article
                   key={asset.symbol}
-                  className="rounded-2xl border border-white/10 bg-[#191f2a]/70 p-6 transition hover:border-[#D91222]/40"
+                  className="rounded-2xl border border-white/10 bg-[#291316]/70 p-6 transition hover:border-[#9B0F06]/40"
                 >
                   <div className="flex items-center justify-between">
-                    <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-[#D91222]/10 text-[#D91222]">
+                    <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-[#9B0F06]/10 text-[#D53E0F]">
                       <Icon size={24} />
                     </div>
 
@@ -216,7 +215,7 @@ const Markets = () => {
 
           <p className="mt-7 text-xs leading-6 text-[#ADAEB0]">
             Asset availability and supported networks are subject to the
-            options displayed in your AvendCrest account.
+            options displayed in your InvestNovar account.
           </p>
         </div>
       </section>
@@ -225,7 +224,7 @@ const Markets = () => {
       <section className="mx-auto max-w-7xl px-5 py-20 sm:px-8 lg:px-12 lg:py-24">
         <div className="grid gap-12 lg:grid-cols-2 lg:items-center">
           <div>
-            <p className="text-sm font-semibold uppercase tracking-[0.2em] text-[#D91222]">
+            <p className="text-sm font-semibold uppercase tracking-[0.2em] text-[#D53E0F]">
               Understanding the Market
             </p>
 
@@ -251,9 +250,9 @@ const Markets = () => {
             {marketFactors.map((factor, index) => (
               <div
                 key={factor.title}
-                className="rounded-2xl border border-white/10 bg-gradient-to-br from-[#191f2a] to-[#1c2635] p-6"
+                className="rounded-2xl border border-white/10 bg-gradient-to-br from-[#351418] to-[#250F12] p-6"
               >
-                <span className="text-sm font-bold text-[#D91222]">
+                <span className="text-sm font-bold text-[#D53E0F]">
                   0{index + 1}
                 </span>
 
@@ -269,19 +268,19 @@ const Markets = () => {
       </section>
 
       {/* Wallet valuation */}
-      <section className="border-y border-white/10 bg-[#0f1115]">
+      <section className="border-y border-white/10 bg-[#1C0B0E]">
         <div className="mx-auto grid max-w-7xl items-center gap-10 px-5 py-20 sm:px-8 lg:grid-cols-2 lg:px-12 lg:py-24">
-          <div className="rounded-3xl border border-white/10 bg-gradient-to-br from-[#191f2a] to-[#10141c] p-7 sm:p-9">
+          <div className="rounded-3xl border border-white/10 bg-gradient-to-br from-[#351418] to-[#1C0B0E] p-7 sm:p-9">
             <div className="flex items-center justify-between">
               <div>
                 <p className="text-sm text-[#ADAEB0]">Illustrative example</p>
                 <h3 className="mt-1 text-xl font-bold">Wallet valuation</h3>
               </div>
 
-              <Wallet size={25} className="text-[#D91222]" />
+              <Wallet size={25} className="text-[#D53E0F]" />
             </div>
 
-            <div className="mt-8 rounded-2xl border border-white/10 bg-[#0f1115]/70 p-5">
+            <div className="mt-8 rounded-2xl border border-white/10 bg-[#160609]/70 p-5">
               <p className="text-sm text-[#ADAEB0]">Asset balance</p>
               <p className="mt-2 text-3xl font-bold">0.50 BTC</p>
               <p className="mt-2 text-xs text-[#ADAEB0]">
@@ -289,9 +288,9 @@ const Markets = () => {
               </p>
             </div>
 
-            <div className="mt-4 rounded-2xl border border-white/10 bg-[#0f1115]/70 p-5">
+            <div className="mt-4 rounded-2xl border border-white/10 bg-[#160609]/70 p-5">
               <p className="text-sm text-[#ADAEB0]">Estimated USD value</p>
-              <p className="mt-2 text-2xl font-bold text-[#D91222]">
+              <p className="mt-2 text-2xl font-bold text-[#D53E0F]">
                 Depends on market price
               </p>
               <p className="mt-2 text-xs leading-6 text-[#ADAEB0]">
@@ -301,7 +300,7 @@ const Markets = () => {
           </div>
 
           <div>
-            <p className="text-sm font-semibold uppercase tracking-[0.2em] text-[#D91222]">
+            <p className="text-sm font-semibold uppercase tracking-[0.2em] text-[#D53E0F]">
               Your Digital Asset Portfolio
             </p>
 
@@ -331,9 +330,9 @@ const Markets = () => {
 
       {/* Risk awareness */}
       <section className="mx-auto max-w-7xl px-5 py-20 sm:px-8 lg:px-12 lg:py-24">
-        <div className="rounded-3xl border border-amber-400/20 bg-amber-400/[0.04] p-7 sm:p-10">
+        <div className="rounded-3xl border border-[#D53E0F]/20 bg-[#D53E0F]/[0.04] p-7 sm:p-10">
           <div className="flex flex-col gap-5 sm:flex-row sm:items-start">
-            <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-amber-400/10 text-amber-400">
+            <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-[#D53E0F]/10 text-[#D53E0F]">
               <ShieldAlert size={24} />
             </div>
 
@@ -353,7 +352,7 @@ const Markets = () => {
 
               <Link
                 to="/security"
-                className="mt-5 inline-flex items-center gap-2 text-sm font-semibold text-[#D91222] hover:text-red-400"
+                className="mt-5 inline-flex items-center gap-2 text-sm font-semibold text-[#D53E0F] hover:text-[#EED9B9]"
               >
                 Learn about security
                 <ArrowRight size={17} />
@@ -364,14 +363,14 @@ const Markets = () => {
       </section>
 
       {/* CTA */}
-      <section className="border-t border-white/10 bg-[#0f1115]">
+      <section className="border-t border-white/10 bg-[#1C0B0E]">
         <div className="mx-auto max-w-7xl px-5 py-16 text-center sm:px-8 lg:px-12">
-          <div className="mx-auto flex h-14 w-14 items-center justify-center rounded-2xl bg-[#D91222]/10 text-[#D91222]">
+          <div className="mx-auto flex h-14 w-14 items-center justify-center rounded-2xl bg-[#9B0F06]/10 text-[#D53E0F]">
             <Globe2 size={27} />
           </div>
 
           <h2 className="mt-6 text-3xl font-bold sm:text-4xl">
-            Explore digital asset investing with AvendCrest.
+            Explore digital asset investing with InvestNovar.
           </h2>
 
           <p className="mx-auto mt-5 max-w-xl text-sm leading-8 text-[#ADAEB0] sm:text-base">
@@ -382,7 +381,7 @@ const Markets = () => {
           <div className="mt-8 flex flex-wrap justify-center gap-4">
             <Link
               to="/signup"
-              className="inline-flex items-center gap-2 rounded-lg bg-[#D91222] px-6 py-3.5 text-sm font-semibold transition hover:bg-red-700"
+              className="inline-flex items-center gap-2 rounded-lg bg-[#9B0F06] px-6 py-3.5 text-sm font-semibold transition hover:bg-[#D53E0F]"
             >
               Get Started
               <ArrowRight size={18} />
@@ -390,7 +389,7 @@ const Markets = () => {
 
             <Link
               to="/faqs"
-              className="inline-flex items-center gap-2 rounded-lg border border-white/15 px-6 py-3.5 text-sm font-semibold transition hover:border-[#D91222] hover:text-[#D91222]"
+              className="inline-flex items-center gap-2 rounded-lg border border-white/15 px-6 py-3.5 text-sm font-semibold transition hover:border-[#D53E0F] hover:text-[#D53E0F]"
             >
               Browse FAQs
             </Link>

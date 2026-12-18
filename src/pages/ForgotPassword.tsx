@@ -1,4 +1,3 @@
-
 import { useState, type FormEvent, type ChangeEvent } from "react";
 import { Link } from "react-router-dom";
 import {
@@ -59,37 +58,34 @@ export default function ForgotPassword() {
 
   return (
     <main className="min-h-screen grid grid-cols-1 lg:grid-cols-2 bg-white">
-
       {/* LEFT DESIGN PANEL */}
 
-      <section className="relative hidden lg:flex min-h-screen flex-col justify-between overflow-hidden bg-[#15181e] px-12 xl:px-20 py-12 text-white">
+      <section className="relative hidden lg:flex min-h-screen flex-col justify-between overflow-hidden bg-[#160609] px-12 xl:px-20 py-12 text-white">
+        <div className="absolute -right-40 top-20 h-[450px] w-[450px] rounded-full border border-[#9B0F06]/20 shadow-[0_0_120px_rgba(155,15,6,0.08)]" />
 
-        <div className="absolute -right-40 top-20 h-[450px] w-[450px] rounded-full border border-[#d91222]/20 shadow-[0_0_120px_rgba(217,18,34,0.08)]" />
+        <div className="absolute -left-40 bottom-[-180px] h-[400px] w-[400px] rounded-full border border-[#9B0F06]/20" />
 
-        <div className="absolute -left-40 bottom-[-180px] h-[400px] w-[400px] rounded-full border border-[#d91222]/20" />
-
-        <div className="absolute right-0 top-0 h-full w-full bg-[radial-gradient(ellipse_at_75%_45%,rgba(217,18,34,0.10),transparent_55%)] pointer-events-none" />
+        <div className="absolute right-0 top-0 h-full w-full bg-[radial-gradient(ellipse_at_75%_45%,rgba(155,15,6,0.10),transparent_55%)] pointer-events-none" />
 
         {/* Logo */}
 
         <Link to="/" className="relative z-10 flex w-fit items-center gap-3">
-          <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-[#d91222] text-2xl font-black">
-            A
+          <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-[#9B0F06] text-2xl font-black">
+            I
           </div>
 
           <span className="text-xl font-extrabold tracking-[0.18em]">
-            AVENDCREST
+            INVESTNOVAR
           </span>
         </Link>
 
         {/* Main content */}
 
         <div className="relative z-10 my-auto max-w-xl py-16">
+          <div className="mb-8 inline-flex items-center gap-3 rounded-full border border-[#9B0F06]/30 bg-[#9B0F06]/10 px-4 py-2">
+            <span className="h-2 w-2 rounded-full bg-[#D53E0F] shadow-[0_0_12px_#D53E0F]" />
 
-          <div className="mb-8 inline-flex items-center gap-3 rounded-full border border-[#d91222]/30 bg-[#d91222]/10 px-4 py-2">
-            <span className="h-2 w-2 rounded-full bg-[#d91222] shadow-[0_0_12px_#d91222]" />
-
-            <span className="text-[10px] font-bold tracking-[0.22em] text-[#f15b65]">
+            <span className="text-[10px] font-bold tracking-[0.22em] text-[#D53E0F]">
               ACCOUNT RECOVERY
             </span>
           </div>
@@ -97,7 +93,7 @@ export default function ForgotPassword() {
           <h1 className="text-5xl xl:text-7xl font-extrabold leading-[1.12] tracking-tight">
             Secure your
             <br />
-            <span className="text-[#d91222]">
+            <span className="text-[#D53E0F]">
               account.
             </span>
           </h1>
@@ -105,15 +101,14 @@ export default function ForgotPassword() {
           <p className="mt-8 max-w-md text-sm leading-8 text-gray-400 xl:text-base">
             Forgot your password? Don't worry.
             We'll help you regain access to your
-            AvendCrest account securely.
+            InvestNovar account securely.
           </p>
 
           {/* Feature cards */}
 
           <div className="mt-14 space-y-7">
-
             <div className="flex items-center gap-4">
-              <div className="flex h-12 w-12 items-center justify-center rounded-xl border border-white/10 bg-white/5 text-[#d91222]">
+              <div className="flex h-12 w-12 items-center justify-center rounded-xl border border-white/10 bg-white/5 text-[#D53E0F]">
                 <ShieldCheck size={22} />
               </div>
 
@@ -129,7 +124,7 @@ export default function ForgotPassword() {
             </div>
 
             <div className="flex items-center gap-4">
-              <div className="flex h-12 w-12 items-center justify-center rounded-xl border border-white/10 bg-white/5 text-[#d91222]">
+              <div className="flex h-12 w-12 items-center justify-center rounded-xl border border-white/10 bg-white/5 text-[#D53E0F]">
                 <Globe2 size={22} />
               </div>
 
@@ -143,41 +138,36 @@ export default function ForgotPassword() {
                 </p>
               </div>
             </div>
-
           </div>
-
         </div>
 
         {/* Footer */}
 
         <div className="relative z-10 flex items-center justify-between border-t border-white/10 pt-6 text-[9px] tracking-[0.18em] text-gray-500">
           <span>
-            AVENDCREST © {new Date().getFullYear()}
+            INVESTNOVAR © {new Date().getFullYear()}
           </span>
 
           <span>
             INVEST WITH CLARITY.
           </span>
         </div>
-
       </section>
 
       {/* RIGHT FORM SECTION */}
 
       <section className="flex min-h-screen items-center justify-center bg-white px-5 py-8 sm:px-10 lg:px-12 xl:px-20">
-
         <div className="w-full max-w-[450px]">
-
           {/* Mobile logo */}
 
           <div className="mb-16 flex lg:hidden">
-            <Link to="/" className="flex items-center gap-3 text-[#15181e]">
-              <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-[#d91222] text-xl font-black text-white">
-                A
+            <Link to="/" className="flex items-center gap-3 text-[#160609]">
+              <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-[#9B0F06] text-xl font-black text-white">
+                I
               </div>
 
               <span className="text-lg font-extrabold tracking-[0.15em]">
-                AVENDCREST
+                INVESTNOVAR
               </span>
             </Link>
           </div>
@@ -185,21 +175,19 @@ export default function ForgotPassword() {
           {/* Heading */}
 
           <div className="mb-10">
-
-            <span className="text-[10px] font-bold tracking-[0.25em] text-[#d91222]">
+            <span className="text-[10px] font-bold tracking-[0.25em] text-[#D53E0F]">
               PASSWORD RECOVERY
             </span>
 
-            <h2 className="mt-3 text-3xl font-extrabold tracking-tight text-[#15181e] sm:text-4xl">
+            <h2 className="mt-3 text-3xl font-extrabold tracking-tight text-[#160609] sm:text-4xl">
               Forgot password?
             </h2>
 
             <p className="mt-3 text-sm leading-6 text-gray-500">
               Enter the email address associated with your
-              AvendCrest account. We'll send you a link to
+              InvestNovar account. We'll send you a link to
               reset your password.
             </p>
-
           </div>
 
           {submitted ? (
@@ -207,13 +195,12 @@ export default function ForgotPassword() {
             /* SUCCESS STATE */
 
             <div className="rounded-xl border border-green-200 bg-green-50 p-6">
-
               <CheckCircle2
                 size={35}
                 className="text-green-600"
               />
 
-              <h3 className="mt-4 text-base font-bold text-[#15181e]">
+              <h3 className="mt-4 text-base font-bold text-[#160609]">
                 Check your inbox
               </h3>
 
@@ -229,11 +216,10 @@ export default function ForgotPassword() {
                   setSubmitted(false);
                   setEmail("");
                 }}
-                className="mt-5 text-xs font-bold text-[#d91222] hover:underline"
+                className="mt-5 text-xs font-bold text-[#9B0F06] hover:underline"
               >
                 Try another email
               </button>
-
             </div>
 
           ) : (
@@ -241,18 +227,15 @@ export default function ForgotPassword() {
             /* FORM */
 
             <form onSubmit={handleSubmit} className="space-y-6">
-
               <div>
-
                 <label
                   htmlFor="email"
-                  className="mb-2 block text-xs font-semibold text-[#15181e]"
+                  className="mb-2 block text-xs font-semibold text-[#160609]"
                 >
                   Email address
                 </label>
 
-                <div className="flex h-13 items-center gap-3 rounded-xl border border-gray-200 px-4 transition focus-within:border-[#d91222] focus-within:ring-4 focus-within:ring-[#d91222]/5">
-
+                <div className="flex h-13 items-center gap-3 rounded-xl border border-gray-200 px-4 transition focus-within:border-[#9B0F06] focus-within:ring-4 focus-within:ring-[#9B0F06]/5">
                   <Mail size={18} className="shrink-0 text-gray-400" />
 
                   <input
@@ -265,11 +248,9 @@ export default function ForgotPassword() {
                     autoComplete="email"
                     required
                     disabled={isPending}
-                    className="h-full w-full bg-transparent text-sm text-[#15181e] outline-none placeholder:text-gray-400"
+                    className="h-full w-full bg-transparent text-sm text-[#160609] outline-none placeholder:text-gray-400"
                   />
-
                 </div>
-
               </div>
 
               {formError && (
@@ -293,9 +274,8 @@ export default function ForgotPassword() {
               <button
                 type="submit"
                 disabled={isPending}
-                className="group flex h-13 w-full items-center justify-center gap-3 rounded-xl bg-[#d91222] text-sm font-bold text-white shadow-lg shadow-[#d91222]/15 transition duration-300 hover:-translate-y-0.5 hover:bg-[#b80f1d] hover:shadow-xl active:translate-y-0 disabled:cursor-not-allowed disabled:opacity-60 disabled:hover:translate-y-0"
+                className="group flex h-13 w-full items-center justify-center gap-3 rounded-xl bg-[#9B0F06] text-sm font-bold text-white shadow-lg shadow-[#9B0F06]/15 transition duration-300 hover:-translate-y-0.5 hover:bg-[#D53E0F] hover:shadow-xl active:translate-y-0 disabled:cursor-not-allowed disabled:opacity-60 disabled:hover:translate-y-0"
               >
-
                 {isPending ? "Sending reset link..." : "Send reset link"}
 
                 {!isPending && (
@@ -304,11 +284,8 @@ export default function ForgotPassword() {
                     className="transition-transform group-hover:translate-x-1"
                   />
                 )}
-
               </button>
-
             </form>
-
           )}
 
           {/* Back to login */}
@@ -316,7 +293,7 @@ export default function ForgotPassword() {
           <div className="mt-9 text-center text-xs text-gray-500">
             <Link
               to="/login"
-              className="inline-flex items-center gap-2 font-bold text-[#d91222] hover:underline"
+              className="inline-flex items-center gap-2 font-bold text-[#9B0F06] hover:underline"
             >
               <ArrowLeft size={14} />
               Back to sign in
@@ -326,17 +303,14 @@ export default function ForgotPassword() {
           {/* Security information */}
 
           <div className="mt-10 rounded-xl border border-gray-100 bg-gray-50 p-4">
-
             <div className="flex items-start gap-3">
-
               <Fingerprint
                 size={21}
-                className="shrink-0 text-[#d91222]"
+                className="shrink-0 text-[#D53E0F]"
               />
 
               <div>
-
-                <h3 className="text-xs font-bold text-[#15181e]">
+                <h3 className="text-xs font-bold text-[#160609]">
                   Keep your account secure
                 </h3>
 
@@ -345,11 +319,8 @@ export default function ForgotPassword() {
                   with anyone. If you didn't request a reset,
                   you can safely ignore the email.
                 </p>
-
               </div>
-
             </div>
-
           </div>
 
           {/* Footer */}
@@ -361,11 +332,8 @@ export default function ForgotPassword() {
               Your account security matters to us.
             </span>
           </div>
-
         </div>
-
       </section>
-
     </main>
   );
 }

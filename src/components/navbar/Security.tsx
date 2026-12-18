@@ -1,4 +1,3 @@
-
 import React from "react";
 
 const securityAreas = [
@@ -7,7 +6,7 @@ const securityAreas = [
     icon: "◈",
     title: "Account protection",
     description:
-      "Your AvendCrest account provides access to your wallet and investment activity. Keep your login credentials private and use a strong, unique password to protect your account.",
+      "Your InvestNovar account provides access to your wallet and investment activity. Keep your login credentials private and use a strong, unique password to protect your account.",
   },
   {
     number: "02",
@@ -28,7 +27,7 @@ const securityAreas = [
     icon: "▤",
     title: "Personal information",
     description:
-      "Be mindful of the information you share online. Review AvendCrest's privacy policy to understand how your personal information is handled.",
+      "Be mindful of the information you share online. Review InvestNovar's privacy policy to understand how your personal information is handled.",
   },
 ];
 
@@ -56,7 +55,7 @@ const userPractices = [
   {
     title: "Watch out for impersonation",
     description:
-      "Be cautious of messages, emails or social accounts pretending to represent AvendCrest, especially those requesting payments or account credentials.",
+      "Be cautious of messages, emails or social accounts pretending to represent InvestNovar, especially those requesting payments or account credentials.",
   },
   {
     title: "Secure your devices",
@@ -88,20 +87,20 @@ const transactionSteps = [
 
 const Security: React.FC = () => {
   return (
-    <main className="min-h-screen overflow-hidden bg-[#15181e] font-sans text-white">
+    <main className="min-h-screen overflow-hidden bg-[#160609] font-sans text-white">
       {/* Hero */}
       <section className="relative border-b border-white/10">
-        <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_80%_35%,rgba(217,18,34,0.14),transparent_48%)]" />
+        <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_80%_35%,rgba(155,15,6,0.14),transparent_48%)]" />
 
         <div className="relative mx-auto max-w-7xl px-5 py-24 sm:px-8 sm:py-32 lg:px-12 lg:py-36">
           <div className="max-w-3xl">
-            <p className="text-xs font-semibold uppercase tracking-[0.22em] text-[#D91222] sm:text-sm">
-              Security at AvendCrest
+            <p className="text-xs font-semibold uppercase tracking-[0.22em] text-[#D53E0F] sm:text-sm">
+              Security at InvestNovar
             </p>
 
             <h1 className="mt-5 text-4xl font-semibold leading-tight tracking-tight sm:text-5xl lg:text-6xl">
               Your digital assets deserve{" "}
-              <span className="text-[#D91222]">
+              <span className="text-[#D53E0F]">
                 careful attention.
               </span>
             </h1>
@@ -109,14 +108,14 @@ const Security: React.FC = () => {
             <p className="mt-6 max-w-2xl text-base leading-8 text-[#ADAEB0] sm:text-lg">
               Managing cryptocurrency requires awareness, responsible
               account practices and careful transaction handling. Learn
-              how to approach your AvendCrest account and digital assets
+              how to approach your InvestNovar account and digital assets
               with security in mind.
             </p>
 
             <div className="mt-9 flex flex-col gap-4 sm:flex-row">
               <a
                 href="#security-practices"
-                className="inline-flex items-center justify-center rounded-md bg-[#D91222] px-7 py-4 text-sm font-semibold text-white transition-colors hover:bg-[#b90f1d]"
+                className="inline-flex items-center justify-center rounded-md bg-[#9B0F06] px-7 py-4 text-sm font-semibold text-white transition-colors hover:bg-[#D53E0F]"
               >
                 Explore Security Practices
                 <span className="ml-3" aria-hidden="true">→</span>
@@ -126,7 +125,7 @@ const Security: React.FC = () => {
                 href="/why-avendcrest"
                 className="inline-flex items-center justify-center rounded-md border border-white/20 px-7 py-4 text-sm font-semibold text-white transition-colors hover:bg-white/5"
               >
-                About AvendCrest
+                About InvestNovar
               </a>
             </div>
           </div>
@@ -137,7 +136,7 @@ const Security: React.FC = () => {
       <section className="mx-auto max-w-7xl px-5 py-20 sm:px-8 sm:py-28 lg:px-12">
         <div className="grid gap-12 lg:grid-cols-2 lg:items-center lg:gap-20">
           <div>
-            <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#D91222]">
+            <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#D53E0F]">
               A responsible approach
             </p>
 
@@ -152,17 +151,17 @@ const Security: React.FC = () => {
             </p>
 
             <p className="mt-4 text-sm leading-8 text-[#ADAEB0] sm:text-base">
-              At AvendCrest, we want users to understand the importance
+              At InvestNovar, we want users to understand the importance
               of protecting their accounts, reviewing transaction details
               and being aware of the risks associated with digital assets.
             </p>
           </div>
 
-          <div className="relative overflow-hidden rounded-xl border border-white/10 bg-gradient-to-br from-[#1c2635] to-[#191f2a] p-7 sm:p-10">
-            <div className="absolute -right-16 -top-16 h-48 w-48 rounded-full bg-[#D91222]/10 blur-3xl" />
+          <div className="relative overflow-hidden rounded-xl border border-white/10 bg-gradient-to-br from-[#351418] to-[#291316] p-7 sm:p-10">
+            <div className="absolute -right-16 -top-16 h-48 w-48 rounded-full bg-[#5E0006]/10 blur-3xl" />
 
             <div className="relative">
-              <div className="flex h-16 w-16 items-center justify-center rounded-2xl border border-[#D91222]/20 bg-[#D91222]/10 text-3xl text-[#D91222]">
+              <div className="flex h-16 w-16 items-center justify-center rounded-2xl border border-[#9B0F06]/20 bg-[#9B0F06]/10 text-3xl text-[#D53E0F]">
                 ◈
               </div>
 
@@ -183,7 +182,7 @@ const Security: React.FC = () => {
                   "Keep your personal information private",
                 ].map((item) => (
                   <div key={item} className="flex items-center gap-3">
-                    <span className="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-[#D91222]/10 text-xs text-[#D91222]">
+                    <span className="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-[#9B0F06]/10 text-xs text-[#D53E0F]">
                       ✓
                     </span>
                     <span className="text-sm text-[#ADAEB0]">
@@ -200,11 +199,11 @@ const Security: React.FC = () => {
       {/* Security areas */}
       <section
         id="security-practices"
-        className="border-y border-white/10 bg-[#0f1115] scroll-mt-24"
+        className="border-y border-white/10 bg-[#1C0B0E] scroll-mt-24"
       >
         <div className="mx-auto max-w-7xl px-5 py-20 sm:px-8 sm:py-24 lg:px-12">
           <div className="max-w-2xl">
-            <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#D91222]">
+            <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#D53E0F]">
               Important areas
             </p>
 
@@ -222,10 +221,10 @@ const Security: React.FC = () => {
             {securityAreas.map((item) => (
               <article
                 key={item.number}
-                className="rounded-xl border border-white/10 bg-gradient-to-b from-[#1c2635] to-[#191f2a] p-6 transition-all duration-300 hover:-translate-y-1 hover:border-[#D91222]/40"
+                className="rounded-xl border border-white/10 bg-gradient-to-b from-[#351418] to-[#291316] p-6 transition-all duration-300 hover:-translate-y-1 hover:border-[#9B0F06]/40"
               >
                 <div className="flex items-center justify-between">
-                  <div className="flex h-12 w-12 items-center justify-center rounded-lg bg-[#D91222]/10 text-2xl text-[#D91222]">
+                  <div className="flex h-12 w-12 items-center justify-center rounded-lg bg-[#9B0F06]/10 text-2xl text-[#D53E0F]">
                     {item.icon}
                   </div>
 
@@ -251,7 +250,7 @@ const Security: React.FC = () => {
       <section className="mx-auto max-w-7xl px-5 py-20 sm:px-8 sm:py-28 lg:px-12">
         <div className="grid gap-12 lg:grid-cols-2 lg:items-center lg:gap-20">
           <div>
-            <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#D91222]">
+            <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#D53E0F]">
               Transaction awareness
             </p>
 
@@ -272,7 +271,7 @@ const Security: React.FC = () => {
             </p>
           </div>
 
-          <div className="rounded-xl border border-white/10 bg-gradient-to-br from-[#1c2635] to-[#191f2a] p-6 sm:p-8">
+          <div className="rounded-xl border border-white/10 bg-gradient-to-br from-[#351418] to-[#291316] p-6 sm:p-8">
             <h3 className="text-lg font-semibold text-white">
               Before completing a transaction
             </h3>
@@ -280,7 +279,7 @@ const Security: React.FC = () => {
             <div className="mt-7 space-y-7">
               {transactionSteps.map((step) => (
                 <div key={step.number} className="flex gap-4">
-                  <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-[#D91222]/10 text-xs font-bold text-[#D91222]">
+                  <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-[#9B0F06]/10 text-xs font-bold text-[#D53E0F]">
                     {step.number}
                   </span>
 
@@ -301,10 +300,10 @@ const Security: React.FC = () => {
       </section>
 
       {/* User responsibilities */}
-      <section className="border-y border-white/10 bg-[#0f1115]">
+      <section className="border-y border-white/10 bg-[#1C0B0E]">
         <div className="mx-auto max-w-7xl px-5 py-20 sm:px-8 sm:py-24 lg:px-12">
           <div className="mx-auto max-w-2xl text-center">
-            <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#D91222]">
+            <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#D53E0F]">
               Your responsibility
             </p>
 
@@ -322,9 +321,9 @@ const Security: React.FC = () => {
             {userPractices.map((item, index) => (
               <article
                 key={item.title}
-                className="rounded-xl border border-white/10 bg-gradient-to-b from-[#1c2635] to-[#191f2a] p-6"
+                className="rounded-xl border border-white/10 bg-gradient-to-b from-[#351418] to-[#291316] p-6"
               >
-                <span className="text-xs font-bold tracking-widest text-[#D91222]">
+                <span className="text-xs font-bold tracking-widest text-[#D53E0F]">
                   0{index + 1}
                 </span>
 
@@ -343,10 +342,10 @@ const Security: React.FC = () => {
 
       {/* Suspicious activity */}
       <section className="mx-auto max-w-7xl px-5 py-20 sm:px-8 sm:py-24 lg:px-12">
-        <div className="rounded-xl border border-[#D91222]/20 bg-gradient-to-br from-[#1c2635] to-[#191f2a] p-7 sm:p-10 lg:p-12">
+        <div className="rounded-xl border border-[#9B0F06]/20 bg-gradient-to-br from-[#351418] to-[#291316] p-7 sm:p-10 lg:p-12">
           <div className="grid gap-8 lg:grid-cols-[1fr_auto] lg:items-center">
             <div>
-              <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#D91222]">
+              <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#D53E0F]">
                 Stay alert
               </p>
 
@@ -358,7 +357,7 @@ const Security: React.FC = () => {
                 If you notice unfamiliar account activity, suspicious
                 messages or unexpected transaction instructions,
                 stop and verify the situation through an official
-                AvendCrest support channel. Never share your password
+                InvestNovar support channel. Never share your password
                 or authentication credentials with someone claiming
                 to be a support representative.
               </p>
@@ -366,7 +365,7 @@ const Security: React.FC = () => {
 
             <a
               href="/contact"
-              className="inline-flex items-center justify-center gap-3 rounded-md bg-[#D91222] px-7 py-4 text-sm font-semibold text-white transition-colors hover:bg-[#b90f1d]"
+              className="inline-flex items-center justify-center gap-3 rounded-md bg-[#9B0F06] px-7 py-4 text-sm font-semibold text-white transition-colors hover:bg-[#D53E0F]"
             >
               Contact Support
               <span aria-hidden="true">→</span>
@@ -376,7 +375,7 @@ const Security: React.FC = () => {
       </section>
 
       {/* Privacy */}
-      <section className="border-t border-white/10 bg-[#0f1115]">
+      <section className="border-t border-white/10 bg-[#1C0B0E]">
         <div className="mx-auto max-w-7xl px-5 py-16 sm:px-8 lg:px-12">
           <div className="flex flex-col gap-6 sm:flex-row sm:items-center sm:justify-between">
             <div className="max-w-2xl">
@@ -386,14 +385,14 @@ const Security: React.FC = () => {
 
               <p className="mt-3 text-sm leading-7 text-[#ADAEB0]">
                 Understand how your personal information is collected,
-                used and handled by reviewing the AvendCrest Privacy
+                used and handled by reviewing the InvestNovar Privacy
                 Policy.
               </p>
             </div>
 
             <a
               href="/privacy"
-              className="inline-flex shrink-0 items-center gap-3 text-sm font-semibold text-white transition-colors hover:text-[#D91222]"
+              className="inline-flex shrink-0 items-center gap-3 text-sm font-semibold text-white transition-colors hover:text-[#D53E0F]"
             >
               Read Privacy Policy
               <span aria-hidden="true">→</span>
@@ -404,11 +403,11 @@ const Security: React.FC = () => {
 
       {/* CTA */}
       <section className="relative overflow-hidden border-t border-white/10">
-        <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_50%_100%,rgba(217,18,34,0.14),transparent_60%)]" />
+        <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_50%_100%,rgba(155,15,6,0.14),transparent_60%)]" />
 
         <div className="relative mx-auto max-w-4xl px-5 py-24 text-center sm:px-8 sm:py-28">
           <h2 className="text-3xl font-semibold tracking-tight sm:text-4xl">
-            Make informed decisions with AvendCrest.
+            Make informed decisions with InvestNovar.
           </h2>
 
           <p className="mx-auto mt-5 max-w-2xl text-sm leading-7 text-[#ADAEB0] sm:text-base">
@@ -419,7 +418,7 @@ const Security: React.FC = () => {
           <div className="mt-9 flex flex-col justify-center gap-4 sm:flex-row">
             <a
               href="/signup"
-              className="rounded-md bg-[#D91222] px-8 py-4 text-sm font-semibold text-white transition-colors hover:bg-[#b90f1d]"
+              className="rounded-md bg-[#9B0F06] px-8 py-4 text-sm font-semibold text-white transition-colors hover:bg-[#D53E0F]"
             >
               Create an Account
             </a>
@@ -428,7 +427,7 @@ const Security: React.FC = () => {
               href="/why-avendcrest"
               className="rounded-md border border-white/20 px-8 py-4 text-sm font-semibold text-white transition-colors hover:bg-white/5"
             >
-              Explore AvendCrest
+              Explore InvestNovar
             </a>
           </div>
         </div>

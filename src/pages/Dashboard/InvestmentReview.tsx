@@ -1,4 +1,3 @@
-
 import { useMemo, useEffect, useState } from "react";
 import {
   ArrowLeft,
@@ -47,41 +46,41 @@ const formatDate = (date: Date) =>
   });
 
 const InvestmentReview = () => {
-const navigate = useNavigate();
-const [searchParams] = useSearchParams();
+  const navigate = useNavigate();
+  const [searchParams] = useSearchParams();
 
-const selectedPlanId = searchParams.get("plan");
+  const selectedPlanId = searchParams.get("plan");
 
-const [draft] = useState(() => {
-  if (!selectedPlanId) return null;
+  const [draft] = useState(() => {
+    if (!selectedPlanId) return null;
 
-  try {
-    const savedDraft = sessionStorage.getItem("investmentDraft");
+    try {
+      const savedDraft = sessionStorage.getItem("investmentDraft");
 
-    if (!savedDraft) return null;
+      if (!savedDraft) return null;
 
-    const parsedDraft = JSON.parse(savedDraft);
+      const parsedDraft = JSON.parse(savedDraft);
 
-    const isSupportedAsset = SUPPORTED_ASSETS.includes(
-      parsedDraft.asset
-    );
+      const isSupportedAsset = SUPPORTED_ASSETS.includes(
+        parsedDraft.asset
+      );
 
-    if (
-      parsedDraft.planId !== selectedPlanId ||
-      !isSupportedAsset
-    ) {
+      if (
+        parsedDraft.planId !== selectedPlanId ||
+        !isSupportedAsset
+      ) {
+        return null;
+      }
+
+      return parsedDraft;
+    } catch {
       return null;
     }
+  });
 
-    return parsedDraft;
-  } catch {
-    return null;
-  }
-});
+  const amount = Number(draft?.amount);
 
-const amount = Number(draft?.amount);
-
-const selectedAsset = draft?.asset as Asset | undefined;
+  const selectedAsset = draft?.asset as Asset | undefined;
 
   const {
     data: plansData,
@@ -234,7 +233,7 @@ const selectedAsset = draft?.asset as Asset | undefined;
           onClick={() =>
             navigate("/dashboard/plans")
           }
-          className="mt-5 rounded-lg bg-[#E1161F] px-5 py-2.5 text-sm font-semibold transition hover:bg-[#c9131b]"
+          className="mt-5 rounded-lg bg-[#9B0F06] px-5 py-2.5 text-sm font-semibold transition hover:bg-[#D53E0F]"
         >
           Browse Investment Plans
         </button>
@@ -245,7 +244,7 @@ const selectedAsset = draft?.asset as Asset | undefined;
   if (plansLoading || walletLoading) {
     return (
       <div className="flex min-h-[400px] flex-col items-center justify-center text-white">
-        <div className="mb-4 h-8 w-8 animate-spin rounded-full border-2 border-white/20 border-t-[#E1161F]" />
+        <div className="mb-4 h-8 w-8 animate-spin rounded-full border-2 border-white/20 border-t-[#9B0F06]" />
 
         <p className="text-sm text-white/50">
           Preparing your investment review...
@@ -273,7 +272,7 @@ const selectedAsset = draft?.asset as Asset | undefined;
             if (plansError) refetchPlans();
             if (walletError) refetchWallet();
           }}
-          className="mt-5 rounded-lg bg-[#E1161F] px-5 py-2.5 text-sm font-semibold transition hover:bg-[#c9131b]"
+          className="mt-5 rounded-lg bg-[#9B0F06] px-5 py-2.5 text-sm font-semibold transition hover:bg-[#D53E0F]"
         >
           Try Again
         </button>
@@ -297,7 +296,7 @@ const selectedAsset = draft?.asset as Asset | undefined;
         <button
           type="button"
           onClick={() => navigate("/dashboard/plans")}
-          className="mt-5 rounded-lg bg-[#E1161F] px-5 py-2.5 text-sm font-semibold transition hover:bg-[#c9131b]"
+          className="mt-5 rounded-lg bg-[#9B0F06] px-5 py-2.5 text-sm font-semibold transition hover:bg-[#D53E0F]"
         >
           Browse Plans
         </button>
@@ -422,7 +421,7 @@ const selectedAsset = draft?.asset as Asset | undefined;
           <button
             type="button"
             onClick={() => navigate("/dashboard/investments")}
-            className="mt-7 flex w-full items-center justify-center gap-2 rounded-lg bg-[#E1161F] px-6 py-3 text-sm font-semibold text-white transition hover:bg-[#c9131b]"
+            className="mt-7 flex w-full items-center justify-center gap-2 rounded-lg bg-[#9B0F06] px-6 py-3 text-sm font-semibold text-white transition hover:bg-[#D53E0F]"
           >
             View My Investments
             <ArrowRight size={17} />
@@ -467,7 +466,7 @@ const selectedAsset = draft?.asset as Asset | undefined;
             </h3>
           </div>
 
-          <div className="rounded-lg bg-[#E1161F]/10 p-3 text-[#ff6b70]">
+          <div className="rounded-lg bg-[#9B0F06]/10 p-3 text-[#D53E0F]">
             <TrendingUp size={22} />
           </div>
         </div>
@@ -760,7 +759,7 @@ const selectedAsset = draft?.asset as Asset | undefined;
           type="button"
           disabled={!isValidInvestment || isPending}
           onClick={handleConfirm}
-          className="flex items-center justify-center gap-2 rounded-lg bg-[#E1161F] px-7 py-3 text-sm font-semibold text-white transition hover:bg-[#c9131b] disabled:cursor-not-allowed disabled:opacity-40"
+          className="flex items-center justify-center gap-2 rounded-lg bg-[#9B0F06] px-7 py-3 text-sm font-semibold text-white transition hover:bg-[#D53E0F] disabled:cursor-not-allowed disabled:opacity-40"
         >
           {isPending ? (
             <>

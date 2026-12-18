@@ -56,17 +56,17 @@ const RateCards: React.FC<RateCardsProps> = ({
 }) => {
   return (
     <section
-      className={`relative overflow-hidden bg-[#15181e] px-5 py-20 sm:px-8 lg:px-12 lg:py-28 ${className}`}
+      className={`relative overflow-hidden bg-[#160609] px-5 py-20 sm:px-8 lg:px-12 lg:py-28 ${className}`}
     >
       {/* Background accents */}
-      <div className="pointer-events-none absolute -left-40 top-20 h-80 w-80 rounded-full bg-[#D91222]/10 blur-[120px]" />
-      <div className="pointer-events-none absolute -right-40 bottom-0 h-80 w-80 rounded-full bg-[#3B82F6]/10 blur-[120px]" />
+      <div className="pointer-events-none absolute -left-40 top-20 h-80 w-80 rounded-full bg-[#9B0F06]/10 blur-[120px]" />
+      <div className="pointer-events-none absolute -right-40 bottom-0 h-80 w-80 rounded-full bg-[#D53E0F]/10 blur-[120px]" />
 
       <div className="relative mx-auto max-w-7xl">
         <div className="mb-12 max-w-3xl sm:mb-16">
-          <span className="mb-4 inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.2em] text-[#D91222]">
-            <span className="h-px w-7 bg-[#D91222]" />
-            AvendCrest
+          <span className="mb-4 inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.2em] text-[#D53E0F]">
+            <span className="h-px w-7 bg-[#D53E0F]" />
+            InvestNovar
           </span>
 
           <h2 className="text-3xl font-semibold leading-tight tracking-tight text-white sm:text-4xl lg:text-5xl">
@@ -75,7 +75,7 @@ const RateCards: React.FC<RateCardsProps> = ({
 
           <p className="mt-5 max-w-2xl text-sm leading-7 text-[#ADAEB0] sm:text-base">
             Discover the tools and opportunities available through
-            AvendCrest. Review the details of each offering to find what
+            InvestNovar. Review the details of each offering to find what
             aligns with your goals.
           </p>
         </div>
@@ -84,12 +84,12 @@ const RateCards: React.FC<RateCardsProps> = ({
           {cards.map((card, index) => (
             <article
               key={`${card.intro}-${index}`}
-              className="group relative flex min-h-[340px] flex-col overflow-hidden rounded-2xl border border-white/[0.08] bg-gradient-to-br from-[#1c2635] via-[#191f2a] to-[#11151c] p-6 transition duration-300 hover:-translate-y-1 hover:border-white/20 hover:shadow-2xl hover:shadow-black/30 sm:p-8"
+              className="group relative flex min-h-[340px] flex-col overflow-hidden rounded-2xl border border-white/[0.08] bg-gradient-to-br from-[#351418] via-[#291316] to-[#1C0B0E] p-6 transition duration-300 hover:-translate-y-1 hover:border-[#9B0F06]/40 hover:shadow-2xl hover:shadow-black/30 sm:p-8"
             >
               {/* Card glow */}
               <div
                 className={`pointer-events-none absolute -right-16 -top-16 h-48 w-48 rounded-full blur-[80px] ${
-                  index === 1 ? "bg-[#3B82F6]/10" : "bg-[#D91222]/10"
+                  index === 1 ? "bg-[#D53E0F]/10" : "bg-[#9B0F06]/10"
                 }`}
               />
 
@@ -99,7 +99,7 @@ const RateCards: React.FC<RateCardsProps> = ({
                     {card.intro}
                   </span>
 
-                  <span className="flex h-9 w-9 items-center justify-center rounded-full border border-white/10 text-sm text-white/70 transition group-hover:border-[#D91222]/50 group-hover:text-[#D91222]">
+                  <span className="flex h-9 w-9 items-center justify-center rounded-full border border-white/10 text-sm text-white/70 transition group-hover:border-[#D53E0F]/50 group-hover:text-[#D53E0F]">
                     0{index + 1}
                   </span>
                 </div>
@@ -124,7 +124,7 @@ const RateCards: React.FC<RateCardsProps> = ({
                       key={itemIndex}
                       className="flex items-start gap-3"
                     >
-                      <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-[#D91222]" />
+                      <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-[#D53E0F]" />
                       <p className="text-sm leading-6 text-[#ADAEB0]">
                         {item}
                       </p>
@@ -135,7 +135,7 @@ const RateCards: React.FC<RateCardsProps> = ({
                 <div className="mt-auto border-t border-white/[0.08] pt-6">
                   <a
                     href={card.href}
-                    className="inline-flex items-center gap-3 text-sm font-semibold text-white transition-colors hover:text-[#D91222]"
+                    className="inline-flex items-center gap-3 text-sm font-semibold text-white transition-colors hover:text-[#D53E0F]"
                   >
                     {card.linkLabel}
                     <span className="text-lg transition-transform duration-300 group-hover:translate-x-1">

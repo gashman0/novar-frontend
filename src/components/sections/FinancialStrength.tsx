@@ -1,4 +1,3 @@
-
 import React from "react";
 
 export interface FinancialStrengthStat {
@@ -37,7 +36,7 @@ const defaultStats: FinancialStrengthStat[] = [
 ];
 
 const FinancialStrength: React.FC<FinancialStrengthProps> = ({
-  eyebrow = "The AvendCrest Standard",
+  eyebrow = "The InvestNovar Standard",
   title = "Built Around Transparency and Accountability.",
   description = "Trust is earned through clear communication, responsible practices, and access to the information needed to make informed decisions. We aim to make your experience straightforward at every step.",
   stats = defaultStats,
@@ -45,17 +44,17 @@ const FinancialStrength: React.FC<FinancialStrengthProps> = ({
 }) => {
   return (
     <section
-      className={`relative overflow-hidden bg-[#15181e] px-5 py-20 sm:px-8 lg:px-12 lg:py-28 ${className}`}
+      className={`relative overflow-hidden bg-[#160609] px-5 py-20 sm:px-8 lg:px-12 lg:py-28 ${className}`}
     >
       {/* Background lighting */}
-      <div className="pointer-events-none absolute -left-40 top-0 h-96 w-96 rounded-full bg-[#D91222]/10 blur-[140px]" />
-      <div className="pointer-events-none absolute -right-40 bottom-0 h-96 w-96 rounded-full bg-[#3B82F6]/10 blur-[140px]" />
+      <div className="pointer-events-none absolute -left-40 top-0 h-96 w-96 rounded-full bg-[#9B0F06]/10 blur-[140px]" />
+      <div className="pointer-events-none absolute -right-40 bottom-0 h-96 w-96 rounded-full bg-[#D53E0F]/10 blur-[140px]" />
 
       <div className="relative mx-auto grid max-w-7xl gap-14 lg:grid-cols-[0.9fr_1.1fr] lg:items-center lg:gap-20">
         {/* Main content */}
         <div>
-          <span className="mb-5 inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.2em] text-[#D91222]">
-            <span className="h-px w-7 bg-[#D91222]" />
+          <span className="mb-5 inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.2em] text-[#D53E0F]">
+            <span className="h-px w-7 bg-[#D53E0F]" />
             {eyebrow}
           </span>
 
@@ -68,7 +67,7 @@ const FinancialStrength: React.FC<FinancialStrengthProps> = ({
           </p>
 
           <div className="mt-9 flex items-center gap-3">
-            <span className="h-10 w-1 rounded-full bg-[#D91222]" />
+            <span className="h-10 w-1 rounded-full bg-[#D53E0F]" />
             <p className="max-w-md text-sm leading-6 text-white/80">
               Understand what you're investing in, the terms that apply,
               and the risks involved.
@@ -81,23 +80,23 @@ const FinancialStrength: React.FC<FinancialStrengthProps> = ({
           {stats.map((stat, index) => (
             <article
               key={`${stat.label}-${index}`}
-              className={`group relative overflow-hidden rounded-2xl border border-white/[0.08] bg-gradient-to-br from-[#1c2635] to-[#11151c] p-6 transition-all duration-300 hover:-translate-y-1 hover:border-white/20 sm:p-7 ${
+              className={`group relative overflow-hidden rounded-2xl border border-white/[0.08] bg-gradient-to-br from-[#351418] to-[#1C0B0E] p-6 transition-all duration-300 hover:-translate-y-1 hover:border-white/20 sm:p-7 ${
                 index === 0 ? "sm:col-span-2" : ""
               }`}
             >
               <div
                 className={`pointer-events-none absolute -right-12 -top-12 h-36 w-36 rounded-full blur-[70px] ${
-                  index === 1 ? "bg-[#3B82F6]/10" : "bg-[#D91222]/10"
+                  index === 1 ? "bg-[#D53E0F]/10" : "bg-[#9B0F06]/10"
                 }`}
               />
 
               <div className="relative">
                 <div className="mb-8 flex items-center justify-between">
                   <span className="text-xs font-semibold uppercase tracking-[0.16em] text-[#777d87]">
-                    AvendCrest
+                    InvestNovar
                   </span>
 
-                  <span className="text-sm font-medium text-[#D91222]">
+                  <span className="text-sm font-medium text-[#D53E0F]">
                     {stat.value}
                   </span>
                 </div>
@@ -115,7 +114,7 @@ const FinancialStrength: React.FC<FinancialStrengthProps> = ({
                 <div className="mt-7 h-px w-full bg-white/[0.08]">
                   <div
                     className={`h-px w-1/4 transition-all duration-500 group-hover:w-1/2 ${
-                      index === 1 ? "bg-[#3B82F6]" : "bg-[#D91222]"
+                      index === 1 ? "bg-[#D53E0F]" : "bg-[#9B0F06]"
                     }`}
                   />
                 </div>

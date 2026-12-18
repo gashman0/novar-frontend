@@ -1,4 +1,3 @@
-
 import {
   Wallet as WalletIcon,
   ArrowDownToLine,
@@ -93,7 +92,7 @@ const Wallet = () => {
     return (
       <div className="flex min-h-[400px] items-center justify-center text-white/60">
         <div className="text-center">
-          <div className="mx-auto mb-4 h-8 w-8 animate-spin rounded-full border-2 border-white/20 border-t-[#E1161F]" />
+          <div className="mx-auto mb-4 h-8 w-8 animate-spin rounded-full border-2 border-white/20 border-t-[#9B0F06]" />
           <p className="text-sm">Loading your wallet...</p>
         </div>
       </div>
@@ -111,7 +110,7 @@ const Wallet = () => {
         <button
           type="button"
           onClick={() => refetch()}
-          className="mt-5 rounded-lg bg-[#E1161F] px-5 py-2.5 text-sm font-semibold transition hover:bg-[#c9131b]"
+          className="mt-5 rounded-lg bg-[#9B0F06] px-5 py-2.5 text-sm font-semibold transition hover:bg-[#D53E0F]"
         >
           Try Again
         </button>
@@ -133,7 +132,7 @@ const Wallet = () => {
         <button
           type="button"
           onClick={() => navigate("/dashboard/wallet/deposit")}
-          className="flex items-center justify-center gap-2 rounded-lg bg-[#E1161F] px-5 py-3 text-sm font-semibold text-white transition hover:bg-[#c9131b]"
+          className="flex items-center justify-center gap-2 rounded-lg bg-[#9B0F06] px-5 py-3 text-sm font-semibold text-white transition hover:bg-[#D53E0F]"
         >
           <Plus size={18} />
           Deposit Funds
@@ -142,7 +141,7 @@ const Wallet = () => {
 
       {/* Total balance */}
       <div className="relative overflow-hidden rounded-2xl border border-white/10 bg-gradient-to-br from-[#242932] to-[#191d24] p-7">
-        <div className="absolute -right-12 -top-20 h-64 w-64 rounded-full bg-[#E1161F]/10 blur-3xl" />
+        <div className="absolute -right-12 -top-20 h-64 w-64 rounded-full bg-[#9B0F06]/10 blur-3xl" />
 
         <div className="relative">
           <div className="flex items-center gap-2 text-sm text-white/55">
@@ -158,34 +157,34 @@ const Wallet = () => {
             Combined USD value of your available crypto assets
           </p>
 
-<div className="mt-7 flex flex-wrap gap-3">
-  <button
-    type="button"
-    onClick={() => navigate("/dashboard/wallet/deposit")}
-    className="flex items-center gap-2 rounded-lg bg-[#E1161F] px-5 py-2.5 text-sm font-medium transition hover:bg-[#c9131b]"
-  >
-    <ArrowDownToLine size={17} />
-    Deposit
-  </button>
+          <div className="mt-7 flex flex-wrap gap-3">
+            <button
+              type="button"
+              onClick={() => navigate("/dashboard/wallet/deposit")}
+              className="flex items-center gap-2 rounded-lg bg-[#9B0F06] px-5 py-2.5 text-sm font-medium transition hover:bg-[#D53E0F]"
+            >
+              <ArrowDownToLine size={17} />
+              Deposit
+            </button>
 
-  <button
-    type="button"
-    onClick={() => navigate("/dashboard/wallet/withdraw")}
-    className="flex items-center gap-2 rounded-lg border border-white/15 px-5 py-2.5 text-sm font-medium text-white/75 transition hover:bg-white/5"
-  >
-    <ArrowUpFromLine size={17} />
-    Withdraw
-  </button>
+            <button
+              type="button"
+              onClick={() => navigate("/dashboard/wallet/withdraw")}
+              className="flex items-center gap-2 rounded-lg border border-white/15 px-5 py-2.5 text-sm font-medium text-white/75 transition hover:bg-white/5"
+            >
+              <ArrowUpFromLine size={17} />
+              Withdraw
+            </button>
 
-  <button
-    type="button"
-    onClick={() => navigate("/dashboard/transactions")}
-    className="flex items-center gap-2 rounded-lg border border-white/15 px-5 py-2.5 text-sm font-medium text-white/75 transition hover:bg-white/5"
-  >
-    <ArrowUpFromLine size={17} />
-    View Transactions
-  </button>
-</div>
+            <button
+              type="button"
+              onClick={() => navigate("/dashboard/transactions")}
+              className="flex items-center gap-2 rounded-lg border border-white/15 px-5 py-2.5 text-sm font-medium text-white/75 transition hover:bg-white/5"
+            >
+              <ArrowUpFromLine size={17} />
+              View Transactions
+            </button>
+          </div>
         </div>
       </div>
 

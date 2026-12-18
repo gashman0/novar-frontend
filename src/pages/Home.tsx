@@ -1,4 +1,3 @@
-
 import { useNavigate, Navigate } from "react-router-dom";
 import { Loader2 } from "lucide-react";
 import { useMe } from "../network/me/queries";
@@ -28,7 +27,7 @@ const Home = () => {
   }
 
   return (
-    <div className="min-h-screen bg-[#15181E]">
+    <div className="min-h-screen bg-[#160609]">
       <ScrollToHash />
 
       <NavBar
@@ -40,9 +39,9 @@ const Home = () => {
       {isPending && (
         <div
           role="status"
-          className="flex items-center justify-center gap-3 border-b border-white/5 bg-[#191f2a] px-4 py-3"
+          className="flex items-center justify-center gap-3 border-b border-white/5 bg-[#250F12] px-4 py-3"
         >
-          <Loader2 className="h-4 w-4 animate-spin text-[#D91222]" />
+          <Loader2 className="h-4 w-4 animate-spin text-[#D53E0F]" />
 
           <span className="text-sm text-[#ADAEB0]">
             Checking your account session...

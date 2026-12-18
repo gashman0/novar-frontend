@@ -1,4 +1,3 @@
-
 import React from "react";
 
 export interface Disclosure {
@@ -43,20 +42,20 @@ const defaultDisclosures: Disclosure[] = [
 
 const Disclosures: React.FC<DisclosuresProps> = ({
   title = "Important Information & Disclosures",
-  description = "Please take time to review the following information before using AvendCrest or making an investment decision.",
+  description = "Please take time to review the following information before using InvestNovar or making an investment decision.",
   disclosures = defaultDisclosures,
   className = "",
 }) => {
   return (
     <section
-      className={`relative overflow-hidden bg-[#0f1115] px-5 py-16 sm:px-8 lg:px-12 lg:py-20 ${className}`}
+      className={`relative overflow-hidden bg-[#160609] px-5 py-16 sm:px-8 lg:px-12 lg:py-20 ${className}`}
     >
-      <div className="pointer-events-none absolute -right-40 top-0 h-80 w-80 rounded-full bg-[#3B82F6]/[0.07] blur-[120px]" />
+      <div className="pointer-events-none absolute -right-40 top-0 h-80 w-80 rounded-full bg-[#D53E0F]/[0.07] blur-[120px]" />
 
       <div className="relative mx-auto max-w-7xl">
         <div className="mb-10 max-w-3xl">
-          <span className="mb-4 inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.2em] text-[#D91222]">
-            <span className="h-px w-7 bg-[#D91222]" />
+          <span className="mb-4 inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.2em] text-[#D53E0F]">
+            <span className="h-px w-7 bg-[#D53E0F]" />
             Important Information
           </span>
 
@@ -73,10 +72,10 @@ const Disclosures: React.FC<DisclosuresProps> = ({
           {disclosures.map((disclosure, index) => (
             <article
               key={`${disclosure.title}-${index}`}
-              className="rounded-xl border border-white/[0.08] bg-gradient-to-br from-[#191f2a] to-[#11151c] p-5 sm:p-6"
+              className="rounded-xl border border-white/[0.08] bg-gradient-to-br from-[#351418] to-[#1C0B0E] p-5 sm:p-6"
             >
               <div className="mb-4 flex items-start gap-3">
-                <span className="mt-0.5 flex h-7 w-7 shrink-0 items-center justify-center rounded-full border border-[#D91222]/30 bg-[#D91222]/10 text-xs font-semibold text-[#D91222]">
+                <span className="mt-0.5 flex h-7 w-7 shrink-0 items-center justify-center rounded-full border border-[#9B0F06]/30 bg-[#9B0F06]/10 text-xs font-semibold text-[#D53E0F]">
                   {index + 1}
                 </span>
 

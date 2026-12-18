@@ -1,4 +1,3 @@
-
 import React, { useState } from "react";
 
 const enquiryTypes = [
@@ -24,7 +23,7 @@ const contactTopics = [
     description:
       "Find out more about funding your wallet and requesting withdrawals.",
     href: "/why-avendcrest",
-    linkLabel: "How AvendCrest works",
+    linkLabel: "How InvestNovar works",
   },
   {
     title: "Investment enquiries",
@@ -82,24 +81,24 @@ const Contact: React.FC = () => {
   };
 
   return (
-    <main className="min-h-screen overflow-hidden bg-[#15181e] font-sans text-white">
+    <main className="min-h-screen overflow-hidden bg-[#160609] font-sans text-white">
       {/* Hero */}
       <section className="relative border-b border-white/10">
-        <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_80%_35%,rgba(217,18,34,0.14),transparent_48%)]" />
+        <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_80%_35%,rgba(155,15,6,0.14),transparent_48%)]" />
 
         <div className="relative mx-auto max-w-7xl px-5 py-24 sm:px-8 sm:py-32 lg:px-12 lg:py-36">
           <div className="max-w-3xl">
-            <p className="text-xs font-semibold uppercase tracking-[0.22em] text-[#D91222] sm:text-sm">
+            <p className="text-xs font-semibold uppercase tracking-[0.22em] text-[#D53E0F] sm:text-sm">
               We're here to help
             </p>
 
             <h1 className="mt-5 text-4xl font-semibold leading-tight tracking-tight sm:text-5xl lg:text-6xl">
               Let's start a{" "}
-              <span className="text-[#D91222]">conversation.</span>
+              <span className="text-[#D53E0F]">conversation.</span>
             </h1>
 
             <p className="mt-6 max-w-2xl text-base leading-8 text-[#ADAEB0] sm:text-lg">
-              Have a question about AvendCrest? Need assistance with your
+              Have a question about InvestNovar? Need assistance with your
               account, wallet or investments? Send us a message and tell us
               how we can help.
             </p>
@@ -112,8 +111,8 @@ const Contact: React.FC = () => {
         <div className="grid gap-12 lg:grid-cols-[0.8fr_1.2fr] lg:gap-20">
           {/* Left information */}
           <div>
-            <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#D91222]">
-              Contact AvendCrest
+            <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#D53E0F]">
+              Contact InvestNovar
             </p>
 
             <h2 className="mt-4 text-3xl font-semibold tracking-tight sm:text-4xl">
@@ -128,7 +127,7 @@ const Contact: React.FC = () => {
 
             <div className="mt-10 space-y-7">
               <div className="flex gap-4">
-                <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-lg bg-[#D91222]/10 text-xl text-[#D91222]">
+                <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-lg bg-[#D53E0F]/10 text-xl text-[#D53E0F]">
                   ?
                 </div>
 
@@ -137,14 +136,14 @@ const Contact: React.FC = () => {
                     General enquiries
                   </h3>
                   <p className="mt-2 text-sm leading-7 text-[#ADAEB0]">
-                    Questions about AvendCrest, its services or how the
+                    Questions about InvestNovar, its services or how the
                     platform works.
                   </p>
                 </div>
               </div>
 
               <div className="flex gap-4">
-                <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-lg bg-[#D91222]/10 text-xl text-[#D91222]">
+                <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-lg bg-[#D53E0F]/10 text-xl text-[#D53E0F]">
                   ◈
                 </div>
 
@@ -160,7 +159,7 @@ const Contact: React.FC = () => {
               </div>
 
               <div className="flex gap-4">
-                <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-lg bg-[#D91222]/10 text-xl text-[#D91222]">
+                <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-lg bg-[#D53E0F]/10 text-xl text-[#D53E0F]">
                   !
                 </div>
 
@@ -175,7 +174,7 @@ const Contact: React.FC = () => {
                   </p>
                   <a
                     href="/security"
-                    className="mt-2 inline-flex items-center gap-2 text-sm font-semibold text-white transition-colors hover:text-[#D91222]"
+                    className="mt-2 inline-flex items-center gap-2 text-sm font-semibold text-white transition-colors hover:text-[#D53E0F]"
                   >
                     Security information
                     <span aria-hidden="true">→</span>
@@ -184,21 +183,21 @@ const Contact: React.FC = () => {
               </div>
             </div>
 
-            <div className="mt-10 rounded-xl border border-white/10 bg-gradient-to-br from-[#1c2635] to-[#191f2a] p-6">
+            <div className="mt-10 rounded-xl border border-white/10 bg-gradient-to-br from-[#351418] to-[#250F12] p-6">
               <h3 className="font-semibold text-white">
                 A quick reminder
               </h3>
 
               <p className="mt-3 text-sm leading-7 text-[#ADAEB0]">
                 Never include your password, private keys, seed phrase
-                or authentication codes in a contact message. AvendCrest
+                or authentication codes in a contact message. InvestNovar
                 support should not need these credentials to assist you.
               </p>
             </div>
           </div>
 
           {/* Contact form */}
-          <div className="rounded-xl border border-white/10 bg-gradient-to-b from-[#1c2635] to-[#191f2a] p-6 sm:p-9">
+          <div className="rounded-xl border border-white/10 bg-gradient-to-b from-[#351418] to-[#250F12] p-6 sm:p-9">
             <div className="mb-8">
               <h2 className="text-2xl font-semibold text-white">
                 Send us a message
@@ -216,7 +215,7 @@ const Contact: React.FC = () => {
                     htmlFor="contact-name"
                     className="mb-2 block text-sm font-medium text-white"
                   >
-                    Full name <span className="text-[#D91222]">*</span>
+                    Full name <span className="text-[#D53E0F]">*</span>
                   </label>
 
                   <input
@@ -229,7 +228,7 @@ const Contact: React.FC = () => {
                     autoComplete="name"
                     required
                     maxLength={100}
-                    className="w-full rounded-lg border border-white/10 bg-[#0f1115] px-4 py-3.5 text-sm text-white outline-none transition-colors placeholder:text-[#777b83] focus:border-[#D91222]"
+                    className="w-full rounded-lg border border-white/10 bg-[#160609] px-4 py-3.5 text-sm text-white outline-none transition-colors placeholder:text-[#777b83] focus:border-[#D53E0F]"
                   />
                 </div>
 
@@ -238,7 +237,7 @@ const Contact: React.FC = () => {
                     htmlFor="contact-email"
                     className="mb-2 block text-sm font-medium text-white"
                   >
-                    Email address <span className="text-[#D91222]">*</span>
+                    Email address <span className="text-[#D53E0F]">*</span>
                   </label>
 
                   <input
@@ -251,7 +250,7 @@ const Contact: React.FC = () => {
                     autoComplete="email"
                     required
                     maxLength={254}
-                    className="w-full rounded-lg border border-white/10 bg-[#0f1115] px-4 py-3.5 text-sm text-white outline-none transition-colors placeholder:text-[#777b83] focus:border-[#D91222]"
+                    className="w-full rounded-lg border border-white/10 bg-[#160609] px-4 py-3.5 text-sm text-white outline-none transition-colors placeholder:text-[#777b83] focus:border-[#D53E0F]"
                   />
                 </div>
               </div>
@@ -261,7 +260,7 @@ const Contact: React.FC = () => {
                   htmlFor="contact-type"
                   className="mb-2 block text-sm font-medium text-white"
                 >
-                  Enquiry type <span className="text-[#D91222]">*</span>
+                  Enquiry type <span className="text-[#D53E0F]">*</span>
                 </label>
 
                 <select
@@ -270,7 +269,7 @@ const Contact: React.FC = () => {
                   value={formData.enquiryType}
                   onChange={handleChange}
                   required
-                  className="w-full rounded-lg border border-white/10 bg-[#0f1115] px-4 py-3.5 text-sm text-white outline-none transition-colors focus:border-[#D91222]"
+                  className="w-full rounded-lg border border-white/10 bg-[#160609] px-4 py-3.5 text-sm text-white outline-none transition-colors focus:border-[#D53E0F]"
                 >
                   {enquiryTypes.map((type) => (
                     <option key={type} value={type}>
@@ -285,7 +284,7 @@ const Contact: React.FC = () => {
                   htmlFor="contact-subject"
                   className="mb-2 block text-sm font-medium text-white"
                 >
-                  Subject <span className="text-[#D91222]">*</span>
+                  Subject <span className="text-[#D53E0F]">*</span>
                 </label>
 
                 <input
@@ -297,7 +296,7 @@ const Contact: React.FC = () => {
                   placeholder="What is your message about?"
                   required
                   maxLength={150}
-                  className="w-full rounded-lg border border-white/10 bg-[#0f1115] px-4 py-3.5 text-sm text-white outline-none transition-colors placeholder:text-[#777b83] focus:border-[#D91222]"
+                  className="w-full rounded-lg border border-white/10 bg-[#160609] px-4 py-3.5 text-sm text-white outline-none transition-colors placeholder:text-[#777b83] focus:border-[#D53E0F]"
                 />
               </div>
 
@@ -306,7 +305,7 @@ const Contact: React.FC = () => {
                   htmlFor="contact-message"
                   className="mb-2 block text-sm font-medium text-white"
                 >
-                  Your message <span className="text-[#D91222]">*</span>
+                  Your message <span className="text-[#D53E0F]">*</span>
                 </label>
 
                 <textarea
@@ -319,7 +318,7 @@ const Contact: React.FC = () => {
                   required
                   minLength={10}
                   maxLength={3000}
-                  className="w-full resize-y rounded-lg border border-white/10 bg-[#0f1115] px-4 py-3.5 text-sm leading-7 text-white outline-none transition-colors placeholder:text-[#777b83] focus:border-[#D91222]"
+                  className="w-full resize-y rounded-lg border border-white/10 bg-[#160609] px-4 py-3.5 text-sm leading-7 text-white outline-none transition-colors placeholder:text-[#777b83] focus:border-[#D53E0F]"
                 />
 
                 <p className="mt-2 text-right text-xs text-[#777b83]">
@@ -332,7 +331,7 @@ const Contact: React.FC = () => {
                 information will be handled in accordance with our{" "}
                 <a
                   href="/privacy"
-                  className="font-medium text-white underline underline-offset-4 hover:text-[#D91222]"
+                  className="font-medium text-white underline underline-offset-4 hover:text-[#D53E0F]"
                 >
                   Privacy Policy
                 </a>.
@@ -341,7 +340,7 @@ const Contact: React.FC = () => {
               {submissionMessage && (
                 <div
                   role="status"
-                  className="rounded-lg border border-[#D91222]/30 bg-[#D91222]/10 px-4 py-3 text-sm leading-6 text-white"
+                  className="rounded-lg border border-[#9B0F06]/30 bg-[#9B0F06]/10 px-4 py-3 text-sm leading-6 text-white"
                 >
                   {submissionMessage}
                 </div>
@@ -349,7 +348,7 @@ const Contact: React.FC = () => {
 
               <button
                 type="submit"
-                className="flex w-full items-center justify-center gap-3 rounded-md bg-[#D91222] px-6 py-4 text-sm font-semibold text-white transition-colors hover:bg-[#b90f1d] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white"
+                className="flex w-full items-center justify-center gap-3 rounded-md bg-[#9B0F06] px-6 py-4 text-sm font-semibold text-white transition-colors hover:bg-[#D53E0F] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white"
               >
                 Send Message
                 <span aria-hidden="true">→</span>
@@ -365,10 +364,10 @@ const Contact: React.FC = () => {
       </section>
 
       {/* Helpful links */}
-      <section className="border-y border-white/10 bg-[#0f1115]">
+      <section className="border-y border-white/10 bg-[#1C0B0E]">
         <div className="mx-auto max-w-7xl px-5 py-20 sm:px-8 sm:py-24 lg:px-12">
           <div className="max-w-2xl">
-            <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#D91222]">
+            <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#D53E0F]">
               Helpful resources
             </p>
 
@@ -386,7 +385,7 @@ const Contact: React.FC = () => {
             {contactTopics.map((topic) => (
               <article
                 key={topic.title}
-                className="rounded-xl border border-white/10 bg-gradient-to-b from-[#1c2635] to-[#191f2a] p-6"
+                className="rounded-xl border border-white/10 bg-gradient-to-b from-[#351418] to-[#250F12] p-6"
               >
                 <h3 className="text-lg font-semibold text-white">
                   {topic.title}
@@ -398,7 +397,7 @@ const Contact: React.FC = () => {
 
                 <a
                   href={topic.href}
-                  className="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-white transition-colors hover:text-[#D91222]"
+                  className="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-white transition-colors hover:text-[#D53E0F]"
                 >
                   {topic.linkLabel}
                   <span aria-hidden="true">→</span>
@@ -411,11 +410,11 @@ const Contact: React.FC = () => {
 
       {/* Final CTA */}
       <section className="relative overflow-hidden">
-        <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_50%_100%,rgba(217,18,34,0.14),transparent_60%)]" />
+        <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_50%_100%,rgba(155,15,6,0.14),transparent_60%)]" />
 
         <div className="relative mx-auto max-w-4xl px-5 py-20 text-center sm:px-8 sm:py-24">
           <h2 className="text-3xl font-semibold tracking-tight sm:text-4xl">
-            Explore AvendCrest.
+            Explore InvestNovar.
           </h2>
 
           <p className="mx-auto mt-5 max-w-2xl text-sm leading-7 text-[#ADAEB0] sm:text-base">
@@ -426,9 +425,9 @@ const Contact: React.FC = () => {
           <div className="mt-8 flex flex-col justify-center gap-4 sm:flex-row">
             <a
               href="/why-avendcrest"
-              className="rounded-md bg-[#D91222] px-8 py-4 text-sm font-semibold text-white transition-colors hover:bg-[#b90f1d]"
+              className="rounded-md bg-[#9B0F06] px-8 py-4 text-sm font-semibold text-white transition-colors hover:bg-[#D53E0F]"
             >
-              Discover AvendCrest
+              Discover InvestNovar
             </a>
 
             <a

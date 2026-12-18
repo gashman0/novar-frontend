@@ -60,7 +60,7 @@ function ArrowRight() {
 
 export default function Products({
   backgroundSrc,
-  eyebrow = "Explore AvendCrest",
+  eyebrow = "Explore InvestNovar",
   title = "Opportunities for Your Financial Journey",
   products = DEFAULT_PRODUCTS,
   exploreHref = "#investment-plans",
@@ -70,7 +70,7 @@ export default function Products({
   return (
     <section
       aria-labelledby="products-heading"
-      className={`relative isolate w-full overflow-hidden bg-[#15181e] font-sans text-white antialiased ${className}`}
+      className={`relative isolate w-full overflow-hidden bg-[#160609] font-sans text-white antialiased ${className}`}
     >
       {/* Background imagery */}
 
@@ -87,21 +87,21 @@ export default function Products({
 
         {/* Dark overlays */}
 
-        <div className="absolute inset-0 bg-gradient-to-b from-[#15181e] via-[#15181e]/35 to-[#15181e]" />
+        <div className="absolute inset-0 bg-gradient-to-b from-[#160609] via-[#250609]/35 to-[#160609]" />
 
-        <div className="absolute inset-0 bg-[#15181e]/20" />
+        <div className="absolute inset-0 bg-[#160609]/20" />
 
-        <div className="absolute inset-x-0 top-0 h-48 bg-gradient-to-b from-[#15181e] to-transparent" />
+        <div className="absolute inset-x-0 top-0 h-48 bg-gradient-to-b from-[#160609] to-transparent" />
 
-        <div className="absolute inset-x-0 bottom-0 h-48 bg-gradient-to-t from-[#15181e] to-transparent" />
+        <div className="absolute inset-x-0 bottom-0 h-48 bg-gradient-to-t from-[#160609] to-transparent" />
 
-        <div className="absolute inset-y-0 left-0 w-[12%] bg-gradient-to-r from-[#15181e] to-transparent" />
+        <div className="absolute inset-y-0 left-0 w-[12%] bg-gradient-to-r from-[#160609] to-transparent" />
 
-        <div className="absolute inset-y-0 right-0 w-[12%] bg-gradient-to-l from-[#15181e] to-transparent" />
+        <div className="absolute inset-y-0 right-0 w-[12%] bg-gradient-to-l from-[#160609] to-transparent" />
 
         {/* Ambient lighting */}
 
-        <div className="absolute left-1/2 top-1/2 h-[350px] w-[650px] -translate-x-1/2 -translate-y-1/2 rounded-full bg-[#244b7a]/15 blur-[130px]" />
+        <div className="absolute left-1/2 top-1/2 h-[350px] w-[650px] -translate-x-1/2 -translate-y-1/2 rounded-full bg-[#9B0F06]/[0.15] blur-[130px]" />
       </div>
 
       <div className="mx-auto flex min-h-[650px] w-full max-w-[1500px] flex-col items-center px-5 pb-14 pt-16 text-center sm:min-h-[760px] sm:px-8 sm:pb-20 sm:pt-20 lg:min-h-[850px] lg:pb-20 lg:pt-24">
@@ -110,7 +110,7 @@ export default function Products({
 
         <div className="flex w-full flex-col items-center">
           <p className="flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.2em] text-white/70 sm:text-sm">
-            <GlobeSearchIcon className="h-5 w-5 text-[#3B82F6]" />
+            <GlobeSearchIcon className="h-5 w-5 text-[#D53E0F]" />
             {eyebrow}
           </p>
 
@@ -134,9 +134,9 @@ export default function Products({
             <li key={product.label}>
               <a
                 href={product.href}
-                className="group inline-flex min-h-11 items-center gap-2 border border-white/15 bg-white/[0.04] px-4 py-3 text-xs font-medium text-white/85 transition-all duration-200 hover:border-[#3B82F6]/60 hover:bg-white/[0.09] hover:text-white sm:px-5 sm:text-sm"
+                className="group inline-flex min-h-11 items-center gap-2 border border-white/15 bg-white/[0.04] px-4 py-3 text-xs font-medium text-white/85 transition-all duration-200 hover:border-[#9B0F06]/60 hover:bg-white/[0.09] hover:text-white sm:px-5 sm:text-sm"
               >
-                <span className="text-[10px] text-[#3B82F6]">
+                <span className="text-[10px] text-[#D53E0F]">
                   0{index + 1}
                 </span>
 
@@ -152,7 +152,7 @@ export default function Products({
 
         <a
           href={exploreHref}
-          className="group mt-9 inline-flex items-center gap-3 text-sm font-semibold text-white transition-colors hover:text-[#3B82F6]"
+          className="group mt-9 inline-flex items-center gap-3 text-sm font-semibold text-white transition-colors hover:text-[#D53E0F]"
         >
           Explore Our Offerings
           <ArrowRight />
@@ -166,7 +166,7 @@ export default function Products({
               {footerTitle}
             </h3>
 
-            <div className="mx-auto mt-6 h-[3px] w-16 bg-[#D91222]" />
+            <div className="mx-auto mt-6 h-[3px] w-16 bg-[#D53E0F]" />
           </div>
         )}
       </div>

@@ -1,4 +1,3 @@
-
 import React from "react";
 
 export interface AiIntegrationProps {
@@ -24,24 +23,24 @@ const AiIntegration: React.FC<AiIntegrationProps> = ({
   title = "Bring AI Into Your Research Workflow.",
   description = "Artificial intelligence tools can help you explore financial topics, understand market information, and organise your research. Use them alongside your own judgement when evaluating investment opportunities.",
   imageSrc,
-  imageAlt = "AvendCrest investment dashboard",
+  imageAlt = "InvestNovar investment dashboard",
   tools = defaultTools,
   className = "",
   onGetStarted,
 }) => {
   return (
     <section
-      className={`relative overflow-hidden bg-[#0f1115] px-5 py-20 sm:px-8 lg:px-12 lg:py-28 ${className}`}
+      className={`relative overflow-hidden bg-[#160609] px-5 py-20 sm:px-8 lg:px-12 lg:py-28 ${className}`}
     >
       {/* Background effects */}
-      <div className="pointer-events-none absolute -left-40 top-10 h-96 w-96 rounded-full bg-[#3B82F6]/10 blur-[140px]" />
-      <div className="pointer-events-none absolute -right-40 bottom-0 h-96 w-96 rounded-full bg-[#D91222]/10 blur-[140px]" />
+      <div className="pointer-events-none absolute -left-40 top-10 h-96 w-96 rounded-full bg-[#5E0006]/10 blur-[140px]" />
+      <div className="pointer-events-none absolute -right-40 bottom-0 h-96 w-96 rounded-full bg-[#D53E0F]/10 blur-[140px]" />
 
       <div className="relative mx-auto grid max-w-7xl items-center gap-14 lg:grid-cols-2 lg:gap-20">
         {/* Text content */}
         <div>
-          <span className="mb-5 inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.2em] text-[#D91222]">
-            <span className="h-px w-7 bg-[#D91222]" />
+          <span className="mb-5 inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.2em] text-[#D53E0F]">
+            <span className="h-px w-7 bg-[#D53E0F]" />
             {eyebrow}
           </span>
 
@@ -63,7 +62,7 @@ const AiIntegration: React.FC<AiIntegrationProps> = ({
               {tools.map((tool, index) => (
                 <span
                   key={`${tool}-${index}`}
-                  className="inline-flex items-center rounded-lg border border-white/10 bg-[#191f2a] px-4 py-2.5 text-sm font-medium text-white/90 transition-colors hover:border-white/20 hover:bg-[#202938]"
+                  className="inline-flex items-center rounded-lg border border-white/10 bg-[#291316] px-4 py-2.5 text-sm font-medium text-white/90 transition-colors hover:border-white/20 hover:bg-[#351418]"
                 >
                   {tool}
                 </span>
@@ -77,7 +76,7 @@ const AiIntegration: React.FC<AiIntegrationProps> = ({
               <button
                 type="button"
                 onClick={onGetStarted}
-                className="inline-flex min-h-12 items-center justify-center gap-3 rounded-md bg-[#D91222] px-7 py-3 text-sm font-semibold text-white transition-colors hover:bg-[#b80f1d] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
+                className="inline-flex min-h-12 items-center justify-center gap-3 rounded-md bg-[#9B0F06] px-7 py-3 text-sm font-semibold text-white transition-colors hover:bg-[#D53E0F] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
               >
                 Get Started
                 <span className="text-lg">→</span>
@@ -85,7 +84,7 @@ const AiIntegration: React.FC<AiIntegrationProps> = ({
             ) : (
               <a
                 href="/signup"
-                className="inline-flex min-h-12 items-center justify-center gap-3 rounded-md bg-[#D91222] px-7 py-3 text-sm font-semibold text-white transition-colors hover:bg-[#b80f1d] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
+                className="inline-flex min-h-12 items-center justify-center gap-3 rounded-md bg-[#9B0F06] px-7 py-3 text-sm font-semibold text-white transition-colors hover:bg-[#D53E0F] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
               >
                 Get Started
                 <span className="text-lg">→</span>
@@ -103,9 +102,9 @@ const AiIntegration: React.FC<AiIntegrationProps> = ({
 
         {/* Visual panel */}
         <div className="relative">
-          <div className="pointer-events-none absolute -inset-4 rounded-3xl bg-gradient-to-br from-[#3B82F6]/10 via-transparent to-[#D91222]/10 blur-2xl" />
+          <div className="pointer-events-none absolute -inset-4 rounded-3xl bg-gradient-to-br from-[#5E0006]/10 via-transparent to-[#D53E0F]/10 blur-2xl" />
 
-          <div className="relative overflow-hidden rounded-2xl border border-white/10 bg-gradient-to-br from-[#1c2635] to-[#11151c] p-5 shadow-2xl shadow-black/40 sm:p-8">
+          <div className="relative overflow-hidden rounded-2xl border border-white/10 bg-gradient-to-br from-[#351418] to-[#1C0B0E] p-5 shadow-2xl shadow-black/40 sm:p-8">
             <div className="mb-8 flex items-center justify-between border-b border-white/10 pb-5">
               <div>
                 <p className="text-sm font-semibold text-white">
@@ -116,10 +115,10 @@ const AiIntegration: React.FC<AiIntegrationProps> = ({
                 </p>
               </div>
 
-              <div className="flex h-10 w-10 items-center justify-center rounded-xl border border-[#3B82F6]/30 bg-[#3B82F6]/10">
+              <div className="flex h-10 w-10 items-center justify-center rounded-xl border border-[#D53E0F]/30 bg-[#D53E0F]/10">
                 <svg
                   viewBox="0 0 24 24"
-                  className="h-5 w-5 text-[#3B82F6]"
+                  className="h-5 w-5 text-[#D53E0F]"
                   fill="none"
                   stroke="currentColor"
                   strokeWidth="1.6"
@@ -141,24 +140,24 @@ const AiIntegration: React.FC<AiIntegrationProps> = ({
                 className="mb-8 block max-h-[360px] w-full rounded-xl border border-white/10 object-cover object-top"
               />
             ) : (
-              <div className="mb-8 rounded-xl border border-white/[0.08] bg-[#0f1115]/70 p-5 sm:p-6">
+              <div className="mb-8 rounded-xl border border-white/[0.08] bg-[#160609]/70 p-5 sm:p-6">
                 <div className="mb-5 flex items-center gap-2">
-                  <span className="h-2 w-2 rounded-full bg-[#D91222]" />
+                  <span className="h-2 w-2 rounded-full bg-[#D53E0F]" />
                   <span className="text-xs font-medium text-[#ADAEB0]">
                     Research workflow
                   </span>
                 </div>
 
                 <div className="space-y-4">
-                  <div className="max-w-[85%] rounded-xl rounded-tl-none border border-white/10 bg-[#1c2635] p-4">
+                  <div className="max-w-[85%] rounded-xl rounded-tl-none border border-white/10 bg-[#291316] p-4">
                     <p className="text-xs leading-6 text-white/80 sm:text-sm">
                       What factors should I research before evaluating an
                       investment opportunity?
                     </p>
                   </div>
 
-                  <div className="ml-auto max-w-[90%] rounded-xl rounded-tr-none border border-[#3B82F6]/20 bg-[#172338] p-4">
-                    <p className="text-xs leading-6 text-[#c4d5f5] sm:text-sm">
+                  <div className="ml-auto max-w-[90%] rounded-xl rounded-tr-none border border-[#9B0F06]/20 bg-[#250F12] p-4">
+                    <p className="text-xs leading-6 text-[#EED9B9] sm:text-sm">
                       Consider the business model, financial position,
                       risks, fees, market conditions, and the terms of
                       the investment.
@@ -166,7 +165,7 @@ const AiIntegration: React.FC<AiIntegrationProps> = ({
                   </div>
 
                   <div className="flex items-center gap-2 pt-1">
-                    <span className="h-1.5 w-1.5 rounded-full bg-[#D91222]" />
+                    <span className="h-1.5 w-1.5 rounded-full bg-[#D53E0F]" />
                     <span className="text-[10px] uppercase tracking-[0.16em] text-[#777d87]">
                       Illustrative example
                     </span>

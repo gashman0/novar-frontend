@@ -1,4 +1,3 @@
-
 import React, { useMemo, useState } from "react";
 import { Link } from "react-router-dom";
 import {
@@ -22,24 +21,24 @@ const faqCategories = [
     icon: CircleHelp,
     questions: [
       {
-        question: "What is AvendCrest?",
+        question: "What is InvestNovar?",
         answer:
-          "AvendCrest is a digital asset investment platform that brings together supported cryptocurrency wallets, investment plans, and account management tools. Users can explore available plans and manage relevant account activity through the platform.",
+          "InvestNovar is a digital asset investment platform that brings together supported cryptocurrency wallets, investment plans, and account management tools. Users can explore available plans and manage relevant account activity through the platform.",
       },
       {
-        question: "How does AvendCrest work?",
+        question: "How does InvestNovar work?",
         answer:
           "Users create an account, fund their platform wallet using a supported digital asset, review available investment plans, and choose a plan that suits their preferences. During the investment period, users can monitor their investment activity. At maturity, the principal and earned ROI are credited to the platform wallet according to the applicable plan terms.",
       },
       {
-        question: "Who can use AvendCrest?",
+        question: "Who can use InvestNovar?",
         answer:
           "Availability depends on applicable laws, regulations, and platform requirements in your location. Users should confirm that they are legally permitted to access digital asset investment services before creating an account or depositing funds.",
       },
       {
-        question: "Does AvendCrest have a mobile app?",
+        question: "Does InvestNovar have a mobile app?",
         answer:
-          "You can access the AvendCrest website through a compatible web browser. Information about any separate mobile application should be obtained from AvendCrest's official announcements.",
+          "You can access the InvestNovar website through a compatible web browser. Information about any separate mobile application should be obtained from InvestNovar's official announcements.",
       },
     ],
   },
@@ -51,7 +50,7 @@ const faqCategories = [
       {
         question: "How do I create an account?",
         answer:
-          "Visit the AvendCrest signup page and follow the registration instructions. Provide the requested information and complete any account setup or verification steps presented to you.",
+          "Visit the InvestNovar signup page and follow the registration instructions. Provide the requested information and complete any account setup or verification steps presented to you.",
       },
       {
         question: "I cannot access my account. What should I do?",
@@ -71,12 +70,12 @@ const faqCategories = [
     icon: Wallet,
     questions: [
       {
-        question: "Which cryptocurrencies does AvendCrest support?",
+        question: "Which cryptocurrencies does InvestNovar support?",
         answer:
           "The currently supported assets are Bitcoin (BTC), Ethereum (ETH), Solana (SOL), BNB, and Tether (USDT). Supported networks and availability may vary by asset, so always check the deposit instructions displayed in your account before transferring funds.",
       },
       {
-        question: "How do I fund my AvendCrest wallet?",
+        question: "How do I fund my InvestNovar wallet?",
         answer:
           "Log in to your account, open the deposit section, select the asset and supported network, and follow the instructions shown. Make sure the asset and network match the deposit details exactly before sending funds.",
       },
@@ -125,7 +124,7 @@ const faqCategories = [
       {
         question: "What happens when my investment matures?",
         answer:
-          "At the end of the investment term, the principal and earned ROI are credited to your AvendCrest wallet according to the applicable plan terms. You can then review your available wallet balance and submit a withdrawal request through the supported process.",
+          "At the end of the investment term, the principal and earned ROI are credited to your InvestNovar wallet according to the applicable plan terms. You can then review your available wallet balance and submit a withdrawal request through the supported process.",
       },
       {
         question: "Are investment returns guaranteed?",
@@ -167,24 +166,24 @@ const faqCategories = [
     icon: ShieldCheck,
     questions: [
       {
-        question: "How can I protect my AvendCrest account?",
+        question: "How can I protect my InvestNovar account?",
         answer:
           "Use a strong, unique password, keep your login credentials private, secure your email account, and avoid logging in through suspicious links. Use any additional account security features made available by the platform.",
       },
       {
-        question: "Will AvendCrest ask for my private keys or recovery phrase?",
+        question: "Will InvestNovar ask for my private keys or recovery phrase?",
         answer:
-          "Never share your wallet private keys or recovery phrase with anyone claiming to represent AvendCrest. These credentials give control over your wallet and should remain private.",
+          "Never share your wallet private keys or recovery phrase with anyone claiming to represent InvestNovar. These credentials give control over your wallet and should remain private.",
       },
       {
         question: "What should I do if I notice suspicious activity?",
         answer:
-          "Contact AvendCrest through the official Contact page as soon as possible. Include relevant account or transaction information, but never send your password, private keys, recovery phrase, or authentication codes.",
+          "Contact InvestNovar through the official Contact page as soon as possible. Include relevant account or transaction information, but never send your password, private keys, recovery phrase, or authentication codes.",
       },
       {
         question: "Where can I learn more about platform security?",
         answer:
-          "Visit the AvendCrest Security page for general account safety information and recommendations.",
+          "Visit the InvestNovar Security page for general account safety information and recommendations.",
       },
     ],
   },
@@ -205,27 +204,27 @@ const FAQs = () => {
     (category) => category.id === activeCategory
   );
 
-const filteredQuestions = useMemo<FAQQuestion[]>(() => {
-  const normalizedSearch = searchTerm.trim().toLowerCase();
+  const filteredQuestions = useMemo<FAQQuestion[]>(() => {
+    const normalizedSearch = searchTerm.trim().toLowerCase();
 
-  if (!normalizedSearch) {
-    return currentCategory?.questions ?? [];
-  }
+    if (!normalizedSearch) {
+      return currentCategory?.questions ?? [];
+    }
 
-  return faqCategories.flatMap((category) =>
-    category.questions
-      .filter(
-        (item) =>
-          item.question.toLowerCase().includes(normalizedSearch) ||
-          item.answer.toLowerCase().includes(normalizedSearch)
-      )
-      .map((item) => ({
-        question: item.question,
-        answer: item.answer,
-        categoryLabel: category.label,
-      }))
-  );
-}, [activeCategory, currentCategory, searchTerm]);
+    return faqCategories.flatMap((category) =>
+      category.questions
+        .filter(
+          (item) =>
+            item.question.toLowerCase().includes(normalizedSearch) ||
+            item.answer.toLowerCase().includes(normalizedSearch)
+        )
+        .map((item) => ({
+          question: item.question,
+          answer: item.answer,
+          categoryLabel: category.label,
+        }))
+    );
+  }, [activeCategory, currentCategory, searchTerm]);
 
   const handleCategoryChange = (categoryId: string) => {
     setActiveCategory(categoryId);
@@ -240,32 +239,32 @@ const filteredQuestions = useMemo<FAQQuestion[]>(() => {
   };
 
   return (
-    <main className="min-h-screen overflow-hidden bg-[#15181E] text-white">
+    <main className="min-h-screen overflow-hidden bg-[#160609] text-white">
       {/* Hero */}
-      <section className="relative overflow-hidden border-b border-white/10 bg-[#0f1115]">
-        <div className="absolute -right-32 -top-40 h-[480px] w-[480px] rounded-full bg-[#D91222]/10 blur-[130px]" />
-        <div className="absolute -bottom-40 -left-32 h-[400px] w-[400px] rounded-full bg-blue-500/10 blur-[130px]" />
+      <section className="relative overflow-hidden border-b border-white/10 bg-[#1C0B0E]">
+        <div className="absolute -right-32 -top-40 h-[480px] w-[480px] rounded-full bg-[#9B0F06]/10 blur-[130px]" />
+        <div className="absolute -bottom-40 -left-32 h-[400px] w-[400px] rounded-full bg-[#5E0006]/10 blur-[130px]" />
 
         <div className="relative mx-auto max-w-7xl px-5 py-20 text-center sm:px-8 lg:px-12 lg:py-24">
-          <div className="mx-auto mb-6 flex h-14 w-14 items-center justify-center rounded-2xl bg-[#D91222]/10 text-[#D91222]">
+          <div className="mx-auto mb-6 flex h-14 w-14 items-center justify-center rounded-2xl bg-[#9B0F06]/10 text-[#D53E0F]">
             <CircleHelp size={28} />
           </div>
 
-          <p className="text-sm font-semibold uppercase tracking-[0.2em] text-[#D91222]">
+          <p className="text-sm font-semibold uppercase tracking-[0.2em] text-[#D53E0F]">
             Help Center
           </p>
 
           <h1 className="mt-5 text-4xl font-bold sm:text-5xl lg:text-6xl">
             Frequently Asked{" "}
-            <span className="text-[#D91222]">Questions.</span>
+            <span className="text-[#D53E0F]">Questions.</span>
           </h1>
 
           <p className="mx-auto mt-6 max-w-2xl text-base leading-8 text-[#ADAEB0] sm:text-lg">
-            Find answers to common questions about your AvendCrest account,
+            Find answers to common questions about your InvestNovar account,
             digital asset wallets, investment plans, deposits, and withdrawals.
           </p>
 
-          <div className="mx-auto mt-9 flex max-w-xl items-center gap-3 rounded-xl border border-white/10 bg-[#191f2a] px-4 py-3.5 focus-within:border-[#D91222]/60">
+          <div className="mx-auto mt-9 flex max-w-xl items-center gap-3 rounded-xl border border-white/10 bg-[#291316] px-4 py-3.5 focus-within:border-[#9B0F06]/60">
             <Search size={20} className="shrink-0 text-[#ADAEB0]" />
 
             <input
@@ -314,13 +313,13 @@ const filteredQuestions = useMemo<FAQQuestion[]>(() => {
                     onClick={() => handleCategoryChange(category.id)}
                     className={`flex shrink-0 items-center gap-3 rounded-xl border px-4 py-3 text-left text-sm font-medium transition lg:w-full ${
                       isActive
-                        ? "border-[#D91222]/40 bg-[#D91222]/10 text-white"
-                        : "border-white/10 bg-[#191f2a]/60 text-[#ADAEB0] hover:border-white/20 hover:text-white"
+                        ? "border-[#9B0F06]/40 bg-[#9B0F06]/10 text-white"
+                        : "border-white/10 bg-[#291316]/60 text-[#ADAEB0] hover:border-white/20 hover:text-white"
                     }`}
                   >
                     <Icon
                       size={18}
-                      className={isActive ? "text-[#D91222]" : ""}
+                      className={isActive ? "text-[#D53E0F]" : ""}
                     />
                     {category.label}
                   </button>
@@ -333,7 +332,7 @@ const filteredQuestions = useMemo<FAQQuestion[]>(() => {
           <div>
             <div className="mb-7 flex flex-wrap items-center justify-between gap-3">
               <div>
-                <p className="text-sm text-[#D91222]">
+                <p className="text-sm text-[#D53E0F]">
                   {searchTerm ? "Search results" : "Frequently asked questions"}
                 </p>
 
@@ -358,8 +357,8 @@ const filteredQuestions = useMemo<FAQQuestion[]>(() => {
                       key={item.question}
                       className={`overflow-hidden rounded-2xl border transition ${
                         isOpen
-                          ? "border-[#D91222]/40 bg-[#191f2a]"
-                          : "border-white/10 bg-[#191f2a]/60 hover:border-white/20"
+                          ? "border-[#9B0F06]/40 bg-[#291316]"
+                          : "border-white/10 bg-[#291316]/60 hover:border-white/20"
                       }`}
                     >
                       <button
@@ -375,7 +374,7 @@ const filteredQuestions = useMemo<FAQQuestion[]>(() => {
                         <span
                           className={`flex h-9 w-9 shrink-0 items-center justify-center rounded-full transition ${
                             isOpen
-                              ? "bg-[#D91222] text-white"
+                              ? "bg-[#9B0F06] text-white"
                               : "bg-white/5 text-[#ADAEB0]"
                           }`}
                         >
@@ -391,7 +390,7 @@ const filteredQuestions = useMemo<FAQQuestion[]>(() => {
                       {isOpen && (
                         <div className="border-t border-white/10 px-5 pb-6 pt-5 sm:px-6">
                           {"categoryLabel" in item && (
-                            <p className="mb-3 text-xs font-semibold uppercase tracking-wider text-[#D91222]">
+                            <p className="mb-3 text-xs font-semibold uppercase tracking-wider text-[#D53E0F]">
                               {item.categoryLabel}
                             </p>
                           )}
@@ -406,7 +405,7 @@ const filteredQuestions = useMemo<FAQQuestion[]>(() => {
                 })}
               </div>
             ) : (
-              <div className="rounded-2xl border border-white/10 bg-[#191f2a]/60 px-6 py-14 text-center">
+              <div className="rounded-2xl border border-white/10 bg-[#291316]/60 px-6 py-14 text-center">
                 <Search
                   size={30}
                   className="mx-auto text-[#ADAEB0]"
@@ -423,7 +422,7 @@ const filteredQuestions = useMemo<FAQQuestion[]>(() => {
                 <button
                   type="button"
                   onClick={() => setSearchTerm("")}
-                  className="mt-5 text-sm font-semibold text-[#D91222] hover:text-red-400"
+                  className="mt-5 text-sm font-semibold text-[#D53E0F] hover:text-[#EED9B9]"
                 >
                   Clear search
                 </button>
@@ -434,16 +433,16 @@ const filteredQuestions = useMemo<FAQQuestion[]>(() => {
       </section>
 
       {/* Helpful links */}
-      <section className="border-y border-white/10 bg-[#0f1115]">
+      <section className="border-y border-white/10 bg-[#1C0B0E]">
         <div className="mx-auto grid max-w-7xl gap-5 px-5 py-14 sm:px-8 md:grid-cols-2 lg:px-12">
           <Link
             to="/how-it-works"
-            className="group flex items-center justify-between gap-5 rounded-2xl border border-white/10 bg-[#191f2a]/70 p-6 transition hover:border-[#D91222]/40"
+            className="group flex items-center justify-between gap-5 rounded-2xl border border-white/10 bg-[#291316]/70 p-6 transition hover:border-[#9B0F06]/40"
           >
             <div>
-              <p className="text-sm text-[#D91222]">Learn More</p>
+              <p className="text-sm text-[#D53E0F]">Learn More</p>
               <h3 className="mt-2 text-lg font-semibold">
-                How AvendCrest Works
+                How InvestNovar Works
               </h3>
               <p className="mt-2 text-sm text-[#ADAEB0]">
                 Follow the process from registration to investment maturity.
@@ -452,16 +451,16 @@ const filteredQuestions = useMemo<FAQQuestion[]>(() => {
 
             <ArrowRight
               size={22}
-              className="shrink-0 text-[#ADAEB0] transition group-hover:translate-x-1 group-hover:text-[#D91222]"
+              className="shrink-0 text-[#ADAEB0] transition group-hover:translate-x-1 group-hover:text-[#D53E0F]"
             />
           </Link>
 
           <Link
             to="/security"
-            className="group flex items-center justify-between gap-5 rounded-2xl border border-white/10 bg-[#191f2a]/70 p-6 transition hover:border-[#D91222]/40"
+            className="group flex items-center justify-between gap-5 rounded-2xl border border-white/10 bg-[#291316]/70 p-6 transition hover:border-[#9B0F06]/40"
           >
             <div>
-              <p className="text-sm text-[#D91222]">Stay Informed</p>
+              <p className="text-sm text-[#D53E0F]">Stay Informed</p>
               <h3 className="mt-2 text-lg font-semibold">
                 Account Security
               </h3>
@@ -472,16 +471,16 @@ const filteredQuestions = useMemo<FAQQuestion[]>(() => {
 
             <ArrowRight
               size={22}
-              className="shrink-0 text-[#ADAEB0] transition group-hover:translate-x-1 group-hover:text-[#D91222]"
+              className="shrink-0 text-[#ADAEB0] transition group-hover:translate-x-1 group-hover:text-[#D53E0F]"
             />
           </Link>
         </div>
       </section>
 
       {/* Contact CTA */}
-      <section className="bg-[#0f1115]">
+      <section className="bg-[#1C0B0E]">
         <div className="mx-auto max-w-7xl px-5 py-16 text-center sm:px-8 lg:px-12">
-          <div className="mx-auto flex h-14 w-14 items-center justify-center rounded-2xl bg-[#D91222]/10 text-[#D91222]">
+          <div className="mx-auto flex h-14 w-14 items-center justify-center rounded-2xl bg-[#9B0F06]/10 text-[#D53E0F]">
             <MessageCircle size={27} />
           </div>
 
@@ -496,7 +495,7 @@ const filteredQuestions = useMemo<FAQQuestion[]>(() => {
 
           <Link
             to="/contact"
-            className="mt-8 inline-flex items-center gap-2 rounded-lg bg-[#D91222] px-6 py-3.5 text-sm font-semibold text-white transition hover:bg-red-700"
+            className="mt-8 inline-flex items-center gap-2 rounded-lg bg-[#9B0F06] px-6 py-3.5 text-sm font-semibold text-white transition hover:bg-[#D53E0F]"
           >
             Contact Support
             <ArrowRight size={18} />

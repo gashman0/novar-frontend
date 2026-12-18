@@ -1,4 +1,3 @@
-
 import { useState } from "react";
 import {
   Users,
@@ -106,8 +105,8 @@ const Referrals = () => {
     if (navigator.share) {
       try {
         await navigator.share({
-          title: "Join AvendCrest",
-          text: "Join me on AvendCrest using my referral link.",
+          title: "Join InvestNovar",
+          text: "Join me on InvestNovar using my referral link.",
           url: referralLink,
         });
       } catch (error) {
@@ -167,7 +166,7 @@ const Referrals = () => {
         <button
           type="button"
           onClick={() => refetch()}
-          className="mt-5 rounded-lg bg-[#E1161F] px-5 py-2.5 text-sm font-semibold transition hover:bg-[#c9131b]"
+          className="mt-5 rounded-lg bg-[#9B0F06] px-5 py-2.5 text-sm font-semibold transition hover:bg-[#D53E0F]"
         >
           Try Again
         </button>
@@ -182,16 +181,16 @@ const Referrals = () => {
         <h2 className="text-2xl font-semibold">Referrals</h2>
 
         <p className="mt-1 text-sm text-white/45">
-          Invite people to AvendCrest and earn fixed referral rewards.
+          Invite people to InvestNovar and earn fixed referral rewards.
         </p>
       </div>
 
       {/* Referral reward banner */}
       <div className="relative overflow-hidden rounded-2xl border border-white/10 bg-gradient-to-br from-[#242932] to-[#191d24] p-7 sm:p-8">
-        <div className="absolute -right-10 -top-20 h-64 w-64 rounded-full bg-[#E1161F]/10 blur-3xl" />
+        <div className="absolute -right-10 -top-20 h-64 w-64 rounded-full bg-[#9B0F06]/10 blur-3xl" />
 
         <div className="relative max-w-2xl">
-          <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-[#E1161F]/15 text-[#E1161F]">
+          <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-[#9B0F06]/15 text-[#D53E0F]">
             <Gift size={25} />
           </div>
 
@@ -256,7 +255,7 @@ const Referrals = () => {
       {/* Referral link */}
       <section className="rounded-xl border border-white/10 bg-[#1B1F27] p-6">
         <div className="flex items-center gap-3">
-          <div className="flex h-10 w-10 items-center justify-center rounded-lg bg-[#E1161F]/10 text-[#E1161F]">
+          <div className="flex h-10 w-10 items-center justify-center rounded-lg bg-[#9B0F06]/10 text-[#D53E0F]">
             <Share2 size={20} />
           </div>
 
@@ -280,7 +279,7 @@ const Referrals = () => {
             type="button"
             onClick={() => handleCopy(referralLink)}
             disabled={!referralLink}
-            className="flex items-center justify-center gap-2 rounded-lg bg-[#E1161F] px-5 py-3 text-sm font-semibold transition hover:bg-[#c9131b] disabled:cursor-not-allowed disabled:opacity-50"
+            className="flex items-center justify-center gap-2 rounded-lg bg-[#9B0F06] px-5 py-3 text-sm font-semibold transition hover:bg-[#D53E0F] disabled:cursor-not-allowed disabled:opacity-50"
           >
             {copied ? <Check size={17} /> : <Copy size={17} />}
             {copied ? "Copied!" : "Copy Link"}
@@ -532,7 +531,7 @@ const Referrals = () => {
             </h4>
 
             <p className="mt-1 text-sm leading-6 text-white/45">
-              AvendCrest offers a fixed 80 USDT reward for each
+              InvestNovar offers a fixed 80 USDT reward for each
               successful referral. A referral becomes successful
               when the referred user completes their first approved
               deposit. Each referred account can generate only one

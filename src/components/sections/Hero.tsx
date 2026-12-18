@@ -1,4 +1,6 @@
+
 import { useNavigate } from "react-router-dom";
+
 export interface HeroProps {
   onGetStarted?: () => void;
   disclosureHref?: string;
@@ -14,13 +16,13 @@ export default function Hero({
   return (
     <section
       aria-labelledby="hero-heading"
-      className={`relative w-full overflow-hidden bg-[#15181e] font-sans text-white antialiased ${className}`}
+      className={`relative w-full overflow-hidden bg-[#160609] font-sans text-white antialiased ${className}`}
     >
       {/* Background decoration */}
       <div aria-hidden="true" className="pointer-events-none absolute inset-0">
-        <div className="absolute left-1/2 top-0 h-[420px] w-[720px] -translate-x-1/2 rounded-full bg-[#263b5b]/20 blur-[120px]" />
+        <div className="absolute left-1/2 top-0 h-[420px] w-[720px] -translate-x-1/2 rounded-full bg-[#5E0006]/25 blur-[120px]" />
 
-        <div className="absolute inset-x-0 bottom-0 h-32 bg-gradient-to-t from-[#0f1115]/60 to-transparent" />
+        <div className="absolute inset-x-0 bottom-0 h-32 bg-gradient-to-t from-[#250609]/60 to-transparent" />
 
         <div className="absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-white/10 to-transparent" />
       </div>
@@ -28,9 +30,9 @@ export default function Hero({
       <div className="relative mx-auto flex w-full max-w-[1400px] flex-col items-center px-5 pb-12 pt-16 text-center sm:px-8 sm:pb-16 sm:pt-20 lg:pb-20 lg:pt-24">
         {/* Eyebrow */}
         <div className="mb-6 inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/[0.04] px-4 py-2">
-          <span className="h-2 w-2 rounded-full bg-[#D91222]" />
+          <span className="h-2 w-2 rounded-full bg-[#D53E0F]" />
           <span className="text-[11px] font-semibold uppercase tracking-[0.18em] text-white/70 sm:text-xs">
-            Welcome to AvendCrest
+            Welcome to InvestNovar
           </span>
         </div>
 
@@ -42,13 +44,13 @@ export default function Hero({
           Invest Smarter.
           <br className="hidden sm:block" />{" "}
           <span className="text-white">Build Your Financial</span>{" "}
-          <span className="text-[#D91222]">Future.</span>
+          <span className="text-[#D53E0F]">Future.</span>
         </h1>
 
         {/* Supporting text */}
         <p className="mt-7 max-w-[760px] text-balance text-[15px] leading-[1.8] text-white/65 sm:mt-8 sm:text-lg sm:leading-[1.85] lg:text-[20px]">
           Discover investment opportunities and take a more informed approach to
-          managing your financial journey with AvendCrest.
+          managing your financial journey with InvestNovar.
         </p>
 
         {/* CTA */}
@@ -56,7 +58,7 @@ export default function Hero({
           <button
             type="button"
             onClick={() => navigate("/signup")}
-            className="inline-flex h-12 w-full max-w-[280px] items-center justify-center gap-3 bg-[#D91222] px-8 text-sm font-semibold text-white transition-all duration-200 hover:bg-[#EF1A2C] hover:shadow-[0_8px_30px_rgba(217,18,34,0.2)] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white sm:w-auto"
+            className="inline-flex h-12 w-full max-w-[280px] items-center justify-center gap-3 bg-[#9B0F06] px-8 text-sm font-semibold text-white transition-all duration-200 hover:bg-[#D53E0F] hover:shadow-[0_8px_30px_rgba(155,15,6,0.25)] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white sm:w-auto"
           >
             Get Started
             <svg

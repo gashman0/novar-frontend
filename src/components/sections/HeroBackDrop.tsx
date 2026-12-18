@@ -14,16 +14,16 @@ interface Streak {
 }
 
 const STREAKS: Streak[] = [
-  { y: 245, color: "#3478E5", width: 2, opacity: 0.4 },
-  { y: 300, color: "#FFFFFF", width: 1.5, opacity: 0.35 },
-  { y: 350, color: "#8C2636", width: 18, opacity: 0.4 },
-  { y: 385, color: "#D91222", width: 10, opacity: 0.8 },
-  { y: 415, color: "#FF4654", width: 3, opacity: 0.9 },
-  { y: 445, color: "#FFFFFF", width: 1.5, opacity: 0.6 },
-  { y: 480, color: "#D91222", width: 8, opacity: 0.75 },
-  { y: 520, color: "#3B82F6", width: 2.5, opacity: 0.5 },
+  { y: 245, color: "#D53E0F", width: 2, opacity: 0.4 },
+  { y: 300, color: "#EED9B9", width: 1.5, opacity: 0.35 },
+  { y: 350, color: "#5E0006", width: 18, opacity: 0.4 },
+  { y: 385, color: "#9B0F06", width: 10, opacity: 0.8 },
+  { y: 415, color: "#D53E0F", width: 3, opacity: 0.9 },
+  { y: 445, color: "#EED9B9", width: 1.5, opacity: 0.6 },
+  { y: 480, color: "#9B0F06", width: 8, opacity: 0.75 },
+  { y: 520, color: "#D53E0F", width: 2.5, opacity: 0.5 },
   { y: 565, color: "#FFFFFF", width: 1, opacity: 0.35 },
-  { y: 615, color: "#7A2CFF", width: 2, opacity: 0.3 },
+  { y: 615, color: "#5E0006", width: 2, opacity: 0.3 },
 ];
 
 const CENTER_Y = 450;
@@ -81,7 +81,7 @@ export default function HeroBackdrop({
 
   return (
     <section
-      className={`relative isolate w-full overflow-hidden bg-[#15181e] ${className}`}
+      className={`relative isolate w-full overflow-hidden bg-[#160609] ${className}`}
     >
       {/* Background atmosphere */}
 
@@ -89,17 +89,17 @@ export default function HeroBackdrop({
         aria-hidden="true"
         className="pointer-events-none absolute inset-0 -z-10"
       >
-        {/* Blue ambient lighting */}
+        {/* Maroon ambient lighting */}
 
-        <div className="absolute left-1/2 top-[40%] h-[420px] w-[700px] -translate-x-1/2 -translate-y-1/2 rounded-full bg-[#263F65]/20 blur-[130px]" />
+        <div className="absolute left-1/2 top-[40%] h-[420px] w-[700px] -translate-x-1/2 -translate-y-1/2 rounded-full bg-[#5E0006]/[0.20] blur-[130px]" />
 
-        {/* Red ambient lighting */}
+        {/* Burnt orange ambient lighting */}
 
-        <div className="absolute left-1/2 top-[58%] h-[180px] w-[500px] -translate-x-1/2 rounded-full bg-[#D91222]/[0.07] blur-[100px]" />
+        <div className="absolute left-1/2 top-[58%] h-[180px] w-[500px] -translate-x-1/2 rounded-full bg-[#D53E0F]/[0.07] blur-[100px]" />
 
         {/* Bottom darkness */}
 
-        <div className="absolute inset-x-0 bottom-0 h-1/3 bg-gradient-to-b from-transparent to-[#0f1115]/90" />
+        <div className="absolute inset-x-0 bottom-0 h-1/3 bg-gradient-to-b from-transparent to-[#160609]/90" />
 
         {/* Light streak SVG */}
 
@@ -177,15 +177,15 @@ export default function HeroBackdrop({
 
         {/* Side vignette */}
 
-        <div className="absolute inset-0 bg-[linear-gradient(to_right,#15181e_0%,transparent_14%,transparent_86%,#15181e_100%)]" />
+        <div className="absolute inset-0 bg-[linear-gradient(to_right,#160609_0%,transparent_14%,transparent_86%,#160609_100%)]" />
 
         {/* Top fade */}
 
-        <div className="absolute inset-x-0 top-0 h-28 bg-gradient-to-b from-[#15181e] to-transparent" />
+        <div className="absolute inset-x-0 top-0 h-28 bg-gradient-to-b from-[#160609] to-transparent" />
 
         {/* Bottom fade */}
 
-        <div className="absolute inset-x-0 bottom-0 h-24 bg-gradient-to-t from-[#15181e] to-transparent" />
+        <div className="absolute inset-x-0 bottom-0 h-24 bg-gradient-to-t from-[#160609] to-transparent" />
       </div>
 
       {/* Foreground content */}

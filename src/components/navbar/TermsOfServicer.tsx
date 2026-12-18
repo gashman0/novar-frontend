@@ -1,4 +1,3 @@
-
 import React from "react";
 import { Link } from "react-router-dom";
 import {
@@ -18,7 +17,7 @@ const sections = [
     id: "acceptance",
     title: "1. Acceptance of These Terms",
     paragraphs: [
-      "Welcome to AvendCrest. These Terms of Service govern your access to and use of the AvendCrest website, platform, and related services.",
+      "Welcome to InvestNovar. These Terms of Service govern your access to and use of the InvestNovar website, platform, and related services.",
       "By creating an account or using the platform, you acknowledge that you have read and understood these Terms and agree to be bound by them.",
       "If you do not agree with these Terms, you should not access or use the platform.",
     ],
@@ -27,9 +26,9 @@ const sections = [
     id: "eligibility",
     title: "2. Eligibility",
     paragraphs: [
-      "You may only use AvendCrest if you are legally permitted to access digital asset-related services under the laws applicable to you.",
+      "You may only use InvestNovar if you are legally permitted to access digital asset-related services under the laws applicable to you.",
       "You are responsible for determining whether your use of the platform is lawful in your country or jurisdiction.",
-      "AvendCrest may restrict access where required by applicable laws, platform requirements, or operational considerations.",
+      "InvestNovar may restrict access where required by applicable laws, platform requirements, or operational considerations.",
     ],
   },
   {
@@ -38,7 +37,7 @@ const sections = [
     paragraphs: [
       "You must provide accurate and complete information when registering for an account and keep your account information reasonably up to date.",
       "You are responsible for maintaining the confidentiality of your login credentials and for activities carried out through your account.",
-      "You should notify AvendCrest through its official support channel if you become aware of unauthorized access or suspicious account activity.",
+      "You should notify InvestNovar through its official support channel if you become aware of unauthorized access or suspicious account activity.",
       "You must not create accounts using false information, impersonate another person, or use the platform for unlawful purposes.",
     ],
   },
@@ -46,7 +45,7 @@ const sections = [
     id: "services",
     title: "4. Platform Services",
     paragraphs: [
-      "AvendCrest provides digital asset-related platform features, which may include supported cryptocurrency wallets, deposits, withdrawals, investment plans, and account activity tracking.",
+      "InvestNovar provides digital asset-related platform features, which may include supported cryptocurrency wallets, deposits, withdrawals, investment plans, and account activity tracking.",
       "The availability of particular features, assets, investment plans, and supported networks may change over time.",
       "The platform does not represent that every feature will be available at all times or in every location.",
     ],
@@ -64,7 +63,7 @@ const sections = [
     id: "deposits",
     title: "6. Deposits and Wallet Balances",
     paragraphs: [
-      "Users may fund their platform wallets through the deposit methods and supported digital asset networks made available by AvendCrest.",
+      "Users may fund their platform wallets through the deposit methods and supported digital asset networks made available by InvestNovar.",
       "Deposits may require blockchain confirmations, platform verification, or additional processing before funds become available.",
       "Wallet balances and their displayed estimated fiat values may change as digital asset market prices fluctuate.",
       "You are responsible for checking all transaction details before initiating a transfer.",
@@ -74,7 +73,7 @@ const sections = [
     id: "investments",
     title: "7. Investment Plans",
     paragraphs: [
-      "AvendCrest may make investment plans available to eligible users. Each plan may specify its own minimum and maximum investment amounts, stated daily ROI, duration, and other applicable conditions.",
+      "InvestNovar may make investment plans available to eligible users. Each plan may specify its own minimum and maximum investment amounts, stated daily ROI, duration, and other applicable conditions.",
       "You should review the complete details of a plan before confirming an investment. By proceeding, you acknowledge the plan terms presented to you at the time of confirmation.",
       "Investment principal may be committed for the duration of the selected plan and may be subject to restrictions before maturity.",
       "At maturity, the principal and earned ROI are credited to your platform wallet according to the applicable plan terms.",
@@ -113,7 +112,7 @@ const sections = [
     id: "prohibited",
     title: "11. Prohibited Activities",
     paragraphs: [
-      "You must not use AvendCrest to engage in fraud, money laundering, unauthorized transactions, identity theft, market manipulation, or any other unlawful activity.",
+      "You must not use InvestNovar to engage in fraud, money laundering, unauthorized transactions, identity theft, market manipulation, or any other unlawful activity.",
       "You must not interfere with the platform's operation, attempt unauthorized access, distribute malicious software, or exploit platform vulnerabilities.",
       "You must not use another person's account or provide misleading information in connection with platform activities.",
     ],
@@ -122,7 +121,7 @@ const sections = [
     id: "suspension",
     title: "12. Account Restrictions and Termination",
     paragraphs: [
-      "AvendCrest may restrict, suspend, or terminate access to an account where permitted or required by applicable law or platform policies.",
+      "InvestNovar may restrict, suspend, or terminate access to an account where permitted or required by applicable law or platform policies.",
       "Such action may be necessary in response to suspected unauthorized access, security concerns, prohibited activity, legal obligations, or other legitimate operational reasons.",
       "Any handling of remaining account balances or pending transactions will be subject to applicable law and the relevant platform procedures.",
     ],
@@ -141,7 +140,7 @@ const sections = [
     title: "14. Third-Party Services",
     paragraphs: [
       "The platform may rely on third-party infrastructure, blockchain networks, service providers, or external websites.",
-      "Third-party services may operate under separate terms and policies. AvendCrest does not control every aspect of their operation.",
+      "Third-party services may operate under separate terms and policies. InvestNovar does not control every aspect of their operation.",
       "You should review the relevant terms and policies before using independent third-party services.",
     ],
   },
@@ -149,7 +148,7 @@ const sections = [
     id: "liability",
     title: "15. Limitation of Liability",
     paragraphs: [
-      "To the extent permitted by applicable law, AvendCrest's liability in connection with the platform and its services will be subject to the limitations and exclusions established in the final legally reviewed version of these Terms.",
+      "To the extent permitted by applicable law, InvestNovar's liability in connection with the platform and its services will be subject to the limitations and exclusions established in the final legally reviewed version of these Terms.",
       "Nothing in these Terms is intended to exclude liability where such exclusion is prohibited by applicable law.",
     ],
   },
@@ -157,7 +156,7 @@ const sections = [
     id: "changes",
     title: "16. Changes to These Terms",
     paragraphs: [
-      "AvendCrest may update these Terms to reflect changes in its services, platform operations, or applicable legal requirements.",
+      "InvestNovar may update these Terms to reflect changes in its services, platform operations, or applicable legal requirements.",
       "Updated Terms will be published on this page with a revised effective date.",
       "Your continued use of the platform after updated Terms take effect will be subject to the revised Terms, to the extent permitted by applicable law.",
     ],
@@ -174,31 +173,31 @@ const sections = [
     id: "contact",
     title: "18. Contact Information",
     paragraphs: [
-      "For questions about these Terms or the use of AvendCrest, contact us through the official contact channel listed on our Contact page.",
+      "For questions about these Terms or the use of InvestNovar, contact us through the official contact channel listed on our Contact page.",
     ],
   },
 ];
 
 const TermsOfService = () => {
   return (
-    <main className="min-h-screen bg-[#15181E] text-white">
+    <main className="min-h-screen bg-[#160609] text-white">
       {/* Hero */}
-      <section className="relative overflow-hidden border-b border-white/10 bg-[#0f1115]">
-        <div className="absolute -right-32 -top-40 h-[480px] w-[480px] rounded-full bg-[#D91222]/10 blur-[130px]" />
+      <section className="relative overflow-hidden border-b border-white/10 bg-[#1C0B0E]">
+        <div className="absolute -right-32 -top-40 h-[480px] w-[480px] rounded-full bg-[#5E0006]/20 blur-[130px]" />
 
         <div className="relative mx-auto max-w-7xl px-5 py-20 sm:px-8 lg:px-12 lg:py-24">
-          <div className="mb-6 inline-flex items-center gap-2 rounded-full border border-[#D91222]/30 bg-[#D91222]/10 px-4 py-2 text-sm text-red-300">
+          <div className="mb-6 inline-flex items-center gap-2 rounded-full border border-[#9B0F06]/30 bg-[#9B0F06]/10 px-4 py-2 text-sm text-[#EED9B9]">
             <Scale size={17} />
             Legal Information
           </div>
 
           <h1 className="max-w-3xl text-4xl font-bold leading-tight sm:text-5xl lg:text-6xl">
-            Terms of <span className="text-[#D91222]">Service.</span>
+            Terms of <span className="text-[#D53E0F]">Service.</span>
           </h1>
 
           <p className="mt-6 max-w-2xl text-base leading-8 text-[#ADAEB0] sm:text-lg">
             Please read these terms carefully. They explain the conditions
-            governing your access to and use of the AvendCrest platform.
+            governing your access to and use of the InvestNovar platform.
           </p>
 
           <p className="mt-8 text-sm text-[#ADAEB0]">
@@ -209,8 +208,8 @@ const TermsOfService = () => {
 
       {/* Notice */}
       <section className="mx-auto max-w-7xl px-5 pt-12 sm:px-8 lg:px-12">
-        <div className="flex gap-4 rounded-2xl border border-amber-400/20 bg-amber-400/[0.04] p-5 sm:p-6">
-          <AlertTriangle className="shrink-0 text-amber-400" size={23} />
+        <div className="flex gap-4 rounded-2xl border border-[#D53E0F]/20 bg-[#D53E0F]/[0.04] p-5 sm:p-6">
+          <AlertTriangle className="shrink-0 text-[#D53E0F]" size={23} />
 
           <div>
             <h2 className="font-semibold">Important information</h2>
@@ -252,9 +251,9 @@ const TermsOfService = () => {
           return (
             <div
               key={item.title}
-              className="rounded-2xl border border-white/10 bg-gradient-to-br from-[#191f2a] to-[#1c2635] p-6"
+              className="rounded-2xl border border-white/10 bg-gradient-to-br from-[#351418] to-[#250F12] p-6"
             >
-              <Icon size={24} className="text-[#D91222]" />
+              <Icon size={24} className="text-[#D53E0F]" />
               <h3 className="mt-5 font-semibold">{item.title}</h3>
               <p className="mt-2 text-sm leading-7 text-[#ADAEB0]">
                 {item.description}
@@ -270,7 +269,7 @@ const TermsOfService = () => {
           <article
             key={section.id}
             id={section.id}
-            className="scroll-mt-24 rounded-2xl border border-white/10 bg-[#191f2a]/70 p-6 sm:p-8"
+            className="scroll-mt-24 rounded-2xl border border-white/10 bg-[#291316]/70 p-6 sm:p-8"
           >
             <h2 className="text-xl font-bold sm:text-2xl">
               {section.title}
@@ -291,20 +290,20 @@ const TermsOfService = () => {
       </section>
 
       {/* Footer CTA */}
-      <section className="border-t border-white/10 bg-[#0f1115]">
+      <section className="border-t border-white/10 bg-[#1C0B0E]">
         <div className="mx-auto flex max-w-7xl flex-col gap-6 px-5 py-12 sm:px-8 md:flex-row md:items-center md:justify-between lg:px-12">
           <div>
             <h2 className="text-2xl font-bold">
               Need clarification about these Terms?
             </h2>
             <p className="mt-2 text-sm leading-7 text-[#ADAEB0]">
-              Contact our team if you have questions about using AvendCrest.
+              Contact our team if you have questions about using InvestNovar.
             </p>
           </div>
 
           <Link
             to="/contact"
-            className="inline-flex w-fit items-center gap-2 rounded-lg bg-[#D91222] px-5 py-3 text-sm font-semibold transition hover:bg-red-700"
+            className="inline-flex w-fit items-center gap-2 rounded-lg bg-[#9B0F06] px-5 py-3 text-sm font-semibold transition hover:bg-[#D53E0F]"
           >
             <Mail size={17} />
             Contact Us

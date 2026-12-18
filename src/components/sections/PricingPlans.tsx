@@ -1,3 +1,4 @@
+
 import { useGetInvestmentPlans } from "../../network/me/queries";
 
 export interface InvestmentPlan {
@@ -41,7 +42,7 @@ function Check() {
     <svg
       viewBox="0 0 16 16"
       aria-hidden="true"
-      className="mt-1 h-4 w-4 shrink-0 text-[#D91222]"
+      className="mt-1 h-4 w-4 shrink-0 text-[#D53E0F]"
       fill="none"
       stroke="currentColor"
       strokeWidth="1.8"
@@ -72,11 +73,11 @@ export default function PricingPlans({
     <section
       id="investment-plans"
       aria-labelledby="pricing-heading"
-      className={`w-full bg-[#15181e] font-sans text-white antialiased ${className}`}
+      className={`w-full bg-[#160609] font-sans text-white antialiased ${className}`}
     >
       <div className="mx-auto w-full max-w-[1400px] px-4 py-12 sm:px-8 sm:py-16 lg:px-12">
         <div className="mx-auto max-w-3xl text-center">
-          <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#D91222]">
+          <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#D53E0F]">
             Find your plan
           </p>
 
@@ -98,7 +99,7 @@ export default function PricingPlans({
             {[1, 2, 3].map((item) => (
               <div
                 key={item}
-                className="animate-pulse rounded-xl border border-white/10 bg-gradient-to-b from-[#1c2635] to-[#191f2a] p-7"
+                className="animate-pulse rounded-xl border border-white/10 bg-gradient-to-b from-[#351418] to-[#250F12] p-7"
               >
                 <div className="h-5 w-1/2 rounded bg-white/10" />
                 <div className="mt-5 h-4 w-full rounded bg-white/10" />
@@ -110,7 +111,7 @@ export default function PricingPlans({
             ))}
           </div>
         ) : isError ? (
-          <div className="mt-12 rounded-xl border border-red-500/20 bg-[#191f2a] px-6 py-12 text-center">
+          <div className="mt-12 rounded-xl border border-red-500/20 bg-[#250F12] px-6 py-12 text-center">
             <p className="text-base font-medium text-white">
               Unable to load investment plans
             </p>
@@ -123,13 +124,13 @@ export default function PricingPlans({
             <button
               type="button"
               onClick={() => refetch()}
-              className="mt-6 rounded-md bg-[#D91222] px-6 py-3 text-sm font-semibold text-white transition-colors hover:bg-[#b90f1d]"
+              className="mt-6 rounded-md bg-[#9B0F06] px-6 py-3 text-sm font-semibold text-white transition-colors hover:bg-[#D53E0F]"
             >
               Try Again
             </button>
           </div>
         ) : plans.length === 0 ? (
-          <div className="mt-12 rounded-xl border border-white/10 bg-[#191f2a] px-6 py-12 text-center">
+          <div className="mt-12 rounded-xl border border-white/10 bg-[#250F12] px-6 py-12 text-center">
             <p className="text-base font-medium text-white">
               No investment plans available
             </p>
@@ -144,14 +145,14 @@ export default function PricingPlans({
             {plans.map((plan) => (
               <article
                 key={plan._id}
-                className={`relative flex flex-col rounded-xl border bg-gradient-to-b from-[#1c2635] to-[#191f2a] p-6 transition duration-300 hover:-translate-y-1 hover:border-white/20 sm:p-7 ${
+                className={`relative flex flex-col rounded-xl border bg-gradient-to-b from-[#351418] to-[#250F12] p-6 transition duration-300 hover:-translate-y-1 hover:border-[#D53E0F]/50 sm:p-7 ${
                   plan.featured
-                    ? "border-[#D91222]/70 shadow-[0_0_30px_rgba(217,18,34,0.10)]"
+                    ? "border-[#9B0F06]/70 shadow-[0_0_30px_rgba(155,15,6,0.15)]"
                     : "border-white/10"
                 }`}
               >
                 {plan.featured && (
-                  <span className="absolute -top-3 left-6 rounded-full bg-[#D91222] px-4 py-1.5 text-[10px] font-bold uppercase tracking-wider text-white">
+                  <span className="absolute -top-3 left-6 rounded-full bg-[#9B0F06] px-4 py-1.5 text-[10px] font-bold uppercase tracking-wider text-white">
                     Featured
                   </span>
                 )}
@@ -167,16 +168,16 @@ export default function PricingPlans({
                 </div>
 
                 <div className="mt-7 grid grid-cols-2 gap-3">
-                  <div className="rounded-lg bg-[#0f1115]/60 p-4">
+                  <div className="rounded-lg bg-[#160609]/60 p-4">
                     <p className="text-xs text-[#ADAEB0]">Daily ROI</p>
                     <p className="mt-2 text-xl font-bold text-white">
                       {formatPercentage(plan.dailyRoi)}
                     </p>
                   </div>
 
-                  <div className="rounded-lg bg-[#0f1115]/60 p-4">
+                  <div className="rounded-lg bg-[#160609]/60 p-4">
                     <p className="text-xs text-[#ADAEB0]">Projected ROI</p>
-                    <p className="mt-2 text-xl font-bold text-[#D91222]">
+                    <p className="mt-2 text-xl font-bold text-[#D53E0F]">
                       {formatPercentage(plan.projectedRoi)}
                     </p>
                   </div>
@@ -228,7 +229,7 @@ export default function PricingPlans({
                   href={`/signup?plan=${encodeURIComponent(plan._id)}`}
                   className={`mt-8 flex w-full items-center justify-center rounded-md px-5 py-3.5 text-sm font-semibold transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white ${
                     plan.featured
-                      ? "bg-[#D91222] text-white hover:bg-[#b90f1d]"
+                      ? "bg-[#9B0F06] text-white hover:bg-[#D53E0F]"
                       : "border border-white/20 bg-white/5 text-white hover:bg-white/10"
                   }`}
                 >
@@ -244,7 +245,7 @@ export default function PricingPlans({
             Already have an account?{" "}
             <a
               href="/login"
-              className="font-semibold text-white underline underline-offset-4 transition-colors hover:text-[#D91222]"
+              className="font-semibold text-white underline underline-offset-4 transition-colors hover:text-[#D53E0F]"
             >
               Log in
             </a>

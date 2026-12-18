@@ -23,18 +23,18 @@ const ErrorPage = ({ type = "error" }: ErrorPageProps) => {
   };
 
   return (
-    <main className="min-h-screen bg-[#15181e] flex items-center justify-center px-5 py-16 text-white">
+    <main className="min-h-screen bg-[#160609] flex items-center justify-center px-5 py-16 text-white">
       <div className="w-full max-w-xl text-center">
-        <div className="mx-auto mb-8 flex h-20 w-20 items-center justify-center rounded-full bg-[#D91222]/10">
+        <div className="mx-auto mb-8 flex h-20 w-20 items-center justify-center rounded-full bg-[#9B0F06]/10">
           {isNotFound ? (
-            <span className="text-3xl font-bold text-[#D91222]">404</span>
+            <span className="text-3xl font-bold text-[#D53E0F]">404</span>
           ) : (
-            <AlertTriangle className="h-10 w-10 text-[#D91222]" />
+            <AlertTriangle className="h-10 w-10 text-[#D53E0F]" />
           )}
         </div>
 
-        <p className="mb-3 text-sm font-semibold uppercase tracking-[0.25em] text-[#D91222]">
-          AvendCrest
+        <p className="mb-3 text-sm font-semibold uppercase tracking-[0.25em] text-[#D53E0F]">
+          InvestNovar
         </p>
 
         <h1 className="mb-4 text-3xl font-bold sm:text-4xl">{title}</h1>
@@ -46,7 +46,7 @@ const ErrorPage = ({ type = "error" }: ErrorPageProps) => {
         <div className="flex flex-col justify-center gap-3 sm:flex-row">
           <Link
             to="/"
-            className="inline-flex items-center justify-center gap-2 rounded-lg bg-[#D91222] px-6 py-3 font-semibold text-white transition hover:bg-[#b80f1d]"
+            className="inline-flex items-center justify-center gap-2 rounded-lg bg-[#9B0F06] px-6 py-3 font-semibold text-white transition hover:bg-[#D53E0F]"
           >
             <Home size={18} />
             Back to Home
@@ -72,12 +72,12 @@ const ErrorPage = ({ type = "error" }: ErrorPageProps) => {
         </div>
 
         {import.meta.env.DEV && routeError ? (
-          <details className="mt-10 rounded-lg border border-white/10 bg-[#0f1115] p-4 text-left">
+          <details className="mt-10 rounded-lg border border-white/10 bg-[#1C0B0E] p-4 text-left">
             <summary className="cursor-pointer text-sm font-semibold text-[#ADAEB0]">
               Developer error details
             </summary>
 
-            <pre className="mt-4 overflow-auto whitespace-pre-wrap break-words text-xs text-red-300">
+            <pre className="mt-4 overflow-auto whitespace-pre-wrap break-words text-xs text-[#D53E0F]">
               {routeError instanceof Error
                 ? routeError.stack || routeError.message
                 : String(routeError)}

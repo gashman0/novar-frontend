@@ -1,4 +1,3 @@
-
 import { useState } from "react";
 import { useNavigate } from "react-router-dom";
 import {
@@ -157,7 +156,7 @@ const Withdrawal = () => {
   if (walletQuery.isLoading) {
     return (
       <div className="flex min-h-[350px] items-center justify-center">
-        <Loader2 className="animate-spin text-[#E1161F]" size={30} />
+        <Loader2 className="animate-spin text-[#9B0F06]" size={30} />
       </div>
     );
   }
@@ -170,7 +169,7 @@ const Withdrawal = () => {
         </p>
         <button
           onClick={() => walletQuery.refetch()}
-          className="mt-4 rounded-lg bg-[#E1161F] px-4 py-2 text-sm font-medium text-white"
+          className="mt-4 rounded-lg bg-[#9B0F06] px-4 py-2 text-sm font-medium text-white hover:bg-[#D53E0F]"
         >
           Try Again
         </button>
@@ -250,7 +249,7 @@ const Withdrawal = () => {
 
           <button
             onClick={() => navigate("/dashboard/wallet")}
-            className="mt-7 w-full rounded-lg bg-[#E1161F] px-5 py-3 text-sm font-semibold text-white transition hover:bg-red-700"
+            className="mt-7 w-full rounded-lg bg-[#9B0F06] px-5 py-3 text-sm font-semibold text-white transition hover:bg-[#D53E0F]"
           >
             Return to Wallet
           </button>
@@ -272,7 +271,7 @@ const Withdrawal = () => {
         </button>
 
         <div className="flex items-center gap-3">
-          <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-[#E1161F]/10 text-[#E1161F]">
+          <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-[#9B0F06]/10 text-[#D53E0F]">
             <Wallet size={24} />
           </div>
 
@@ -283,16 +282,16 @@ const Withdrawal = () => {
             <p className="mt-1 text-sm text-gray-400">
               {step === "review"
                 ? "Review your withdrawal details before submitting."
-                : "Withdraw cryptocurrency from your AvendCrest wallet."}
+                : "Withdraw cryptocurrency from your InvestNovar wallet."}
             </p>
           </div>
         </div>
       </div>
 
       {/* Information */}
-      <div className="rounded-xl border border-[#E1161F]/20 bg-[#E1161F]/5 p-4">
+      <div className="rounded-xl border border-[#9B0F06]/20 bg-[#9B0F06]/5 p-4">
         <div className="flex items-start gap-3">
-          <Coins className="mt-0.5 shrink-0 text-[#E1161F]" size={20} />
+          <Coins className="mt-0.5 shrink-0 text-[#D53E0F]" size={20} />
           <div>
             <h3 className="text-sm font-medium text-white">
               Secure withdrawal
@@ -327,8 +326,8 @@ const Withdrawal = () => {
                     onClick={() => handleAssetChange(item.symbol)}
                     className={`flex w-full items-center gap-4 rounded-xl border p-4 text-left transition ${
                       isSelected
-                        ? "border-[#E1161F] bg-[#E1161F]/5"
-                        : "border-white/10 bg-[#1C2028] hover:border-[#E1161F]/50"
+                        ? "border-[#9B0F06] bg-[#9B0F06]/5"
+                        : "border-white/10 bg-[#1C2028] hover:border-[#9B0F06]/50"
                     }`}
                   >
                     <div
@@ -351,7 +350,7 @@ const Withdrawal = () => {
                     {isSelected && (
                       <CheckCircle2
                         size={19}
-                        className="shrink-0 text-[#E1161F]"
+                        className="shrink-0 text-[#D53E0F]"
                       />
                     )}
                   </button>
@@ -395,7 +394,7 @@ const Withdrawal = () => {
                   onChange={(event) =>
                     setNetwork(event.target.value as WithdrawalNetwork)
                   }
-                  className="w-full rounded-lg border border-white/10 bg-[#151922] px-4 py-3 text-sm text-white outline-none transition focus:border-[#E1161F]"
+                  className="w-full rounded-lg border border-white/10 bg-[#151922] px-4 py-3 text-sm text-white outline-none transition focus:border-[#9B0F06]"
                 >
                   <option value="">Choose a network</option>
                   {selectedAsset.networks.map((item) => (
@@ -424,7 +423,7 @@ const Withdrawal = () => {
                   }
                   placeholder="Enter the recipient's wallet address"
                   maxLength={200}
-                  className="w-full resize-none rounded-lg border border-white/10 bg-[#151922] px-4 py-3 text-sm text-white outline-none transition placeholder:text-gray-600 focus:border-[#E1161F]"
+                  className="w-full resize-none rounded-lg border border-white/10 bg-[#151922] px-4 py-3 text-sm text-white outline-none transition placeholder:text-gray-600 focus:border-[#9B0F06]"
                 />
                 <p className="mt-1 text-xs text-gray-500">
                   Double-check that this address supports the selected network.
@@ -446,7 +445,7 @@ const Withdrawal = () => {
                     onClick={() =>
                       setAmount(formatCrypto(availableBalance))
                     }
-                    className="text-xs font-medium text-[#E1161F] hover:text-red-400"
+                    className="text-xs font-medium text-[#D53E0F] hover:text-[#EED9B9]"
                   >
                     Max
                   </button>
@@ -460,7 +459,7 @@ const Withdrawal = () => {
                   value={amount}
                   onChange={(event) => setAmount(event.target.value)}
                   placeholder="0.00"
-                  className="w-full rounded-lg border border-white/10 bg-[#151922] px-4 py-3 text-sm text-white outline-none transition placeholder:text-gray-600 focus:border-[#E1161F]"
+                  className="w-full rounded-lg border border-white/10 bg-[#151922] px-4 py-3 text-sm text-white outline-none transition placeholder:text-gray-600 focus:border-[#9B0F06]"
                 />
 
                 {amount !== "" && amountValue > availableBalance && (
@@ -513,7 +512,7 @@ const Withdrawal = () => {
                 type="button"
                 disabled={!canContinue}
                 onClick={() => setStep("review")}
-                className="flex w-full items-center justify-center gap-2 rounded-lg bg-[#E1161F] px-5 py-3 text-sm font-semibold text-white transition hover:bg-red-700 disabled:cursor-not-allowed disabled:opacity-40"
+                className="flex w-full items-center justify-center gap-2 rounded-lg bg-[#9B0F06] px-5 py-3 text-sm font-semibold text-white transition hover:bg-[#D53E0F] disabled:cursor-not-allowed disabled:opacity-40"
               >
                 Review Withdrawal
                 <ArrowRight size={17} />
@@ -612,7 +611,7 @@ const Withdrawal = () => {
             type="button"
             disabled={withdrawalMutation.isPending}
             onClick={handleSubmit}
-            className="flex w-full items-center justify-center gap-2 rounded-lg bg-[#E1161F] px-5 py-3 text-sm font-semibold text-white transition hover:bg-red-700 disabled:cursor-not-allowed disabled:opacity-50"
+            className="flex w-full items-center justify-center gap-2 rounded-lg bg-[#9B0F06] px-5 py-3 text-sm font-semibold text-white transition hover:bg-[#D53E0F] disabled:cursor-not-allowed disabled:opacity-50"
           >
             {withdrawalMutation.isPending ? (
               <>

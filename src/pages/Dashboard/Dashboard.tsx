@@ -1,4 +1,3 @@
-
 import {
   Wallet,
   BriefcaseBusiness,
@@ -74,7 +73,7 @@ const getStatusStyle = (status: string) => {
 
     case "pending":
     case "processing":
-      return "bg-amber-500/10 text-amber-400";
+      return "bg-[#D53E0F]/10 text-[#D53E0F]";
 
     case "rejected":
     case "failed":
@@ -102,7 +101,7 @@ const Dashboard = () => {
     return (
       <div className="flex min-h-[60vh] items-center justify-center text-white">
         <div className="flex flex-col items-center gap-3">
-          <RefreshCw size={28} className="animate-spin text-[#E1161F]" />
+          <RefreshCw size={28} className="animate-spin text-[#D53E0F]" />
           <p className="text-sm text-white/50">
             Loading your dashboard...
           </p>
@@ -129,7 +128,7 @@ const Dashboard = () => {
             type="button"
             onClick={() => refetch()}
             disabled={isFetching}
-            className="mt-5 inline-flex items-center gap-2 rounded-lg bg-[#E1161F] px-5 py-3 text-sm font-medium text-white transition hover:bg-red-700 disabled:opacity-50"
+            className="mt-5 inline-flex items-center gap-2 rounded-lg bg-[#9B0F06] px-5 py-3 text-sm font-medium text-white transition hover:bg-[#D53E0F] disabled:opacity-50"
           >
             <RefreshCw
               size={16}
@@ -178,7 +177,7 @@ const Dashboard = () => {
   );
 
   return (
-    <div className="min-h-screen bg-[#15181E] p-4 text-white sm:p-6 md:p-8">
+    <div className="min-h-screen bg-[#160609] p-4 text-white sm:p-6 md:p-8">
       {/* Page heading */}
       <div className="mb-8">
         <h2 className="text-2xl font-semibold">Overview</h2>
@@ -191,11 +190,11 @@ const Dashboard = () => {
       {/* Account summary */}
       <section className="mb-8">
         {/* Quick actions */}
-        <div className="mb-5 rounded-xl border border-white/10 bg-white/[0.03] p-5 sm:p-6">
+        <div className="mb-5 rounded-xl border border-white/10 bg-[#1C0B0E]/70 p-5 sm:p-6">
           <div className="flex flex-wrap gap-3">
             <Link
               to="/dashboard/wallet/deposit"
-              className="flex items-center justify-center gap-2 rounded-lg bg-[#E1161F] px-5 py-3 text-sm font-medium text-white transition hover:bg-[#c9121b]"
+              className="flex items-center justify-center gap-2 rounded-lg bg-[#9B0F06] px-5 py-3 text-sm font-medium text-white transition hover:bg-[#D53E0F]"
             >
               <Plus size={18} />
               Deposit Funds
@@ -227,12 +226,12 @@ const Dashboard = () => {
             return (
               <div
                 key={item.title}
-                className="rounded-xl border border-white/10 bg-white/[0.03] p-5 transition hover:border-white/20"
+                className="rounded-xl border border-white/10 bg-[#1C0B0E]/70 p-5 transition hover:border-white/20"
               >
                 <div className="mb-5 flex items-center justify-between">
                   <p className="text-sm text-white/50">{item.title}</p>
 
-                  <div className="flex h-10 w-10 items-center justify-center rounded-lg bg-[#E1161F]/10 text-[#E1161F]">
+                  <div className="flex h-10 w-10 items-center justify-center rounded-lg bg-[#9B0F06]/10 text-[#D53E0F]">
                     <Icon size={20} />
                   </div>
                 </div>
@@ -262,7 +261,7 @@ const Dashboard = () => {
                   Pending Deposits
                 </h3>
 
-                <span className="rounded-full bg-amber-500/10 px-2.5 py-1 text-xs font-semibold text-amber-400">
+                <span className="rounded-full bg-[#D53E0F]/10 px-2.5 py-1 text-xs font-semibold text-[#D53E0F]">
                   {pendingDeposits.length}
                 </span>
               </div>
@@ -274,7 +273,7 @@ const Dashboard = () => {
 
             <Link
               to="/dashboard/transactions"
-              className="flex shrink-0 items-center gap-1 text-sm text-[#E1161F] transition hover:text-white"
+              className="flex shrink-0 items-center gap-1 text-sm text-[#D53E0F] transition hover:text-white"
             >
               View all
               <ChevronRight size={17} />
@@ -285,10 +284,10 @@ const Dashboard = () => {
             {pendingDeposits.map((deposit) => (
               <div
                 key={deposit._id}
-                className="flex flex-col gap-4 rounded-xl border border-amber-500/20 bg-amber-500/[0.03] p-5 sm:flex-row sm:items-center sm:justify-between"
+                className="flex flex-col gap-4 rounded-xl border border-[#D53E0F]/20 bg-[#D53E0F]/[0.03] p-5 sm:flex-row sm:items-center sm:justify-between"
               >
                 <div className="flex min-w-0 items-center gap-3">
-                  <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-amber-500/10 text-amber-400">
+                  <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-[#D53E0F]/10 text-[#D53E0F]">
                     <ArrowDownLeft size={21} />
                   </div>
 
@@ -318,7 +317,7 @@ const Dashboard = () => {
                     </p>
                   </div>
 
-                  <span className="shrink-0 rounded-full bg-amber-500/10 px-3 py-1.5 text-xs font-medium text-amber-400">
+                  <span className="shrink-0 rounded-full bg-[#D53E0F]/10 px-3 py-1.5 text-xs font-medium text-[#D53E0F]">
                     Pending Review
                   </span>
                 </div>
@@ -343,7 +342,7 @@ const Dashboard = () => {
 
           <Link
             to="/dashboard/investments"
-            className="flex shrink-0 items-center gap-1 text-sm text-[#E1161F] transition hover:text-white"
+            className="flex shrink-0 items-center gap-1 text-sm text-[#D53E0F] transition hover:text-white"
           >
             View all
             <ChevronRight size={17} />
@@ -351,7 +350,7 @@ const Dashboard = () => {
         </div>
 
         {investments.length === 0 ? (
-          <div className="rounded-xl border border-white/10 bg-white/[0.03] px-5 py-12 text-center">
+          <div className="rounded-xl border border-white/10 bg-[#1C0B0E]/70 px-5 py-12 text-center">
             <BriefcaseBusiness
               size={30}
               className="mx-auto text-white/30"
@@ -367,7 +366,7 @@ const Dashboard = () => {
 
             <Link
               to="/dashboard/plans"
-              className="mt-5 inline-flex items-center gap-2 rounded-lg bg-[#E1161F] px-5 py-3 text-sm font-medium text-white transition hover:bg-red-700"
+              className="mt-5 inline-flex items-center gap-2 rounded-lg bg-[#9B0F06] px-5 py-3 text-sm font-medium text-white transition hover:bg-[#D53E0F]"
             >
               Explore Investment Plans
               <ArrowUpRight size={16} />
@@ -387,13 +386,13 @@ const Dashboard = () => {
                   to={`/dashboard/investments/${encodeURIComponent(
                     investment.investmentId
                   )}`}
-                  className="group block rounded-xl border border-white/10 bg-white/[0.03] p-5 transition hover:border-[#E1161F]/40 hover:bg-white/[0.045]"
+                  className="group block rounded-xl border border-white/10 bg-[#1C0B0E]/70 p-5 transition hover:border-[#9B0F06]/40 hover:bg-[#291316]"
                 >
                   {/* Investment heading */}
                   <div className="mb-5 flex items-start justify-between gap-3">
                     <div className="min-w-0">
                       <div className="mb-2 flex flex-wrap items-center gap-2">
-                        <span className="rounded-md bg-[#E1161F]/10 px-2 py-1 text-[10px] font-semibold uppercase tracking-wider text-[#E1161F]">
+                        <span className="rounded-md bg-[#9B0F06]/10 px-2 py-1 text-[10px] font-semibold uppercase tracking-wider text-[#D53E0F]">
                           {investment.asset}
                         </span>
 
@@ -415,13 +414,13 @@ const Dashboard = () => {
                       </p>
                     </div>
 
-                    <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-[#E1161F]/10 text-[#E1161F]">
+                    <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-[#9B0F06]/10 text-[#D53E0F]">
                       <CircleDollarSign size={21} />
                     </div>
                   </div>
 
                   {/* Investment principal */}
-                  <div className="mb-5 rounded-lg border border-white/10 bg-white/[0.025] p-4">
+                  <div className="mb-5 rounded-lg border border-white/10 bg-[#160609] p-4">
                     <p className="text-xs text-white/40">
                       Invested Capital
                     </p>
@@ -498,7 +497,7 @@ const Dashboard = () => {
 
                     <div className="h-2 overflow-hidden rounded-full bg-white/10">
                       <div
-                        className="h-full rounded-full bg-[#E1161F] transition-all duration-500"
+                        className="h-full rounded-full bg-[#D53E0F] transition-all duration-500"
                         style={{
                           width: `${progress}%`,
                         }}
@@ -523,7 +522,7 @@ const Dashboard = () => {
                       Matures: {formatDate(investment.maturityDate)}
                     </div>
 
-                    <span className="flex items-center gap-1 text-xs font-medium text-[#E1161F] transition group-hover:text-white">
+                    <span className="flex items-center gap-1 text-xs font-medium text-[#D53E0F] transition group-hover:text-white">
                       View Details
                       <ArrowUpRight size={14} />
                     </span>
@@ -536,7 +535,7 @@ const Dashboard = () => {
       </section>
 
       {/* Recent transactions */}
-      <section className="rounded-xl border border-white/10 bg-white/[0.03]">
+      <section className="rounded-xl border border-white/10 bg-[#1C0B0E]/70">
         <div className="flex items-center justify-between gap-3 border-b border-white/10 p-5">
           <div>
             <h3 className="text-lg font-semibold">
@@ -550,7 +549,7 @@ const Dashboard = () => {
 
           <Link
             to="/dashboard/transactions"
-            className="flex shrink-0 items-center gap-1 text-sm text-[#E1161F] transition hover:text-white"
+            className="flex shrink-0 items-center gap-1 text-sm text-[#D53E0F] transition hover:text-white"
           >
             View all
             <ChevronRight size={17} />
@@ -587,7 +586,7 @@ const Dashboard = () => {
                       className={`flex h-10 w-10 shrink-0 items-center justify-center rounded-full ${
                         positive
                           ? "bg-green-500/10 text-green-400"
-                          : "bg-[#E1161F]/10 text-[#E1161F]"
+                          : "bg-[#9B0F06]/10 text-[#D53E0F]"
                       }`}
                     >
                       <TransactionIcon size={18} />

@@ -1,4 +1,3 @@
-
 import {
   TrendingUp,
   CalendarDays,
@@ -53,7 +52,7 @@ const Investments = () => {
       {/* Loading state */}
       {isLoading && (
         <div className="flex min-h-[400px] flex-col items-center justify-center">
-          <div className="mb-4 h-8 w-8 animate-spin rounded-full border-2 border-white/20 border-t-[#E1161F]" />
+          <div className="mb-4 h-8 w-8 animate-spin rounded-full border-2 border-white/20 border-t-[#9B0F06]" />
           <p className="text-sm text-white/50">
             Loading your investments...
           </p>
@@ -77,7 +76,7 @@ const Investments = () => {
           <button
             type="button"
             onClick={() => refetch()}
-            className="mt-5 rounded-lg bg-[#E1161F] px-5 py-2.5 text-sm font-semibold transition hover:bg-[#c9131b]"
+            className="mt-5 rounded-lg bg-[#9B0F06] px-5 py-2.5 text-sm font-semibold transition hover:bg-[#D53E0F]"
           >
             Try Again
           </button>
@@ -151,7 +150,7 @@ const Investments = () => {
                       <div className="flex items-center justify-between gap-4">
                         {/* Investment information */}
                         <div className="flex min-w-0 items-center gap-3 sm:gap-4">
-                          <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-[#E1161F]/10 text-sm font-bold text-[#E1161F]">
+                          <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-[#9B0F06]/10 text-sm font-bold text-[#D53E0F]">
                             {investment.asset}
                           </div>
 

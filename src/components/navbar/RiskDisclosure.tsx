@@ -1,4 +1,3 @@
-
 import React from "react";
 import { Link } from "react-router-dom";
 import {
@@ -42,7 +41,7 @@ const riskSections = [
     icon: TrendingDown,
     title: "3. Investment Plan Risks",
     paragraphs: [
-      "AvendCrest may offer investment plans with specified amounts, durations, and stated daily ROI figures. These terms should be reviewed carefully before an investment is confirmed.",
+      "InvestNovar may offer investment plans with specified amounts, durations, and stated daily ROI figures. These terms should be reviewed carefully before an investment is confirmed.",
       "Projected ROI and estimated returns are calculations based on the terms displayed for a particular plan. They should not be interpreted as a guarantee that an investment will achieve a particular financial outcome.",
       "Investment funds may be subject to restrictions during an active investment period. Early access to committed principal may be limited by the applicable plan terms.",
       "Before investing, understand the plan duration, applicable conditions, maturity process, and withdrawal requirements.",
@@ -63,7 +62,7 @@ const riskSections = [
     icon: Network,
     title: "5. Blockchain and Transaction Risks",
     paragraphs: [
-      "Digital asset transfers take place on blockchain networks that operate independently of AvendCrest.",
+      "Digital asset transfers take place on blockchain networks that operate independently of InvestNovar.",
       "Transactions may be delayed because of network congestion, confirmation requirements, technical interruptions, or other network conditions.",
       "Blockchain transactions are generally difficult or impossible to reverse once confirmed. Sending funds to an incorrect wallet address or through an unsupported network may result in permanent loss.",
       "Always verify the destination address, asset, and network before confirming a transfer.",
@@ -124,7 +123,7 @@ const riskSections = [
     icon: FileText,
     title: "11. Independent Financial Decisions",
     paragraphs: [
-      "Information presented on the AvendCrest platform is intended to explain platform features and investment plan terms.",
+      "Information presented on the InvestNovar platform is intended to explain platform features and investment plan terms.",
       "Unless expressly agreed otherwise in a separate written arrangement, platform information should not be treated as individualized financial, investment, tax, or legal advice.",
       "You are responsible for your own investment decisions and should seek independent professional advice where appropriate.",
     ],
@@ -133,21 +132,21 @@ const riskSections = [
 
 const RiskDisclosure = () => {
   return (
-    <main className="min-h-screen bg-[#15181E] text-white">
+    <main className="min-h-screen bg-[#160609] text-white">
       {/* Hero */}
-      <section className="relative overflow-hidden border-b border-white/10 bg-[#0f1115]">
-        <div className="absolute -right-32 -top-40 h-[480px] w-[480px] rounded-full bg-[#D91222]/10 blur-[130px]" />
-        <div className="absolute -bottom-40 -left-32 h-[400px] w-[400px] rounded-full bg-amber-500/5 blur-[130px]" />
+      <section className="relative overflow-hidden border-b border-white/10 bg-[#1C0B0E]">
+        <div className="absolute -right-32 -top-40 h-[480px] w-[480px] rounded-full bg-[#5E0006]/10 blur-[130px]" />
+        <div className="absolute -bottom-40 -left-32 h-[400px] w-[400px] rounded-full bg-[#D53E0F]/5 blur-[130px]" />
 
         <div className="relative mx-auto max-w-7xl px-5 py-20 sm:px-8 lg:px-12 lg:py-28">
-          <div className="mb-6 inline-flex items-center gap-2 rounded-full border border-amber-400/20 bg-amber-400/5 px-4 py-2 text-sm text-amber-300">
+          <div className="mb-6 inline-flex items-center gap-2 rounded-full border border-[#D53E0F]/20 bg-[#D53E0F]/5 px-4 py-2 text-sm text-[#EED9B9]">
             <AlertTriangle size={17} />
             Important Investment Information
           </div>
 
           <h1 className="max-w-3xl text-4xl font-bold leading-tight sm:text-5xl lg:text-6xl">
             Understand the{" "}
-            <span className="text-[#D91222]">risks.</span>
+            <span className="text-[#D53E0F]">risks.</span>
           </h1>
 
           <p className="mt-6 max-w-2xl text-base leading-8 text-[#ADAEB0] sm:text-lg">
@@ -164,9 +163,9 @@ const RiskDisclosure = () => {
 
       {/* Main warning */}
       <section className="mx-auto max-w-7xl px-5 pt-12 sm:px-8 lg:px-12">
-        <div className="rounded-2xl border border-red-500/25 bg-red-500/[0.05] p-6 sm:p-8">
+        <div className="rounded-2xl border border-[#9B0F06]/25 bg-[#9B0F06]/[0.05] p-6 sm:p-8">
           <div className="flex gap-4">
-            <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-red-500/10 text-red-400">
+            <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-[#9B0F06]/10 text-[#D53E0F]">
               <AlertTriangle size={25} />
             </div>
 
@@ -216,9 +215,9 @@ const RiskDisclosure = () => {
           return (
             <div
               key={item.title}
-              className="rounded-2xl border border-white/10 bg-gradient-to-br from-[#191f2a] to-[#1c2635] p-6"
+              className="rounded-2xl border border-white/10 bg-gradient-to-br from-[#351418] to-[#291316] p-6"
             >
-              <Icon size={24} className="text-[#D91222]" />
+              <Icon size={24} className="text-[#D53E0F]" />
               <h3 className="mt-5 font-semibold">{item.title}</h3>
               <p className="mt-2 text-sm leading-7 text-[#ADAEB0]">
                 {item.description}
@@ -231,7 +230,7 @@ const RiskDisclosure = () => {
       {/* Detailed disclosure */}
       <section className="mx-auto max-w-5xl space-y-5 px-5 pb-20 sm:px-8 lg:px-12">
         <div className="mb-8">
-          <p className="text-sm font-semibold uppercase tracking-[0.2em] text-[#D91222]">
+          <p className="text-sm font-semibold uppercase tracking-[0.2em] text-[#D53E0F]">
             Risk Factors
           </p>
 
@@ -242,7 +241,7 @@ const RiskDisclosure = () => {
           <p className="mt-4 text-sm leading-8 text-[#ADAEB0] sm:text-base">
             The following information highlights important risks associated
             with digital asset activities and investment features available
-            through AvendCrest. It is not an exhaustive list of every possible
+            through InvestNovar. It is not an exhaustive list of every possible
             risk.
           </p>
         </div>
@@ -254,10 +253,10 @@ const RiskDisclosure = () => {
             <article
               key={section.id}
               id={section.id}
-              className="scroll-mt-24 rounded-2xl border border-white/10 bg-[#191f2a]/70 p-6 sm:p-8"
+              className="scroll-mt-24 rounded-2xl border border-white/10 bg-[#291316]/70 p-6 sm:p-8"
             >
               <div className="flex items-start gap-4">
-                <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-[#D91222]/10 text-[#D91222]">
+                <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-[#9B0F06]/10 text-[#D53E0F]">
                   <Icon size={22} />
                 </div>
 
@@ -284,10 +283,10 @@ const RiskDisclosure = () => {
       </section>
 
       {/* Final acknowledgement */}
-      <section className="border-y border-white/10 bg-[#0f1115]">
+      <section className="border-y border-white/10 bg-[#1C0B0E]">
         <div className="mx-auto max-w-7xl px-5 py-16 sm:px-8 lg:px-12">
           <div className="mx-auto max-w-3xl text-center">
-            <div className="mx-auto flex h-14 w-14 items-center justify-center rounded-2xl bg-[#D91222]/10 text-[#D91222]">
+            <div className="mx-auto flex h-14 w-14 items-center justify-center rounded-2xl bg-[#9B0F06]/10 text-[#D53E0F]">
               <ShieldAlert size={27} />
             </div>
 
@@ -305,21 +304,21 @@ const RiskDisclosure = () => {
             <div className="mt-8 flex flex-wrap justify-center gap-4">
               <Link
                 to="/terms-of-service"
-                className="inline-flex items-center gap-2 rounded-lg border border-white/15 px-5 py-3 text-sm font-semibold transition hover:border-[#D91222] hover:text-[#D91222]"
+                className="inline-flex items-center gap-2 rounded-lg border border-white/15 px-5 py-3 text-sm font-semibold transition hover:border-[#D53E0F] hover:text-[#D53E0F]"
               >
                 Terms of Service
               </Link>
 
               <Link
                 to="/how-it-works"
-                className="inline-flex items-center gap-2 rounded-lg border border-white/15 px-5 py-3 text-sm font-semibold transition hover:border-[#D91222] hover:text-[#D91222]"
+                className="inline-flex items-center gap-2 rounded-lg border border-white/15 px-5 py-3 text-sm font-semibold transition hover:border-[#D53E0F] hover:text-[#D53E0F]"
               >
                 How It Works
               </Link>
 
               <Link
                 to="/contact"
-                className="inline-flex items-center gap-2 rounded-lg bg-[#D91222] px-5 py-3 text-sm font-semibold transition hover:bg-red-700"
+                className="inline-flex items-center gap-2 rounded-lg bg-[#9B0F06] px-5 py-3 text-sm font-semibold transition hover:bg-[#D53E0F]"
               >
                 Contact Us
                 <ArrowRight size={17} />

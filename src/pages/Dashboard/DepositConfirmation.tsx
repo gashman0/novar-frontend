@@ -1,4 +1,3 @@
-
 import { useEffect, useRef, useState } from "react";
 import { useLocation, useNavigate } from "react-router-dom";
 import {
@@ -50,7 +49,7 @@ const DepositConfirmation = () => {
 
   if (!deposit) {
     return (
-      <div className="rounded-xl border border-white/10 bg-[#1C2028] p-8 text-center">
+      <div className="rounded-xl border border-white/10 bg-[#291316] p-8 text-center">
         <h2 className="text-lg font-semibold text-white">
           Deposit details not found
         </h2>
@@ -61,7 +60,7 @@ const DepositConfirmation = () => {
 
         <button
           onClick={() => navigate("/dashboard/wallet/deposit")}
-          className="mt-5 rounded-lg bg-[#E1161F] px-5 py-3 text-sm font-medium text-white"
+          className="mt-5 rounded-lg bg-[#9B0F06] px-5 py-3 text-sm font-medium text-white transition hover:bg-[#D53E0F]"
         >
           Start Deposit
         </button>
@@ -181,7 +180,7 @@ const DepositConfirmation = () => {
         </button>
 
         <div className="flex items-center gap-3">
-          <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-[#E1161F]/10 text-[#E1161F]">
+          <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-[#9B0F06]/10 text-[#D53E0F]">
             <CheckCircle2 size={24} />
           </div>
 
@@ -198,7 +197,7 @@ const DepositConfirmation = () => {
       </div>
 
       {/* Deposit summary */}
-      <div className="rounded-xl border border-white/10 bg-[#1C2028] p-5">
+      <div className="rounded-xl border border-white/10 bg-[#291316] p-5">
         <h2 className="mb-4 text-lg font-semibold text-white">
           Deposit Summary
         </h2>
@@ -247,7 +246,7 @@ const DepositConfirmation = () => {
       </div>
 
       {/* Reference code */}
-      <div className="rounded-xl border border-white/10 bg-[#1C2028] p-5">
+      <div className="rounded-xl border border-white/10 bg-[#291316] p-5">
         <label
           htmlFor="referenceCode"
           className="mb-2 block text-sm font-medium text-white"
@@ -262,7 +261,7 @@ const DepositConfirmation = () => {
           disabled={isSubmitting}
           onChange={(event) => setReferenceCode(event.target.value)}
           placeholder="Enter your blockchain transaction ID"
-          className="w-full rounded-lg border border-white/10 bg-[#15181E] px-4 py-3 text-sm text-white outline-none transition placeholder:text-gray-500 focus:border-[#E1161F] disabled:opacity-50"
+          className="w-full rounded-lg border border-white/10 bg-[#160609] px-4 py-3 text-sm text-white outline-none transition placeholder:text-gray-500 focus:border-[#9B0F06] disabled:opacity-50"
         />
 
         <p className="mt-2 text-xs leading-5 text-gray-500">
@@ -271,7 +270,7 @@ const DepositConfirmation = () => {
       </div>
 
       {/* Screenshot upload */}
-      <div className="rounded-xl border border-white/10 bg-[#1C2028] p-5">
+      <div className="rounded-xl border border-white/10 bg-[#291316] p-5">
         <h2 className="text-sm font-medium text-white">
           Transaction Screenshot
         </h2>
@@ -294,14 +293,14 @@ const DepositConfirmation = () => {
             <img
               src={preview}
               alt="Deposit transaction screenshot"
-              className="max-h-72 w-full bg-[#15181E] object-contain"
+              className="max-h-72 w-full bg-[#160609] object-contain"
             />
 
             <button
               type="button"
               onClick={removeScreenshot}
               disabled={isSubmitting}
-              className="absolute right-3 top-3 flex h-9 w-9 items-center justify-center rounded-full bg-black/70 text-white hover:bg-red-600 disabled:opacity-50"
+              className="absolute right-3 top-3 flex h-9 w-9 items-center justify-center rounded-full bg-black/70 text-white transition hover:bg-[#9B0F06] disabled:opacity-50"
             >
               <X size={17} />
             </button>
@@ -319,9 +318,9 @@ const DepositConfirmation = () => {
             type="button"
             onClick={() => fileInputRef.current?.click()}
             disabled={isSubmitting}
-            className="mt-4 flex w-full flex-col items-center justify-center rounded-xl border border-dashed border-white/20 bg-[#15181E] px-4 py-10 transition hover:border-[#E1161F] disabled:opacity-50"
+            className="mt-4 flex w-full flex-col items-center justify-center rounded-xl border border-dashed border-white/20 bg-[#160609] px-4 py-10 transition hover:border-[#9B0F06] disabled:opacity-50"
           >
-            <Upload size={28} className="text-[#E1161F]" />
+            <Upload size={28} className="text-[#D53E0F]" />
 
             <span className="mt-3 text-sm font-medium text-white">
               Click to upload screenshot
@@ -335,9 +334,9 @@ const DepositConfirmation = () => {
       </div>
 
       {/* Review notice */}
-      <div className="rounded-xl border border-yellow-500/20 bg-yellow-500/5 p-4">
+      <div className="rounded-xl border border-[#D53E0F]/20 bg-[#D53E0F]/5 p-4">
         <div className="flex items-start gap-3">
-          <Info size={19} className="mt-0.5 shrink-0 text-yellow-500" />
+          <Info size={19} className="mt-0.5 shrink-0 text-[#D53E0F]" />
 
           <div>
             <h3 className="text-sm font-medium text-white">
@@ -375,7 +374,7 @@ const DepositConfirmation = () => {
           type="button"
           onClick={handleSubmit}
           disabled={isSubmitting}
-          className="flex items-center justify-center gap-2 rounded-lg bg-[#E1161F] px-6 py-3 text-sm font-semibold text-white transition hover:bg-red-700 disabled:cursor-not-allowed disabled:opacity-60"
+          className="flex items-center justify-center gap-2 rounded-lg bg-[#9B0F06] px-6 py-3 text-sm font-semibold text-white transition hover:bg-[#D53E0F] disabled:cursor-not-allowed disabled:opacity-60"
         >
           {isSubmitting ? (
             <>

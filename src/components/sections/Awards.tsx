@@ -23,7 +23,7 @@ export interface AwardsProps {
 /* Feature icons                                                              */
 /* -------------------------------------------------------------------------- */
 
-const ICON_CLASS = "h-9 w-9 text-[#3B82F6]";
+const ICON_CLASS = "h-9 w-9 text-[#D53E0F]";
 
 function TransparencyIcon() {
   return (
@@ -135,7 +135,7 @@ function ArrowRight() {
 }
 
 const linkClass =
-  "group inline-flex items-center gap-2 text-sm font-semibold text-white transition-colors hover:text-[#3B82F6] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white";
+  "group inline-flex items-center gap-2 text-sm font-semibold text-white transition-colors hover:text-[#D53E0F] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white";
 
 /* -------------------------------------------------------------------------- */
 /* Component                                                                  */
@@ -151,15 +151,15 @@ export default function Awards({
   return (
     <section
       aria-labelledby="awards-heading"
-      className={`w-full bg-[#15181e] font-sans text-white antialiased ${className}`}
+      className={`w-full bg-[#160609] font-sans text-white antialiased ${className}`}
     >
       <div className="mx-auto w-full max-w-[1500px] px-5 py-16 sm:px-8 sm:py-20 lg:px-12 lg:py-24">
 
         {/* Section heading */}
 
         <div className="mx-auto max-w-[760px] text-center">
-          <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#3B82F6] sm:text-sm">
-            The AvendCrest Difference
+          <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#D53E0F] sm:text-sm">
+            The InvestNovar Difference
           </p>
 
           <h2
@@ -181,11 +181,11 @@ export default function Awards({
           {items.map((item, index) => (
             <li
               key={item.publisher}
-              className="group relative flex min-h-[240px] flex-col items-start border border-white/[0.08] bg-gradient-to-b from-[#1c2635] to-[#191f2a] p-7 transition-all duration-300 hover:-translate-y-1 hover:border-white/20 hover:shadow-[0_15px_40px_rgba(0,0,0,0.2)] sm:min-h-[260px] sm:p-8"
+              className="group relative flex min-h-[240px] flex-col items-start border border-white/[0.08] bg-gradient-to-b from-[#351418] to-[#250F12] p-7 transition-all duration-300 hover:-translate-y-1 hover:border-[#9B0F06]/50 hover:shadow-[0_15px_40px_rgba(94,0,6,0.2)] sm:min-h-[260px] sm:p-8"
             >
               {/* Top accent */}
 
-              <div className="absolute inset-x-0 top-0 h-[2px] bg-gradient-to-r from-[#3B82F6] via-[#D91222] to-transparent opacity-70" />
+              <div className="absolute inset-x-0 top-0 h-[2px] bg-gradient-to-r from-[#5E0006] via-[#D53E0F] to-transparent opacity-70" />
 
               {/* Icon */}
 
@@ -223,7 +223,7 @@ export default function Awards({
 
         <div className="mt-12 flex flex-col items-center justify-center gap-6 sm:mt-14 sm:flex-row sm:gap-10">
           <a href={viewAwardsHref} className={linkClass}>
-            Discover AvendCrest
+            Discover InvestNovar
             <ArrowRight />
           </a>
 

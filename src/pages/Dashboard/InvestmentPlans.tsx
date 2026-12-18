@@ -1,4 +1,3 @@
-
 import {
   Check,
   Clock3,
@@ -48,10 +47,10 @@ const InvestmentPlans = () => {
 
       {/* Intro banner */}
       <div className="relative overflow-hidden rounded-2xl border border-white/10 bg-gradient-to-br from-[#242932] to-[#191d24] p-6 sm:p-8">
-        <div className="absolute -right-10 -top-20 h-64 w-64 rounded-full bg-[#E1161F]/10 blur-3xl" />
+        <div className="absolute -right-10 -top-20 h-64 w-64 rounded-full bg-[#9B0F06]/10 blur-3xl" />
 
         <div className="relative max-w-2xl">
-          <div className="mb-4 flex h-11 w-11 items-center justify-center rounded-xl bg-[#E1161F]/15 text-[#E1161F]">
+          <div className="mb-4 flex h-11 w-11 items-center justify-center rounded-xl bg-[#9B0F06]/15 text-[#D53E0F]">
             <Layers size={22} />
           </div>
 
@@ -78,7 +77,7 @@ const InvestmentPlans = () => {
         {/* Loading state */}
         {isLoading && (
           <div className="flex min-h-[250px] flex-col items-center justify-center rounded-xl border border-white/10 bg-[#1B1F27]">
-            <div className="mb-4 h-8 w-8 animate-spin rounded-full border-2 border-white/20 border-t-[#E1161F]" />
+            <div className="mb-4 h-8 w-8 animate-spin rounded-full border-2 border-white/20 border-t-[#9B0F06]" />
             <p className="text-sm text-white/50">
               Loading investment plans...
             </p>
@@ -101,7 +100,7 @@ const InvestmentPlans = () => {
             <button
               type="button"
               onClick={() => refetch()}
-              className="mt-5 rounded-lg bg-[#E1161F] px-5 py-2.5 text-sm font-semibold transition hover:bg-[#c9131b]"
+              className="mt-5 rounded-lg bg-[#9B0F06] px-5 py-2.5 text-sm font-semibold transition hover:bg-[#D53E0F]"
             >
               Try Again
             </button>
@@ -132,12 +131,12 @@ const InvestmentPlans = () => {
                 key={plan._id}
                 className={`relative flex flex-col rounded-2xl border bg-[#1B1F27] p-6 ${
                   plan.featured
-                    ? "border-[#E1161F]/60 shadow-lg shadow-[#E1161F]/5"
+                    ? "border-[#9B0F06]/60 shadow-lg shadow-[#9B0F06]/5"
                     : "border-white/10"
                 }`}
               >
                 {plan.featured && (
-                  <span className="absolute -top-3 left-6 rounded-full bg-[#E1161F] px-3 py-1 text-[10px] font-bold uppercase tracking-wider text-white">
+                  <span className="absolute -top-3 left-6 rounded-full bg-[#9B0F06] px-3 py-1 text-[10px] font-bold uppercase tracking-wider text-white">
                     Popular Plan
                   </span>
                 )}
@@ -153,7 +152,7 @@ const InvestmentPlans = () => {
                 <div className="rounded-xl bg-white/[0.04] p-4">
                   <p className="text-xs text-white/45">Daily ROI rate</p>
 
-                  <p className="mt-1 text-3xl font-semibold text-[#E1161F]">
+                  <p className="mt-1 text-3xl font-semibold text-[#D53E0F]">
                     {plan.dailyRoi}%
                     <span className="ml-1 text-sm font-normal text-white/45">
                       daily
@@ -231,7 +230,7 @@ const InvestmentPlans = () => {
                   onClick={() => handleInvest(plan._id)}
                   className={`mt-7 flex w-full items-center justify-center gap-2 rounded-lg px-4 py-3 text-sm font-semibold transition ${
                     plan.featured
-                      ? "bg-[#E1161F] text-white hover:bg-[#c9131b]"
+                      ? "bg-[#9B0F06] text-white hover:bg-[#D53E0F]"
                       : "border border-white/15 text-white hover:bg-white/5"
                   }`}
                 >

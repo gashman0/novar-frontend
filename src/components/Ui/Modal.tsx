@@ -1,4 +1,3 @@
-
 import { useEffect } from "react";
 import { createPortal } from "react-dom";
 import { X } from "lucide-react";
@@ -70,7 +69,7 @@ const Modal = ({
         aria-modal="true"
         aria-labelledby={title ? "modal-title" : undefined}
         aria-describedby={description ? "modal-description" : undefined}
-        className={`relative my-auto w-full ${widthClasses[maxWidth]} rounded-2xl border border-white/10 bg-[#1B1F27] shadow-2xl shadow-black/30`}
+        className={`relative my-auto w-full ${widthClasses[maxWidth]} rounded-2xl border border-white/10 bg-[#291316] shadow-2xl shadow-black/30`}
       >
         {(title || description || showCloseButton) && (
           <div className="flex items-start justify-between border-b border-white/10 px-6 py-5">

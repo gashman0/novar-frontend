@@ -1,4 +1,3 @@
-
 import { useState } from "react";
 import { NavLink, useLocation } from "react-router-dom";
 import { useLogout } from "../../network/auth/queries";
@@ -85,7 +84,7 @@ const Sidebar = ({ isOpen, onClose }: SidebarProps) => {
 
       {/* Sidebar */}
       <aside
-        className={`fixed left-0 top-0 z-50 flex h-screen w-66 flex-col border-r border-white/10 bg-[#15181E] px-5 py-6 text-white transition-transform duration-300 ease-in-out md:translate-x-0 ${
+        className={`fixed left-0 top-0 z-50 flex h-screen w-66 flex-col border-r border-white/10 bg-[#160609] px-5 py-6 text-white transition-transform duration-300 ease-in-out md:translate-x-0 ${
           isOpen ? "translate-x-0" : "-translate-x-full"
         }`}
       >
@@ -93,13 +92,13 @@ const Sidebar = ({ isOpen, onClose }: SidebarProps) => {
         <div className="mb-10 flex items-center justify-between">
           <div className="flex items-center gap-3">
             <img
-              src="/Avend Creast 8.svg"
-              alt="AvendCrest"
+              src="/InvestNovar.svg"
+              alt="InvestNovar"
               className="w-12"
             />
 
             <span className="text-2xl font-bold tracking-wide text-white">
-              AvendCrest
+              InvestNovar
             </span>
           </div>
 
@@ -132,7 +131,7 @@ const Sidebar = ({ isOpen, onClose }: SidebarProps) => {
                   className={({ isActive }) =>
                     `flex items-center gap-3 rounded-lg px-3 py-3 text-sm font-medium transition-all duration-200 ${
                       isActive
-                        ? "bg-[#E1161F] text-white"
+                        ? "bg-[#9B0F06] text-white"
                         : "text-white/65 hover:bg-white/5 hover:text-white"
                     }`
                   }
@@ -162,7 +161,7 @@ const Sidebar = ({ isOpen, onClose }: SidebarProps) => {
               setIsLogoutModalOpen(true);
               onClose();
             }}
-            className="flex w-full items-center gap-3 rounded-lg px-3 py-3 text-sm text-white/65 transition-colors hover:bg-red-500/10 hover:text-red-400"
+            className="flex w-full items-center gap-3 rounded-lg px-3 py-3 text-sm text-white/65 transition-colors hover:bg-[#9B0F06]/10 hover:text-[#D53E0F]"
           >
             <LogOut size={19} strokeWidth={1.8} />
             Sign out
@@ -179,17 +178,17 @@ const Sidebar = ({ isOpen, onClose }: SidebarProps) => {
           }
         }}
         title="Confirm logout"
-        description="Are you sure you want to log out of your AvendCrest account?"
+        description="Are you sure you want to log out of your InvestNovar account?"
         showCloseButton={!logoutMutation.isPending}
         closeOnBackdrop={!logoutMutation.isPending}
         closeOnEscape={!logoutMutation.isPending}
         maxWidth="sm"
       >
         <div className="space-y-6">
-          <div className="flex items-start gap-3 rounded-xl border border-red-500/10 bg-red-500/5 p-4">
+          <div className="flex items-start gap-3 rounded-xl border border-[#D53E0F]/10 bg-[#D53E0F]/5 p-4">
             <AlertTriangle
               size={20}
-              className="mt-0.5 shrink-0 text-red-400"
+              className="mt-0.5 shrink-0 text-[#D53E0F]"
             />
 
             <p className="text-sm leading-6 text-white/60">
@@ -199,7 +198,7 @@ const Sidebar = ({ isOpen, onClose }: SidebarProps) => {
           </div>
 
           {logoutMutation.isError && (
-            <p className="text-sm text-red-400" role="alert">
+            <p className="text-sm text-[#D53E0F]" role="alert">
               {logoutMutation.error?.response?.data?.message ||
                 "Unable to log out right now. Please try again."}
             </p>
@@ -219,7 +218,7 @@ const Sidebar = ({ isOpen, onClose }: SidebarProps) => {
               type="button"
               disabled={logoutMutation.isPending}
               onClick={handleLogout}
-              className="flex items-center justify-center gap-2 rounded-lg bg-[#E1161F] px-5 py-3 text-sm font-semibold text-white transition hover:bg-[#c9131b] disabled:cursor-not-allowed disabled:opacity-60"
+              className="flex items-center justify-center gap-2 rounded-lg bg-[#9B0F06] px-5 py-3 text-sm font-semibold text-white transition hover:bg-[#D53E0F] disabled:cursor-not-allowed disabled:opacity-60"
             >
               {logoutMutation.isPending ? (
                 <>

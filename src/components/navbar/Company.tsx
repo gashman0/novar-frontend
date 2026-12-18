@@ -1,4 +1,3 @@
-
 import React from "react";
 import { Link } from "react-router-dom";
 import {
@@ -72,26 +71,26 @@ const services = [
 
 const Company = () => {
   return (
-    <main className="min-h-screen overflow-hidden bg-[#15181E] text-white">
+    <main className="min-h-screen overflow-hidden bg-[#160609] text-white">
       {/* Hero */}
-      <section className="relative border-b border-white/10 bg-[#0f1115]">
-        <div className="absolute -right-32 -top-40 h-[480px] w-[480px] rounded-full bg-[#D91222]/10 blur-[130px]" />
-        <div className="absolute -bottom-40 -left-32 h-[400px] w-[400px] rounded-full bg-blue-500/10 blur-[130px]" />
+      <section className="relative border-b border-white/10 bg-[#1C0B0E]">
+        <div className="absolute -right-32 -top-40 h-[480px] w-[480px] rounded-full bg-[#9B0F06]/10 blur-[130px]" />
+        <div className="absolute -bottom-40 -left-32 h-[400px] w-[400px] rounded-full bg-[#D53E0F]/10 blur-[130px]" />
 
         <div className="relative mx-auto grid max-w-7xl items-center gap-14 px-5 py-20 sm:px-8 lg:grid-cols-2 lg:px-12 lg:py-28">
           <div>
-            <div className="mb-6 inline-flex items-center gap-2 rounded-full border border-[#D91222]/30 bg-[#D91222]/10 px-4 py-2 text-sm text-red-300">
+            <div className="mb-6 inline-flex items-center gap-2 rounded-full border border-[#9B0F06]/30 bg-[#9B0F06]/10 px-4 py-2 text-sm text-[#EED9B9]">
               <Compass size={17} />
-              Discover AvendCrest
+              Discover InvestNovar
             </div>
 
             <h1 className="text-4xl font-bold leading-tight sm:text-5xl lg:text-6xl">
               A platform built around{" "}
-              <span className="text-[#D91222]">digital assets.</span>
+              <span className="text-[#D53E0F]">digital assets.</span>
             </h1>
 
             <p className="mt-6 max-w-xl text-base leading-8 text-[#ADAEB0] sm:text-lg">
-              AvendCrest brings digital asset wallets, investment options, and
+              InvestNovar brings digital asset wallets, investment options, and
               account management tools together in one platform designed to
               make navigating digital asset investments more straightforward.
             </p>
@@ -99,7 +98,7 @@ const Company = () => {
             <div className="mt-9 flex flex-wrap gap-4">
               <Link
                 to="/signup"
-                className="inline-flex items-center gap-2 rounded-lg bg-[#D91222] px-6 py-3.5 text-sm font-semibold text-white transition hover:bg-red-700"
+                className="inline-flex items-center gap-2 rounded-lg bg-[#9B0F06] px-6 py-3.5 text-sm font-semibold text-white transition hover:bg-[#D53E0F]"
               >
                 Get Started
                 <ArrowRight size={18} />
@@ -107,7 +106,7 @@ const Company = () => {
 
               <Link
                 to="/#investment-plans"
-                className="inline-flex items-center gap-2 rounded-lg border border-white/15 px-6 py-3.5 text-sm font-semibold text-white transition hover:border-[#D91222] hover:text-[#D91222]"
+                className="inline-flex items-center gap-2 rounded-lg border border-white/15 px-6 py-3.5 text-sm font-semibold text-white transition hover:border-[#D53E0F] hover:text-[#D53E0F]"
               >
                 Explore Investment Plans
                 <ArrowUpRight size={17} />
@@ -117,25 +116,25 @@ const Company = () => {
 
           {/* Platform illustration */}
           <div className="relative">
-            <div className="absolute inset-0 rounded-3xl bg-[#D91222]/10 blur-3xl" />
+            <div className="absolute inset-0 rounded-3xl bg-[#9B0F06]/10 blur-3xl" />
 
-            <div className="relative rounded-3xl border border-white/10 bg-gradient-to-br from-[#191f2a] to-[#10141c] p-6 shadow-2xl sm:p-8">
+            <div className="relative rounded-3xl border border-white/10 bg-gradient-to-br from-[#351418] to-[#1C0B0E] p-6 shadow-2xl sm:p-8">
               <div className="flex items-center justify-between border-b border-white/10 pb-5">
                 <div>
                   <p className="text-sm text-[#ADAEB0]">
-                    AvendCrest Platform
+                    InvestNovar Platform
                   </p>
                   <h2 className="mt-1 text-xl font-semibold">
                     Your investment overview
                   </h2>
                 </div>
 
-                <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-[#D91222]/10 text-[#D91222]">
+                <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-[#D53E0F]/10 text-[#D53E0F]">
                   <Layers3 size={22} />
                 </div>
               </div>
 
-              <div className="mt-6 rounded-2xl border border-white/10 bg-[#0f1115]/80 p-5">
+              <div className="mt-6 rounded-2xl border border-white/10 bg-[#160609]/80 p-5">
                 <p className="text-sm text-[#ADAEB0]">
                   Digital asset account
                 </p>
@@ -146,7 +145,7 @@ const Company = () => {
                   </span>
                 </div>
                 <div className="mt-5 h-2 overflow-hidden rounded-full bg-white/10">
-                  <div className="h-full w-2/3 rounded-full bg-[#D91222]" />
+                  <div className="h-full w-2/3 rounded-full bg-[#D53E0F]" />
                 </div>
                 <p className="mt-3 text-xs text-[#ADAEB0]">
                   Illustrative platform preview
@@ -167,7 +166,7 @@ const Company = () => {
                       key={item.label}
                       className="rounded-xl border border-white/10 bg-white/[0.03] p-4"
                     >
-                      <Icon size={20} className="text-[#D91222]" />
+                      <Icon size={20} className="text-[#D53E0F]" />
                       <p className="mt-3 text-sm font-medium text-white">
                         {item.label}
                       </p>
@@ -184,7 +183,7 @@ const Company = () => {
       <section className="mx-auto max-w-7xl px-5 py-20 sm:px-8 lg:px-12 lg:py-24">
         <div className="grid gap-12 lg:grid-cols-2 lg:items-center">
           <div>
-            <p className="text-sm font-semibold uppercase tracking-[0.2em] text-[#D91222]">
+            <p className="text-sm font-semibold uppercase tracking-[0.2em] text-[#D53E0F]">
               Who We Are
             </p>
 
@@ -195,7 +194,7 @@ const Company = () => {
 
           <div className="space-y-5 text-sm leading-8 text-[#ADAEB0] sm:text-base">
             <p>
-              AvendCrest is a digital asset investment platform designed to
+              InvestNovar is a digital asset investment platform designed to
               bring together account management, supported cryptocurrency
               wallets, and structured investment options.
             </p>
@@ -216,14 +215,14 @@ const Company = () => {
       </section>
 
       {/* Mission and vision */}
-      <section className="border-y border-white/10 bg-[#0f1115]">
+      <section className="border-y border-white/10 bg-[#1C0B0E]">
         <div className="mx-auto grid max-w-7xl gap-6 px-5 py-20 sm:px-8 md:grid-cols-2 lg:px-12 lg:py-24">
-          <div className="rounded-2xl border border-white/10 bg-gradient-to-br from-[#191f2a] to-[#1c2635] p-8 sm:p-10">
-            <div className="flex h-14 w-14 items-center justify-center rounded-2xl bg-[#D91222]/10 text-[#D91222]">
+          <div className="rounded-2xl border border-white/10 bg-gradient-to-br from-[#351418] to-[#1C0B0E] p-8 sm:p-10">
+            <div className="flex h-14 w-14 items-center justify-center rounded-2xl bg-[#D53E0F]/10 text-[#D53E0F]">
               <Target size={27} />
             </div>
 
-            <p className="mt-8 text-sm font-semibold uppercase tracking-[0.2em] text-[#D91222]">
+            <p className="mt-8 text-sm font-semibold uppercase tracking-[0.2em] text-[#D53E0F]">
               Our Mission
             </p>
 
@@ -239,12 +238,12 @@ const Company = () => {
             </p>
           </div>
 
-          <div className="rounded-2xl border border-white/10 bg-gradient-to-br from-[#191f2a] to-[#1c2635] p-8 sm:p-10">
-            <div className="flex h-14 w-14 items-center justify-center rounded-2xl bg-blue-500/10 text-blue-400">
+          <div className="rounded-2xl border border-white/10 bg-gradient-to-br from-[#351418] to-[#1C0B0E] p-8 sm:p-10">
+            <div className="flex h-14 w-14 items-center justify-center rounded-2xl bg-[#9B0F06]/10 text-[#D53E0F]">
               <Eye size={27} />
             </div>
 
-            <p className="mt-8 text-sm font-semibold uppercase tracking-[0.2em] text-blue-400">
+            <p className="mt-8 text-sm font-semibold uppercase tracking-[0.2em] text-[#D53E0F]">
               Our Vision
             </p>
 
@@ -264,7 +263,7 @@ const Company = () => {
       {/* What we offer */}
       <section className="mx-auto max-w-7xl px-5 py-20 sm:px-8 lg:px-12 lg:py-24">
         <div className="mx-auto max-w-2xl text-center">
-          <p className="text-sm font-semibold uppercase tracking-[0.2em] text-[#D91222]">
+          <p className="text-sm font-semibold uppercase tracking-[0.2em] text-[#D53E0F]">
             What We Offer
           </p>
 
@@ -273,7 +272,7 @@ const Company = () => {
           </h2>
 
           <p className="mt-5 text-sm leading-8 text-[#ADAEB0] sm:text-base">
-            Explore the core features available through the AvendCrest
+            Explore the core features available through the InvestNovar
             platform.
           </p>
         </div>
@@ -285,9 +284,9 @@ const Company = () => {
             return (
               <div
                 key={service.title}
-                className="rounded-2xl border border-white/10 bg-[#191f2a]/70 p-6 transition duration-300 hover:-translate-y-1 hover:border-[#D91222]/40"
+                className="rounded-2xl border border-white/10 bg-[#291316]/70 p-6 transition duration-300 hover:-translate-y-1 hover:border-[#D53E0F]/40"
               >
-                <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-[#D91222]/10 text-[#D91222]">
+                <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-[#D53E0F]/10 text-[#D53E0F]">
                   <Icon size={23} />
                 </div>
 
@@ -305,10 +304,10 @@ const Company = () => {
       </section>
 
       {/* Guiding principles */}
-      <section className="border-y border-white/10 bg-[#0f1115]">
+      <section className="border-y border-white/10 bg-[#1C0B0E]">
         <div className="mx-auto max-w-7xl px-5 py-20 sm:px-8 lg:px-12 lg:py-24">
           <div className="max-w-2xl">
-            <p className="text-sm font-semibold uppercase tracking-[0.2em] text-[#D91222]">
+            <p className="text-sm font-semibold uppercase tracking-[0.2em] text-[#D53E0F]">
               What Guides Us
             </p>
 
@@ -317,7 +316,7 @@ const Company = () => {
             </h2>
 
             <p className="mt-5 text-sm leading-8 text-[#ADAEB0] sm:text-base">
-              The way we build and improve AvendCrest is shaped by principles
+              The way we build and improve InvestNovar is shaped by principles
               that encourage clarity, responsibility, and a useful user
               experience.
             </p>
@@ -330,9 +329,9 @@ const Company = () => {
               return (
                 <div
                   key={value.title}
-                  className="rounded-2xl border border-white/10 bg-[#191f2a]/70 p-6"
+                  className="rounded-2xl border border-white/10 bg-[#291316]/70 p-6"
                 >
-                  <Icon size={25} className="text-[#D91222]" />
+                  <Icon size={25} className="text-[#D53E0F]" />
 
                   <h3 className="mt-5 font-semibold">{value.title}</h3>
 
@@ -348,9 +347,9 @@ const Company = () => {
 
       {/* Responsible investing */}
       <section className="mx-auto max-w-7xl px-5 py-20 sm:px-8 lg:px-12 lg:py-24">
-        <div className="flex flex-col gap-8 rounded-3xl border border-white/10 bg-gradient-to-br from-[#191f2a] to-[#1c2635] p-8 sm:p-10 lg:flex-row lg:items-center lg:justify-between">
+        <div className="flex flex-col gap-8 rounded-3xl border border-white/10 bg-gradient-to-br from-[#351418] to-[#1C0B0E] p-8 sm:p-10 lg:flex-row lg:items-center lg:justify-between">
           <div className="max-w-2xl">
-            <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-[#D91222]/10 text-[#D91222]">
+            <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-[#D53E0F]/10 text-[#D53E0F]">
               <BookOpen size={23} />
             </div>
 
@@ -369,7 +368,7 @@ const Company = () => {
           <div className="flex shrink-0 flex-wrap gap-3">
             <Link
               to="/security"
-              className="inline-flex items-center gap-2 rounded-lg border border-white/15 px-5 py-3 text-sm font-semibold transition hover:border-[#D91222] hover:text-[#D91222]"
+              className="inline-flex items-center gap-2 rounded-lg border border-white/15 px-5 py-3 text-sm font-semibold transition hover:border-[#D53E0F] hover:text-[#D53E0F]"
             >
               Security
               <ArrowUpRight size={17} />
@@ -377,7 +376,7 @@ const Company = () => {
 
             <Link
               to="/contact"
-              className="inline-flex items-center gap-2 rounded-lg bg-[#D91222] px-5 py-3 text-sm font-semibold transition hover:bg-red-700"
+              className="inline-flex items-center gap-2 rounded-lg bg-[#9B0F06] px-5 py-3 text-sm font-semibold transition hover:bg-[#D53E0F]"
             >
               Contact Us
               <ArrowRight size={17} />
@@ -387,10 +386,10 @@ const Company = () => {
       </section>
 
       {/* Final CTA */}
-      <section className="border-t border-white/10 bg-[#0f1115]">
+      <section className="border-t border-white/10 bg-[#1C0B0E]">
         <div className="mx-auto max-w-7xl px-5 py-16 text-center sm:px-8 lg:px-12">
           <h2 className="text-3xl font-bold sm:text-4xl">
-            Explore the AvendCrest platform.
+            Explore the InvestNovar platform.
           </h2>
 
           <p className="mx-auto mt-5 max-w-xl text-sm leading-8 text-[#ADAEB0] sm:text-base">
@@ -401,7 +400,7 @@ const Company = () => {
           <div className="mt-8 flex flex-wrap justify-center gap-4">
             <Link
               to="/signup"
-              className="inline-flex items-center gap-2 rounded-lg bg-[#D91222] px-6 py-3.5 text-sm font-semibold transition hover:bg-red-700"
+              className="inline-flex items-center gap-2 rounded-lg bg-[#9B0F06] px-6 py-3.5 text-sm font-semibold transition hover:bg-[#D53E0F]"
             >
               Open an Account
               <ArrowRight size={18} />
@@ -409,7 +408,7 @@ const Company = () => {
 
             <Link
               to="/#investment-plans"
-              className="inline-flex items-center gap-2 rounded-lg border border-white/15 px-6 py-3.5 text-sm font-semibold transition hover:border-[#D91222] hover:text-[#D91222]"
+              className="inline-flex items-center gap-2 rounded-lg border border-white/15 px-6 py-3.5 text-sm font-semibold transition hover:border-[#D53E0F] hover:text-[#D53E0F]"
             >
               View Investment Plans
             </Link>

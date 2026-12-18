@@ -1,4 +1,3 @@
-
 import { useState, type ReactNode } from "react";
 import {
   ArrowLeft,
@@ -22,7 +21,7 @@ import {
   useGetUserInvestmentROIHistory,
 } from "../../network/me/queries";
 
-const PRIMARY = "#E1161F";
+const PRIMARY = "#9B0F06";
 
 const formatCurrency = (value: number) =>
   new Intl.NumberFormat("en-US", {
@@ -95,7 +94,7 @@ const InvestmentDetails = () => {
     return (
       <div className="flex min-h-[400px] items-center justify-center text-white/60">
         <div className="text-center">
-          <div className="mx-auto mb-4 h-8 w-8 animate-spin rounded-full border-2 border-white/20 border-t-[#E1161F]" />
+          <div className="mx-auto mb-4 h-8 w-8 animate-spin rounded-full border-2 border-white/20 border-t-[#9B0F06]" />
           <p className="text-sm">Loading investment details...</p>
         </div>
       </div>
@@ -120,7 +119,7 @@ const InvestmentDetails = () => {
           <button
             type="button"
             onClick={() => refetch()}
-            className="rounded-lg bg-[#E1161F] px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-[#c9131b]"
+            className="rounded-lg bg-[#9B0F06] px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-[#D53E0F]"
           >
             Try Again
           </button>
@@ -187,7 +186,7 @@ const InvestmentDetails = () => {
 
       {/* Investment overview */}
       <section className="relative overflow-hidden rounded-2xl border border-white/10 bg-gradient-to-br from-[#242932] to-[#191d24] p-6 sm:p-7">
-        <div className="absolute -right-12 -top-20 h-64 w-64 rounded-full bg-[#E1161F]/10 blur-3xl" />
+        <div className="absolute -right-12 -top-20 h-64 w-64 rounded-full bg-[#9B0F06]/10 blur-3xl" />
 
         <div className="relative">
           <div className="flex flex-col gap-5 sm:flex-row sm:items-start sm:justify-between">
@@ -304,7 +303,7 @@ const InvestmentDetails = () => {
             </p>
           </div>
 
-          <p className="text-xl font-semibold text-[#E1161F]">
+          <p className="text-xl font-semibold text-[#9B0F06]">
             {progress.toFixed(1)}%
           </p>
         </div>
@@ -456,7 +455,7 @@ const InvestmentDetails = () => {
         <div className="flex flex-col justify-between gap-4 border-b border-white/10 p-5 sm:flex-row sm:items-center sm:p-6">
           <div>
             <div className="flex items-center gap-2">
-              <History size={19} className="text-[#E1161F]" />
+              <History size={19} className="text-[#D53E0F]" />
               <h3 className="text-lg font-semibold">
                 ROI Accrual History
               </h3>
@@ -485,7 +484,7 @@ const InvestmentDetails = () => {
         {historyLoading && (
           <div className="flex min-h-[180px] items-center justify-center text-white/50">
             <div className="text-center">
-              <div className="mx-auto mb-3 h-8 w-8 animate-spin rounded-full border-2 border-white/20 border-t-[#E1161F]" />
+              <div className="mx-auto mb-3 h-8 w-8 animate-spin rounded-full border-2 border-white/20 border-t-[#9B0F06]" />
               <p className="text-sm">Loading ROI history...</p>
             </div>
           </div>
@@ -503,7 +502,7 @@ const InvestmentDetails = () => {
             <button
               type="button"
               onClick={() => refetchHistory()}
-              className="mt-3 text-sm font-semibold text-[#E1161F] hover:text-red-400"
+              className="mt-3 text-sm font-semibold text-[#9B0F06] hover:text-[#D53E0F]"
             >
               Try Again
             </button>
@@ -532,9 +531,9 @@ const InvestmentDetails = () => {
 
         {/* History table */}
         {!historyLoading &&
-            !historyError &&
-            historyData &&
-            historyData.history.length > 0 && (
+          !historyError &&
+          historyData &&
+          historyData.history.length > 0 && (
             <>
               <div className="overflow-x-auto">
                 <table className="w-full min-w-[650px] text-left">
@@ -668,7 +667,7 @@ const MetricCard = ({
   accent?: string;
 }) => (
   <div className="rounded-xl border border-white/10 bg-[#1B1F27] p-5 transition hover:border-white/15">
-    <div className="mb-4 flex h-10 w-10 items-center justify-center rounded-lg bg-white/5 text-[#E1161F]">
+    <div className="mb-4 flex h-10 w-10 items-center justify-center rounded-lg bg-white/5 text-[#D53E0F]">
       {icon}
     </div>
 
@@ -705,7 +704,7 @@ const TimelineItem = ({
   value: string;
 }) => (
   <div className="flex items-start gap-3 rounded-xl border border-white/10 bg-[#1B1F27] p-4">
-    <div className="rounded-lg bg-white/5 p-2 text-[#E1161F]">
+    <div className="rounded-lg bg-white/5 p-2 text-[#D53E0F]">
       {icon}
     </div>
 

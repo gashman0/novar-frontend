@@ -1,4 +1,3 @@
-
 import React from "react";
 
 export interface LegalNoticeProps {
@@ -8,18 +7,18 @@ export interface LegalNoticeProps {
 }
 
 const LegalNotice: React.FC<LegalNoticeProps> = ({
-  companyName = "AvendCrest",
+  companyName = "InvestNovar",
   copyrightYear = new Date().getFullYear(),
   className = "",
 }) => {
   return (
     <section
-      className={`w-full border-t border-white/10 bg-[#0f1115] px-5 py-10 sm:px-8 lg:px-12 ${className}`}
+      className={`w-full border-t border-white/10 bg-[#160609] px-5 py-10 sm:px-8 lg:px-12 ${className}`}
     >
       <div className="mx-auto max-w-7xl">
         <div className="grid gap-8 md:grid-cols-[1fr_2fr] md:gap-16">
           <div>
-            <p className="text-sm font-semibold uppercase tracking-[0.2em] text-[#D91222]">
+            <p className="text-sm font-semibold uppercase tracking-[0.2em] text-[#D53E0F]">
               Legal information
             </p>
 

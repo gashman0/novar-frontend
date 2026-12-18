@@ -1,4 +1,3 @@
-
 import { useMemo, useState, useEffect } from "react";
 import {
   ArrowLeft,
@@ -41,28 +40,28 @@ const formatCrypto = (amount: number) =>
   }).format(amount);
 
 const InvestmentAmount = () => {
-const navigate = useNavigate();
-const [searchParams] = useSearchParams();
+  const navigate = useNavigate();
+  const [searchParams] = useSearchParams();
 
-const selectedPlanId = searchParams.get("plan");
+  const selectedPlanId = searchParams.get("plan");
 
-const [amount, setAmount] = useState(() => {
-  if (!selectedPlanId) return "";
+  const [amount, setAmount] = useState(() => {
+    if (!selectedPlanId) return "";
 
-  try {
-    const savedDraft = sessionStorage.getItem("investmentDraft");
+    try {
+      const savedDraft = sessionStorage.getItem("investmentDraft");
 
-    if (!savedDraft) return "";
+      if (!savedDraft) return "";
 
-    const draft = JSON.parse(savedDraft);
+      const draft = JSON.parse(savedDraft);
 
-    return draft.planId === selectedPlanId
-      ? draft.amount ?? ""
-      : "";
-  } catch {
-    return "";
-  }
-});
+      return draft.planId === selectedPlanId
+        ? draft.amount ?? ""
+        : "";
+    } catch {
+      return "";
+    }
+  });
 
   const [selectedAsset, setSelectedAsset] = useState<Asset | "">(() => {
     if (!selectedPlanId) return "";
@@ -280,7 +279,7 @@ const [amount, setAmount] = useState(() => {
         <button
           type="button"
           onClick={() => navigate("/dashboard/plans")}
-          className="mt-5 rounded-lg bg-[#E1161F] px-5 py-2.5 text-sm font-semibold transition hover:bg-[#c9131b]"
+          className="mt-5 rounded-lg bg-[#9B0F06] px-5 py-2.5 text-sm font-semibold transition hover:bg-[#D53E0F]"
         >
           Browse Plans
         </button>
@@ -291,7 +290,7 @@ const [amount, setAmount] = useState(() => {
   if (plansLoading || walletLoading) {
     return (
       <div className="flex min-h-[400px] flex-col items-center justify-center text-white">
-        <div className="mb-4 h-8 w-8 animate-spin rounded-full border-2 border-white/20 border-t-[#E1161F]" />
+        <div className="mb-4 h-8 w-8 animate-spin rounded-full border-2 border-white/20 border-t-[#9B0F06]" />
 
         <p className="text-sm text-white/50">
           Preparing your investment...
@@ -320,7 +319,7 @@ const [amount, setAmount] = useState(() => {
             if (plansError) refetchPlans();
             if (walletError) refetchWallet();
           }}
-          className="mt-5 rounded-lg bg-[#E1161F] px-5 py-2.5 text-sm font-semibold transition hover:bg-[#c9131b]"
+          className="mt-5 rounded-lg bg-[#9B0F06] px-5 py-2.5 text-sm font-semibold transition hover:bg-[#D53E0F]"
         >
           Try Again
         </button>
@@ -344,7 +343,7 @@ const [amount, setAmount] = useState(() => {
         <button
           type="button"
           onClick={() => navigate("/dashboard/plans")}
-          className="mt-5 rounded-lg bg-[#E1161F] px-5 py-2.5 text-sm font-semibold transition hover:bg-[#c9131b]"
+          className="mt-5 rounded-lg bg-[#9B0F06] px-5 py-2.5 text-sm font-semibold transition hover:bg-[#D53E0F]"
         >
           Browse Plans
         </button>
@@ -436,7 +435,7 @@ const [amount, setAmount] = useState(() => {
                 onClick={() => handleAssetChange(asset.symbol)}
                 className={`rounded-xl border p-4 text-left transition ${
                   isSelected
-                    ? "border-[#E1161F] bg-[#E1161F]/10"
+                    ? "border-[#9B0F06] bg-[#9B0F06]/10"
                     : "border-white/10 bg-[#15181E] hover:border-white/25"
                 } disabled:cursor-not-allowed disabled:opacity-40`}
               >
@@ -454,7 +453,7 @@ const [amount, setAmount] = useState(() => {
                   {isSelected ? (
                     <CircleCheck
                       size={20}
-                      className="text-[#E1161F]"
+                      className="text-[#D53E0F]"
                     />
                   ) : (
                     <div className="h-5 w-5 rounded-full border border-white/20" />
@@ -554,7 +553,7 @@ const [amount, setAmount] = useState(() => {
             Investment Amount (USD)
           </label>
 
-          <div className="flex items-center rounded-xl border border-white/10 bg-[#15181E] px-4 transition focus-within:border-[#E1161F]">
+          <div className="flex items-center rounded-xl border border-white/10 bg-[#15181E] px-4 transition focus-within:border-[#9B0F06]">
             <span className="text-lg font-semibold text-white/40">
               $
             </span>
@@ -657,7 +656,7 @@ const [amount, setAmount] = useState(() => {
                   onClick={() =>
                     setAmount(suggestedAmount.toFixed(2))
                   }
-                  className="rounded-lg border border-white/10 px-4 py-2 text-xs font-medium text-white/55 transition hover:border-[#E1161F]/50 hover:text-white disabled:cursor-not-allowed disabled:opacity-30"
+                  className="rounded-lg border border-white/10 px-4 py-2 text-xs font-medium text-white/55 transition hover:border-[#9B0F06]/50 hover:text-white disabled:cursor-not-allowed disabled:opacity-30"
                 >
                   {Math.round(percentage * 100)}%
                 </button>
@@ -791,7 +790,7 @@ const [amount, setAmount] = useState(() => {
           type="button"
           disabled={!canContinue}
           onClick={handleContinue}
-          className="flex items-center justify-center gap-2 rounded-lg bg-[#E1161F] px-7 py-3 text-sm font-semibold text-white transition hover:bg-[#c9131b] disabled:cursor-not-allowed disabled:opacity-40"
+          className="flex items-center justify-center gap-2 rounded-lg bg-[#9B0F06] px-7 py-3 text-sm font-semibold text-white transition hover:bg-[#D53E0F] disabled:cursor-not-allowed disabled:opacity-40"
         >
           Review Investment
           <ArrowRight size={17} />

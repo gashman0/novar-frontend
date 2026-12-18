@@ -1,4 +1,3 @@
-
 import {
   Bell,
   ChevronDown,
@@ -16,7 +15,7 @@ const DashboardHeader = ({ onMenuClick }: DashboardHeaderProps) => {
   const firstName = me?.name?.trim().split(" ")[0] || "User";
 
   return (
-    <header className="flex min-h-20 w-full items-center justify-between border-b border-white/10 bg-[#15181E] px-4 py-3 text-white sm:px-6 lg:px-8">
+    <header className="flex min-h-20 w-full items-center justify-between border-b border-white/10 bg-[#160609] px-4 py-3 text-white sm:px-6 lg:px-8">
 
       {/* Left section: Menu and welcome message */}
       <div className="flex min-w-0 items-center gap-3 sm:gap-4">
@@ -55,7 +54,7 @@ const DashboardHeader = ({ onMenuClick }: DashboardHeaderProps) => {
           <Bell size={21} strokeWidth={1.8} />
 
           {/* Notification indicator */}
-          <span className="absolute right-2 top-2 h-2 w-2 rounded-full bg-[#E1161F] ring-2 ring-[#15181E]" />
+          <span className="absolute right-2 top-2 h-2 w-2 rounded-full bg-[#D53E0F] ring-2 ring-[#160609]" />
         </button>
 
         {/* Profile */}
@@ -63,7 +62,7 @@ const DashboardHeader = ({ onMenuClick }: DashboardHeaderProps) => {
           type="button"
           className="flex items-center gap-2 rounded-lg p-1 transition-colors hover:bg-white/5 sm:gap-3"
         >
-          <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-[#E1161F] text-sm font-semibold text-white sm:h-10 sm:w-10">
+          <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-[#9B0F06] text-sm font-semibold text-white sm:h-10 sm:w-10">
             {firstName.charAt(0).toUpperCase()}
           </div>
 

@@ -1,4 +1,3 @@
-
 import {
   ArrowLeft,
   ArrowRight,
@@ -48,7 +47,7 @@ const InvestmentPlanDetails = () => {
   if (isLoading) {
     return (
       <div className="flex min-h-[400px] flex-col items-center justify-center text-white">
-        <div className="mb-4 h-8 w-8 animate-spin rounded-full border-2 border-white/20 border-t-[#E1161F]" />
+        <div className="mb-4 h-8 w-8 animate-spin rounded-full border-2 border-white/20 border-t-[#9B0F06]" />
         <p className="text-sm text-white/50">
           Loading investment details...
         </p>
@@ -73,7 +72,7 @@ const InvestmentPlanDetails = () => {
         <button
           type="button"
           onClick={() => refetch()}
-          className="mt-5 rounded-lg bg-[#E1161F] px-5 py-2.5 text-sm font-semibold transition hover:bg-[#c9131b]"
+          className="mt-5 rounded-lg bg-[#9B0F06] px-5 py-2.5 text-sm font-semibold transition hover:bg-[#D53E0F]"
         >
           Try Again
         </button>
@@ -97,7 +96,7 @@ const InvestmentPlanDetails = () => {
         <button
           type="button"
           onClick={() => navigate("/dashboard/plans")}
-          className="mt-5 rounded-lg bg-[#E1161F] px-5 py-2.5 text-sm font-semibold transition hover:bg-[#c9131b]"
+          className="mt-5 rounded-lg bg-[#9B0F06] px-5 py-2.5 text-sm font-semibold transition hover:bg-[#D53E0F]"
         >
           Browse Investment Plans
         </button>
@@ -146,7 +145,7 @@ const InvestmentPlanDetails = () => {
         <div className="flex flex-col justify-between gap-5 sm:flex-row sm:items-start">
 
           <div>
-            <span className="inline-flex rounded-full bg-[#E1161F]/10 px-3 py-1 text-xs font-medium text-[#ff6b70]">
+            <span className="inline-flex rounded-full bg-[#9B0F06]/10 px-3 py-1 text-xs font-medium text-[#D53E0F]">
               Selected Investment Plan
             </span>
 
@@ -160,7 +159,7 @@ const InvestmentPlanDetails = () => {
           </div>
 
           {plan.featured && (
-            <span className="w-fit rounded-full border border-[#E1161F]/30 bg-[#E1161F]/10 px-4 py-2 text-xs font-semibold text-[#ff6b70]">
+            <span className="w-fit rounded-full border border-[#9B0F06]/30 bg-[#9B0F06]/10 px-4 py-2 text-xs font-semibold text-[#D53E0F]">
               Featured Plan
             </span>
           )}
@@ -370,7 +369,7 @@ const InvestmentPlanDetails = () => {
         <button
           type="button"
           onClick={handleContinue}
-          className="flex items-center justify-center gap-2 rounded-lg bg-[#E1161F] px-7 py-3 text-sm font-semibold text-white transition hover:bg-[#c9131b]"
+          className="flex items-center justify-center gap-2 rounded-lg bg-[#9B0F06] px-7 py-3 text-sm font-semibold text-white transition hover:bg-[#D53E0F]"
         >
           Continue
           <ArrowRight size={17} />

@@ -1,4 +1,3 @@
-
 import React from "react";
 
 export interface FooterLink {
@@ -55,15 +54,15 @@ const defaultGroups: FooterGroup[] = [
 ];
 
 const Footer: React.FC<FooterProps> = ({
-  companyName = "AvendCrest",
+  companyName = "InvestNovar",
   description = "A modern platform for exploring investment opportunities and managing your financial journey with clarity.",
   groups = defaultGroups,
-  logoSrc = "/Avend Creast 8.svg",
+  logoSrc = "/InvestNovar.svg",
   className = "",
 }) => {
   return (
     <footer
-      className={`w-full border-t border-white/10 bg-[#0f1115] px-5 pb-8 pt-14 sm:px-8 lg:px-12 ${className}`}
+      className={`w-full border-t border-white/10 bg-[#160609] px-5 pb-8 pt-14 sm:px-8 lg:px-12 ${className}`}
     >
       <div className="mx-auto max-w-7xl">
         <div className="grid grid-cols-1 gap-12 sm:grid-cols-2 lg:grid-cols-[1.5fr_2fr] lg:gap-16">
@@ -87,7 +86,7 @@ const Footer: React.FC<FooterProps> = ({
 
             <a
               href="/register"
-              className="mt-7 inline-flex items-center gap-2 rounded-md bg-[#D91222] px-5 py-3 text-sm font-semibold text-white transition-colors hover:bg-[#b90f1d]"
+              className="mt-7 inline-flex items-center gap-2 rounded-md bg-[#9B0F06] px-5 py-3 text-sm font-semibold text-white transition-colors hover:bg-[#D53E0F]"
             >
               Get Started
               <span aria-hidden="true">→</span>

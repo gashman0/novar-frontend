@@ -1,4 +1,3 @@
-
 import { useState } from "react";
 import { useNavigate, useParams } from "react-router-dom";
 import { QRCodeSVG } from "qrcode.react";
@@ -81,7 +80,7 @@ const DepositDetails = () => {
         </p>
         <button
           onClick={() => navigate("/dashboard/wallet/deposit")}
-          className="mt-5 rounded-lg bg-[#E1161F] px-5 py-3 text-sm font-medium text-white"
+          className="mt-5 rounded-lg bg-[#9B0F06] px-5 py-3 text-sm font-medium text-white"
         >
           Back to Deposit
         </button>
@@ -136,7 +135,7 @@ const DepositDetails = () => {
         </button>
 
         <div className="flex items-center gap-3">
-          <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-[#E1161F]/10 text-[#E1161F]">
+          <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-[#9B0F06]/10 text-[#D53E0F]">
             <Wallet size={23} />
           </div>
 
@@ -196,7 +195,7 @@ const DepositDetails = () => {
                     }}
                     className={`flex w-full items-center justify-between rounded-lg border p-4 text-left transition ${
                       activeNetworkId === network.network
-                        ? "border-[#E1161F] bg-[#E1161F]/5"
+                        ? "border-[#9B0F06] bg-[#9B0F06]/5"
                         : "border-white/10 bg-[#15181E] hover:border-white/30"
                     }`}
                   >
@@ -212,7 +211,7 @@ const DepositDetails = () => {
                     <div
                       className={`flex h-5 w-5 items-center justify-center rounded-full border ${
                         activeNetworkId === network.network
-                          ? "border-[#E1161F] bg-[#E1161F] text-white"
+                          ? "border-[#9B0F06] bg-[#9B0F06] text-white"
                           : "border-gray-500"
                       }`}
                     >
@@ -294,7 +293,7 @@ const DepositDetails = () => {
               value={amount}
               onChange={(event) => setAmount(event.target.value)}
               placeholder={`Enter amount in ${selectedAsset}`}
-              className="w-full rounded-lg border border-white/10 bg-[#15181E] px-4 py-3 text-sm text-white outline-none transition placeholder:text-gray-500 focus:border-[#E1161F]"
+              className="w-full rounded-lg border border-white/10 bg-[#15181E] px-4 py-3 text-sm text-white outline-none transition placeholder:text-gray-500 focus:border-[#9B0F06]"
             />
 
             <p className="mt-2 text-xs text-gray-500">
@@ -338,7 +337,7 @@ const DepositDetails = () => {
                 !Number.isFinite(numericAmount) ||
                 numericAmount <= 0
               }
-              className="rounded-lg bg-[#E1161F] px-6 py-3 text-sm font-semibold text-white transition hover:bg-red-700 disabled:cursor-not-allowed disabled:opacity-40"
+              className="rounded-lg bg-[#9B0F06] px-6 py-3 text-sm font-semibold text-white transition hover:bg-[#D53E0F] disabled:cursor-not-allowed disabled:opacity-40"
             >
               I've Made the Deposit
             </button>

@@ -1,4 +1,3 @@
-
 import React from "react";
 import { Link } from "react-router-dom";
 import {
@@ -23,7 +22,7 @@ const steps = [
     icon: UserPlus,
     title: "Create Your Account",
     description:
-      "Register for an AvendCrest account and complete the required account setup. Your account gives you access to the platform dashboard and available features.",
+      "Register for an InvestNovar account and complete the required account setup. Your account gives you access to the platform dashboard and available features.",
   },
   {
     number: "02",
@@ -72,34 +71,34 @@ const assets = [
 
 const HowItWorks = () => {
   return (
-    <main className="min-h-screen overflow-hidden bg-[#15181E] text-white">
+    <main className="min-h-screen overflow-hidden bg-[#160609] text-white">
       {/* Hero */}
-      <section className="relative overflow-hidden border-b border-white/10 bg-[#0f1115]">
-        <div className="absolute -right-32 -top-40 h-[480px] w-[480px] rounded-full bg-[#D91222]/10 blur-[130px]" />
-        <div className="absolute -bottom-40 -left-32 h-[400px] w-[400px] rounded-full bg-blue-500/10 blur-[130px]" />
+      <section className="relative overflow-hidden border-b border-white/10 bg-[#1C0B0E]">
+        <div className="absolute -right-32 -top-40 h-[480px] w-[480px] rounded-full bg-[#9B0F06]/10 blur-[130px]" />
+        <div className="absolute -bottom-40 -left-32 h-[400px] w-[400px] rounded-full bg-[#5E0006]/10 blur-[130px]" />
 
         <div className="relative mx-auto max-w-7xl px-5 py-20 sm:px-8 lg:px-12 lg:py-28">
           <div className="max-w-3xl">
-            <div className="mb-6 inline-flex items-center gap-2 rounded-full border border-[#D91222]/30 bg-[#D91222]/10 px-4 py-2 text-sm text-red-300">
+            <div className="mb-6 inline-flex items-center gap-2 rounded-full border border-[#9B0F06]/30 bg-[#9B0F06]/10 px-4 py-2 text-sm text-[#EED9B9]">
               <Activity size={17} />
-              Getting Started with AvendCrest
+              Getting Started with InvestNovar
             </div>
 
             <h1 className="text-4xl font-bold leading-tight sm:text-5xl lg:text-6xl">
               Your journey,{" "}
-              <span className="text-[#D91222]">step by step.</span>
+              <span className="text-[#D53E0F]">step by step.</span>
             </h1>
 
             <p className="mt-6 max-w-2xl text-base leading-8 text-[#ADAEB0] sm:text-lg">
               From setting up your account to managing your digital asset
-              investments, here's an overview of how the AvendCrest platform
+              investments, here's an overview of how the InvestNovar platform
               works.
             </p>
 
             <div className="mt-9 flex flex-wrap gap-4">
               <Link
                 to="/signup"
-                className="inline-flex items-center gap-2 rounded-lg bg-[#D91222] px-6 py-3.5 text-sm font-semibold text-white transition hover:bg-red-700"
+                className="inline-flex items-center gap-2 rounded-lg bg-[#9B0F06] px-6 py-3.5 text-sm font-semibold text-white transition hover:bg-[#D53E0F]"
               >
                 Create an Account
                 <ArrowRight size={18} />
@@ -107,7 +106,7 @@ const HowItWorks = () => {
 
               <Link
                 to="/#investment-plans"
-                className="inline-flex items-center gap-2 rounded-lg border border-white/15 px-6 py-3.5 text-sm font-semibold text-white transition hover:border-[#D91222] hover:text-[#D91222]"
+                className="inline-flex items-center gap-2 rounded-lg border border-white/15 px-6 py-3.5 text-sm font-semibold text-white transition hover:border-[#D53E0F] hover:text-[#D53E0F]"
               >
                 View Investment Plans
               </Link>
@@ -119,7 +118,7 @@ const HowItWorks = () => {
       {/* Process steps */}
       <section className="mx-auto max-w-7xl px-5 py-20 sm:px-8 lg:px-12 lg:py-24">
         <div className="mx-auto max-w-2xl text-center">
-          <p className="text-sm font-semibold uppercase tracking-[0.2em] text-[#D91222]">
+          <p className="text-sm font-semibold uppercase tracking-[0.2em] text-[#D53E0F]">
             The Process
           </p>
 
@@ -128,7 +127,7 @@ const HowItWorks = () => {
           </h2>
 
           <p className="mt-5 text-sm leading-8 text-[#ADAEB0] sm:text-base">
-            Here's how users move through the main features of the AvendCrest
+            Here's how users move through the main features of the InvestNovar
             platform.
           </p>
         </div>
@@ -140,10 +139,10 @@ const HowItWorks = () => {
             return (
               <article
                 key={step.number}
-                className="relative rounded-2xl border border-white/10 bg-gradient-to-br from-[#191f2a] to-[#1c2635] p-7 transition duration-300 hover:-translate-y-1 hover:border-[#D91222]/40"
+                className="relative rounded-2xl border border-white/10 bg-gradient-to-br from-[#351418] to-[#250F12] p-7 transition duration-300 hover:-translate-y-1 hover:border-[#9B0F06]/40"
               >
                 <div className="flex items-center justify-between">
-                  <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-[#D91222]/10 text-[#D91222]">
+                  <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-[#9B0F06]/10 text-[#D53E0F]">
                     <Icon size={23} />
                   </div>
 
@@ -164,10 +163,10 @@ const HowItWorks = () => {
       </section>
 
       {/* Supported assets */}
-      <section className="border-y border-white/10 bg-[#0f1115]">
+      <section className="border-y border-white/10 bg-[#1C0B0E]">
         <div className="mx-auto max-w-7xl px-5 py-20 sm:px-8 lg:px-12 lg:py-24">
           <div className="mx-auto max-w-2xl text-center">
-            <p className="text-sm font-semibold uppercase tracking-[0.2em] text-[#D91222]">
+            <p className="text-sm font-semibold uppercase tracking-[0.2em] text-[#D53E0F]">
               Supported Digital Assets
             </p>
 
@@ -176,7 +175,7 @@ const HowItWorks = () => {
             </h2>
 
             <p className="mt-5 text-sm leading-8 text-[#ADAEB0] sm:text-base">
-              AvendCrest currently supports the following digital assets for
+              InvestNovar currently supports the following digital assets for
               relevant wallet and platform activities.
             </p>
           </div>
@@ -188,9 +187,9 @@ const HowItWorks = () => {
               return (
                 <div
                   key={asset.symbol}
-                  className="flex flex-col items-center rounded-2xl border border-white/10 bg-[#191f2a]/70 p-6 text-center"
+                  className="flex flex-col items-center rounded-2xl border border-white/10 bg-[#291316]/70 p-6 text-center"
                 >
-                  <div className="flex h-14 w-14 items-center justify-center rounded-full bg-white/5 text-[#D91222]">
+                  <div className="flex h-14 w-14 items-center justify-center rounded-full bg-white/5 text-[#D53E0F]">
                     <Icon size={26} />
                   </div>
 
@@ -212,7 +211,7 @@ const HowItWorks = () => {
       <section className="mx-auto max-w-7xl px-5 py-20 sm:px-8 lg:px-12 lg:py-24">
         <div className="grid items-center gap-12 lg:grid-cols-2">
           <div>
-            <p className="text-sm font-semibold uppercase tracking-[0.2em] text-[#D91222]">
+            <p className="text-sm font-semibold uppercase tracking-[0.2em] text-[#D53E0F]">
               Understanding Your Investment
             </p>
 
@@ -235,14 +234,14 @@ const HowItWorks = () => {
 
             <Link
               to="/#investment-plans"
-              className="mt-7 inline-flex items-center gap-2 text-sm font-semibold text-[#D91222] transition hover:text-red-400"
+              className="mt-7 inline-flex items-center gap-2 text-sm font-semibold text-[#D53E0F] transition hover:text-[#EED9B9]"
             >
               Explore available plans
               <ArrowRight size={17} />
             </Link>
           </div>
 
-          <div className="rounded-3xl border border-white/10 bg-gradient-to-br from-[#191f2a] to-[#10141c] p-6 sm:p-8">
+          <div className="rounded-3xl border border-white/10 bg-gradient-to-br from-[#351418] to-[#1C0B0E] p-6 sm:p-8">
             <h3 className="text-lg font-semibold">Investment lifecycle</h3>
             <p className="mt-2 text-sm text-[#ADAEB0]">
               An illustrative overview
@@ -276,7 +275,7 @@ const HowItWorks = () => {
                 return (
                   <div key={item.title} className="flex gap-4">
                     <div className="flex flex-col items-center">
-                      <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-[#D91222]/10 text-[#D91222]">
+                      <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-[#9B0F06]/10 text-[#D53E0F]">
                         <Icon size={20} />
                       </div>
 
@@ -300,12 +299,12 @@ const HowItWorks = () => {
       </section>
 
       {/* Important information */}
-      <section className="border-y border-white/10 bg-[#0f1115]">
+      <section className="border-y border-white/10 bg-[#1C0B0E]">
         <div className="mx-auto max-w-7xl px-5 py-14 sm:px-8 lg:px-12">
-          <div className="flex flex-col gap-5 rounded-2xl border border-amber-400/20 bg-amber-400/5 p-6 sm:flex-row sm:items-start sm:p-8">
+          <div className="flex flex-col gap-5 rounded-2xl border border-[#D53E0F]/20 bg-[#D53E0F]/5 p-6 sm:flex-row sm:items-start sm:p-8">
             <AlertTriangle
               size={25}
-              className="shrink-0 text-amber-400"
+              className="shrink-0 text-[#D53E0F]"
             />
 
             <div>
@@ -326,14 +325,14 @@ const HowItWorks = () => {
       </section>
 
       {/* CTA */}
-      <section className="bg-[#0f1115]">
+      <section className="bg-[#1C0B0E]">
         <div className="mx-auto max-w-7xl px-5 py-16 text-center sm:px-8 lg:px-12">
-          <div className="mx-auto flex h-14 w-14 items-center justify-center rounded-2xl bg-[#D91222]/10 text-[#D91222]">
+          <div className="mx-auto flex h-14 w-14 items-center justify-center rounded-2xl bg-[#9B0F06]/10 text-[#D53E0F]">
             <ShieldCheck size={27} />
           </div>
 
           <h2 className="mt-6 text-3xl font-bold sm:text-4xl">
-            Ready to explore AvendCrest?
+            Ready to explore InvestNovar?
           </h2>
 
           <p className="mx-auto mt-5 max-w-xl text-sm leading-8 text-[#ADAEB0] sm:text-base">
@@ -344,7 +343,7 @@ const HowItWorks = () => {
           <div className="mt-8 flex flex-wrap justify-center gap-4">
             <Link
               to="/signup"
-              className="inline-flex items-center gap-2 rounded-lg bg-[#D91222] px-6 py-3.5 text-sm font-semibold transition hover:bg-red-700"
+              className="inline-flex items-center gap-2 rounded-lg bg-[#9B0F06] px-6 py-3.5 text-sm font-semibold transition hover:bg-[#D53E0F]"
             >
               Create an Account
               <ArrowRight size={18} />
@@ -352,7 +351,7 @@ const HowItWorks = () => {
 
             <Link
               to="/contact"
-              className="inline-flex items-center gap-2 rounded-lg border border-white/15 px-6 py-3.5 text-sm font-semibold transition hover:border-[#D91222] hover:text-[#D91222]"
+              className="inline-flex items-center gap-2 rounded-lg border border-white/15 px-6 py-3.5 text-sm font-semibold transition hover:border-[#D53E0F] hover:text-[#D53E0F]"
             >
               Ask a Question
             </Link>

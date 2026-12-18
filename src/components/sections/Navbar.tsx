@@ -1,4 +1,3 @@
-
 import { useEffect, useId, useRef, useState } from "react";
 
 /* -------------------------------------------------------------------------- */
@@ -30,9 +29,9 @@ export interface NavBarProps {
 
 const DEFAULT_ITEMS: NavItem[] = [
   {
-    label: "Why AvendCrest",
+    label: "Why InvestNovar",
     children: [
-      { label: "Overview", href: "/why-avendcrest" },
+      { label: "Overview", href: "/why-investnovar" },
       { label: "Our Advantage", href: "/advantages" },
       { label: "Security", href: "/security" },
     ],
@@ -137,18 +136,18 @@ function Logo() {
   return (
     <a
       href="/"
-      aria-label="AvendCrest home"
+      aria-label="InvestNovar home"
       className="group inline-flex shrink-0 items-center gap-2"
     >
       <img
-        src="/Avend Creast 8.svg"
+        src="/InvestNovar.svg"
         alt=""
         className="h-9 w-9 object-contain transition-transform duration-200 group-hover:scale-105 sm:h-10 sm:w-10"
       />
 
-      <span className="text-[22px] font-normal tracking-[-1.2px] text-[#14243A] sm:text-[26px]">
-        <span className="font-bold">Avend</span>
-        <span className="font-normal">Crest</span>
+      <span className="text-[22px] font-normal tracking-[-1.2px] text-[#EED9B9] sm:text-[26px]">
+        <span className="font-bold">Invest</span>
+        <span className="font-normal">Novar</span>
       </span>
     </a>
   );
@@ -175,7 +174,7 @@ function DesktopItem({
   const hasChildren = !!item.children?.length;
 
   const linkClass =
-    "inline-flex items-center gap-2 whitespace-nowrap py-5 text-[14px] font-medium text-[#475467] transition-colors hover:text-[#174B83] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#174B83]";
+    "inline-flex items-center gap-2 whitespace-nowrap py-5 text-[14px] font-medium text-[#EED9B9] transition-colors hover:text-[#D53E0F] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#D53E0F]";
 
   if (!hasChildren) {
     return (
@@ -219,13 +218,13 @@ function DesktopItem({
             : "invisible -translate-y-2 opacity-0 pointer-events-none"
         }`}
       >
-        <ul className="overflow-hidden rounded-xl border border-[#E7EBF0] bg-white p-2 shadow-[0_15px_45px_rgba(15,35,60,0.12)]">
+        <ul className="overflow-hidden rounded-xl border border-[#5E0006]/20 bg-[#291316] p-2 shadow-[0_15px_45px_rgba(15,35,60,0.12)]">
           {item.children!.map((child) => (
             <li key={child.label}>
               <a
                 href={child.href}
                 onClick={onNavigate}
-                className="flex items-center justify-between rounded-lg px-4 py-3 text-sm text-[#475467] transition-colors hover:bg-[#F1F5F9] hover:text-[#174B83] focus-visible:bg-[#F1F5F9] focus-visible:outline-none"
+                className="flex items-center justify-between rounded-lg px-4 py-3 text-sm text-[#EED9B9] transition-colors hover:bg-[#351418] hover:text-[#D53E0F] focus-visible:bg-[#351418] focus-visible:outline-none"
               >
                 {child.label}
                 <ArrowUpRight />
@@ -311,16 +310,16 @@ export default function NavBar({
   /* Buttons */
 
   const loginBtn =
-    "inline-flex h-11 items-center justify-center rounded-md border border-[#D91222] px-5 text-sm font-semibold text-[#D91222] transition-all duration-200 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#D91222] cursor-pointer";
+    "inline-flex h-11 items-center justify-center rounded-md border border-[#9B0F06] px-5 text-sm font-semibold text-[#D53E0F] transition-all duration-200 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#D53E0F] cursor-pointer";
 
   const openBtn =
-    "inline-flex h-11 items-center justify-center rounded-md bg-[#D91222] px-5 text-sm font-semibold text-white shadow-sm transition-all duration-200 hover:shadow-md focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#174B83] cursor-pointer";
+    "inline-flex h-11 items-center justify-center rounded-md bg-[#9B0F06] px-5 text-sm font-semibold text-white shadow-sm transition-all duration-200 hover:bg-[#D53E0F] hover:shadow-md focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#D53E0F] cursor-pointer";
 
   /* Render */
 
   return (
     <header
-      className={`sticky top-0 z-50 w-full border-b border-[#E9EDF2] bg-white/95 font-sans text-[#14243A] antialiased backdrop-blur-xl ${className}`}
+      className={`sticky top-0 z-50 w-full border-b border-[#5E0006]/30 bg-[#160609]/95 font-sans text-[#EED9B9] antialiased backdrop-blur-xl ${className}`}
     >
       <nav
         ref={navRef}
@@ -352,7 +351,7 @@ export default function NavBar({
               ))}
             </ul>
 
-            <div className="flex items-center gap-3 border-l border-[#E5E9EF] pl-6">
+            <div className="flex items-center gap-3 border-l border-[#5E0006]/30 pl-6">
               <button
                 type="button"
                 onClick={onLogin}
@@ -394,7 +393,7 @@ export default function NavBar({
                 setMobileOpen((previous) => !previous);
                 setOpenMobile(null);
               }}
-              className="inline-flex h-10 w-10 items-center justify-center rounded-md text-[#14243A] transition-colors hover:bg-[#F1F5F9] focus-visible:outline focus-visible:outline-2 focus-visible:outline-[#174B83]"
+              className="inline-flex h-10 w-10 items-center justify-center rounded-md text-[#EED9B9] transition-colors hover:bg-[#351418] focus-visible:outline focus-visible:outline-2 focus-visible:outline-[#D53E0F]"
             >
               <MenuIcon open={mobileOpen} />
             </button>
@@ -407,7 +406,7 @@ export default function NavBar({
           id={drawerId}
           className={`xl:hidden ${
             mobileOpen ? "visible opacity-100" : "invisible opacity-0 pointer-events-none"
-          } absolute inset-x-0 top-full max-h-[calc(100dvh-76px)] overflow-y-auto border-t border-[#E9EDF2] bg-white shadow-[0_20px_35px_rgba(15,35,60,0.12)] transition-opacity duration-200`}
+          } absolute inset-x-0 top-full max-h-[calc(100dvh-76px)] overflow-y-auto border-t border-[#5E0006]/30 bg-[#160609] shadow-[0_20px_35px_rgba(15,35,60,0.12)] transition-opacity duration-200`}
         >
           <ul className="px-5 py-3 sm:px-8">
             {items.map((item, index) => {
@@ -417,7 +416,7 @@ export default function NavBar({
               return (
                 <li
                   key={item.label}
-                  className="border-b border-[#EDF0F4] last:border-b-0"
+                  className="border-b border-[#5E0006]/20 last:border-b-0"
                 >
                   {item.children?.length ? (
                     <>
@@ -428,7 +427,7 @@ export default function NavBar({
                         onClick={() =>
                           setOpenMobile(isOpen ? null : item.label)
                         }
-                        className="flex w-full items-center justify-between py-4 text-left text-[15px] font-semibold text-[#26364A] transition-colors hover:text-[#174B83]"
+                        className="flex w-full items-center justify-between py-4 text-left text-[15px] font-semibold text-[#EED9B9] transition-colors hover:text-[#D53E0F]"
                       >
                         {item.label}
 
@@ -446,7 +445,7 @@ export default function NavBar({
                             <a
                               href={child.href}
                               onClick={closeMenus}
-                              className="block rounded-md px-3 py-3 text-sm text-[#667085] transition-colors hover:bg-[#F1F5F9] hover:text-[#174B83]"
+                              className="block rounded-md px-3 py-3 text-sm text-[#ADAEB0] transition-colors hover:bg-[#351418] hover:text-[#D53E0F]"
                             >
                               {child.label}
                             </a>
@@ -458,7 +457,7 @@ export default function NavBar({
                     <a
                       href={item.href ?? "#"}
                       onClick={closeMenus}
-                      className="block py-4 text-[15px] font-semibold text-[#26364A]"
+                      className="block py-4 text-[15px] font-semibold text-[#EED9B9]"
                     >
                       {item.label}
                     </a>
@@ -470,7 +469,7 @@ export default function NavBar({
 
           {/* Mobile bottom actions */}
 
-          <div className="flex gap-3 border-t border-[#E9EDF2] bg-[#F8FAFC] px-5 py-5 sm:px-8">
+          <div className="flex gap-3 border-t border-[#5E0006]/30 bg-[#250F12] px-5 py-5 sm:px-8">
             <button
               type="button"
               onClick={() => {
@@ -488,7 +487,7 @@ export default function NavBar({
                 closeMenus();
                 onLanguageClick?.();
               }}
-              className="inline-flex h-11 w-12 shrink-0 items-center justify-center rounded-md border border-[#DCE3EB] text-sm font-semibold text-[#174B83] hover:bg-white"
+              className="inline-flex h-11 w-12 shrink-0 items-center justify-center rounded-md border border-[#5E0006]/30 text-sm font-semibold text-[#D53E0F] hover:bg-[#351418]"
               aria-label="Change language"
             >
               EN

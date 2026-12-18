@@ -1,4 +1,3 @@
-
 import React from "react";
 
 const supportedAssets = [
@@ -39,7 +38,7 @@ const steps = [
     number: "01",
     title: "Create your account",
     description:
-      "Get started by creating an AvendCrest account and accessing your personal dashboard.",
+      "Get started by creating an InvestNovar account and accessing your personal dashboard.",
   },
   {
     number: "02",
@@ -75,26 +74,26 @@ const steps = [
 
 const Overview: React.FC = () => {
   return (
-    <main className="min-h-screen overflow-hidden bg-[#15181e] font-sans text-white">
+    <main className="min-h-screen overflow-hidden bg-[#160609] font-sans text-white">
       {/* Hero */}
       <section className="relative border-b border-white/10">
-        <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_75%_35%,rgba(217,18,34,0.13),transparent_45%)]" />
+        <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_75%_35%,rgba(155,15,6,0.13),transparent_45%)]" />
 
         <div className="relative mx-auto max-w-7xl px-5 py-24 sm:px-8 sm:py-32 lg:px-12 lg:py-40">
           <div className="max-w-3xl">
-            <p className="text-xs font-semibold uppercase tracking-[0.22em] text-[#D91222] sm:text-sm">
-              Discover AvendCrest
+            <p className="text-xs font-semibold uppercase tracking-[0.22em] text-[#D53E0F] sm:text-sm">
+              Discover InvestNovar
             </p>
 
             <h1 className="mt-5 text-4xl font-semibold leading-tight tracking-tight sm:text-5xl lg:text-6xl">
               A clearer way to explore{" "}
-              <span className="text-[#D91222]">
+              <span className="text-[#D53E0F]">
                 crypto investments.
               </span>
             </h1>
 
             <p className="mt-6 max-w-2xl text-base leading-8 text-[#ADAEB0] sm:text-lg">
-              AvendCrest brings cryptocurrency wallet management and
+              InvestNovar brings cryptocurrency wallet management and
               structured investment plans together in one platform. Fund
               your wallet, explore available plans and follow your investment
               journey from your personal dashboard.
@@ -103,7 +102,7 @@ const Overview: React.FC = () => {
             <div className="mt-9 flex flex-col gap-4 sm:flex-row">
               <a
                 href="/signup"
-                className="inline-flex items-center justify-center rounded-md bg-[#D91222] px-7 py-4 text-sm font-semibold text-white transition-colors hover:bg-[#b90f1d]"
+                className="inline-flex items-center justify-center rounded-md bg-[#9B0F06] px-7 py-4 text-sm font-semibold text-white transition-colors hover:bg-[#D53E0F]"
               >
                 Create an Account
                 <span className="ml-3" aria-hidden="true">→</span>
@@ -124,8 +123,8 @@ const Overview: React.FC = () => {
       <section className="mx-auto max-w-7xl px-5 py-20 sm:px-8 sm:py-28 lg:px-12">
         <div className="grid gap-12 lg:grid-cols-2 lg:items-center lg:gap-20">
           <div>
-            <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#D91222]">
-              About AvendCrest
+            <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#D53E0F]">
+              About InvestNovar
             </p>
 
             <h2 className="mt-4 text-3xl font-semibold leading-tight tracking-tight sm:text-4xl">
@@ -135,7 +134,7 @@ const Overview: React.FC = () => {
 
           <div className="space-y-5 text-sm leading-8 text-[#ADAEB0] sm:text-base">
             <p>
-              AvendCrest is a cryptocurrency investment platform designed
+              InvestNovar is a cryptocurrency investment platform designed
               around digital asset wallet management and structured
               investment opportunities.
             </p>
@@ -156,10 +155,10 @@ const Overview: React.FC = () => {
       </section>
 
       {/* Supported assets */}
-      <section className="border-y border-white/10 bg-[#0f1115]">
+      <section className="border-y border-white/10 bg-[#1C0B0E]">
         <div className="mx-auto max-w-7xl px-5 py-20 sm:px-8 sm:py-24 lg:px-12">
           <div className="mx-auto max-w-2xl text-center">
-            <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#D91222]">
+            <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#D53E0F]">
               Supported digital assets
             </p>
 
@@ -168,7 +167,7 @@ const Overview: React.FC = () => {
             </h2>
 
             <p className="mt-4 text-sm leading-7 text-[#ADAEB0] sm:text-base">
-              AvendCrest currently supports five digital assets for wallet
+              InvestNovar currently supports five digital assets for wallet
               funding and balance tracking, with additional assets planned
               for future integration.
             </p>
@@ -178,9 +177,9 @@ const Overview: React.FC = () => {
             {supportedAssets.map((asset) => (
               <div
                 key={asset.symbol}
-                className="rounded-xl border border-white/10 bg-gradient-to-b from-[#1c2635] to-[#191f2a] p-5 text-center transition-colors hover:border-white/20 sm:p-6"
+                className="rounded-xl border border-white/10 bg-gradient-to-b from-[#351418] to-[#291316] p-5 text-center transition-colors hover:border-white/20 sm:p-6"
               >
-                <div className="mx-auto flex h-14 w-14 items-center justify-center rounded-full bg-white/5 text-2xl font-semibold text-[#D91222]">
+                <div className="mx-auto flex h-14 w-14 items-center justify-center rounded-full bg-white/5 text-2xl font-semibold text-[#D53E0F]">
                   {asset.icon}
                 </div>
 
@@ -188,7 +187,7 @@ const Overview: React.FC = () => {
                   {asset.name}
                 </h3>
 
-                <p className="mt-1 text-xs font-medium text-[#D91222]">
+                <p className="mt-1 text-xs font-medium text-[#D53E0F]">
                   {asset.symbol}
                 </p>
 
@@ -207,12 +206,12 @@ const Overview: React.FC = () => {
         className="mx-auto max-w-7xl px-5 py-20 sm:px-8 sm:py-28 lg:px-12"
       >
         <div className="mx-auto max-w-2xl text-center">
-          <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#D91222]">
+          <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#D53E0F]">
             The process
           </p>
 
           <h2 className="mt-4 text-3xl font-semibold tracking-tight sm:text-4xl">
-            How AvendCrest works
+            How InvestNovar works
           </h2>
 
           <p className="mt-4 text-sm leading-7 text-[#ADAEB0] sm:text-base">
@@ -225,9 +224,9 @@ const Overview: React.FC = () => {
           {steps.map((step) => (
             <article
               key={step.number}
-              className="rounded-xl border border-white/10 bg-gradient-to-b from-[#1c2635] to-[#191f2a] p-6 sm:p-7"
+              className="rounded-xl border border-white/10 bg-gradient-to-b from-[#351418] to-[#291316] p-6 sm:p-7"
             >
-              <span className="text-sm font-bold tracking-widest text-[#D91222]">
+              <span className="text-sm font-bold tracking-widest text-[#D53E0F]">
                 {step.number}
               </span>
 
@@ -244,10 +243,10 @@ const Overview: React.FC = () => {
       </section>
 
       {/* Investment plans */}
-      <section className="border-y border-white/10 bg-[#0f1115]">
+      <section className="border-y border-white/10 bg-[#1C0B0E]">
         <div className="mx-auto grid max-w-7xl gap-10 px-5 py-20 sm:px-8 sm:py-24 lg:grid-cols-2 lg:items-center lg:px-12">
           <div>
-            <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#D91222]">
+            <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#D53E0F]">
               Investment opportunities
             </p>
 
@@ -256,23 +255,23 @@ const Overview: React.FC = () => {
             </h2>
 
             <p className="mt-5 text-sm leading-8 text-[#ADAEB0] sm:text-base">
-              Each AvendCrest investment plan has its own stated ROI,
+              Each InvestNovar investment plan has its own stated ROI,
               investment duration and funding requirements. Review the
               available details carefully before choosing a plan.
             </p>
 
             <a
               href="/investment-plans"
-              className="mt-8 inline-flex items-center gap-3 text-sm font-semibold text-white transition-colors hover:text-[#D91222]"
+              className="mt-8 inline-flex items-center gap-3 text-sm font-semibold text-white transition-colors hover:text-[#D53E0F]"
             >
               Explore Investment Plans
               <span aria-hidden="true">→</span>
             </a>
           </div>
 
-          <div className="rounded-xl border border-white/10 bg-gradient-to-br from-[#1c2635] to-[#191f2a] p-7 sm:p-9">
+          <div className="rounded-xl border border-white/10 bg-gradient-to-br from-[#351418] to-[#291316] p-7 sm:p-9">
             <div className="flex items-center gap-3">
-              <div className="flex h-11 w-11 items-center justify-center rounded-lg bg-[#D91222]/10 text-xl text-[#D91222]">
+              <div className="flex h-11 w-11 items-center justify-center rounded-lg bg-[#9B0F06]/10 text-xl text-[#D53E0F]">
                 ↗
               </div>
               <div>
@@ -311,11 +310,11 @@ const Overview: React.FC = () => {
 
       {/* CTA */}
       <section className="relative overflow-hidden">
-        <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_50%_100%,rgba(217,18,34,0.16),transparent_60%)]" />
+        <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_50%_100%,rgba(155,15,6,0.16),transparent_60%)]" />
 
         <div className="relative mx-auto max-w-4xl px-5 py-24 text-center sm:px-8 sm:py-28">
           <h2 className="text-3xl font-semibold tracking-tight sm:text-4xl">
-            Ready to explore AvendCrest?
+            Ready to explore InvestNovar?
           </h2>
 
           <p className="mx-auto mt-5 max-w-2xl text-sm leading-7 text-[#ADAEB0] sm:text-base">
@@ -326,7 +325,7 @@ const Overview: React.FC = () => {
           <div className="mt-9 flex flex-col justify-center gap-4 sm:flex-row">
             <a
               href="/signup"
-              className="rounded-md bg-[#D91222] px-8 py-4 text-sm font-semibold text-white transition-colors hover:bg-[#b90f1d]"
+              className="rounded-md bg-[#9B0F06] px-8 py-4 text-sm font-semibold text-white transition-colors hover:bg-[#D53E0F]"
             >
               Get Started
             </a>

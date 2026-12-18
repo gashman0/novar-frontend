@@ -1,4 +1,3 @@
-
 import React from "react";
 import { Link } from "react-router-dom";
 import {
@@ -108,34 +107,34 @@ const managementSteps = [
 
 const PortfolioManagement = () => {
   return (
-    <main className="min-h-screen overflow-hidden bg-[#15181E] text-white">
+    <main className="min-h-screen overflow-hidden bg-[#160609] text-white">
       {/* Hero */}
-      <section className="relative overflow-hidden border-b border-white/10 bg-[#0f1115]">
-        <div className="absolute -right-32 -top-40 h-[480px] w-[480px] rounded-full bg-[#D91222]/10 blur-[130px]" />
-        <div className="absolute -bottom-40 -left-32 h-[400px] w-[400px] rounded-full bg-blue-500/10 blur-[130px]" />
+      <section className="relative overflow-hidden border-b border-white/10 bg-[#1C0B0E]">
+        <div className="absolute -right-32 -top-40 h-[480px] w-[480px] rounded-full bg-[#5E0006]/10 blur-[130px]" />
+        <div className="absolute -bottom-40 -left-32 h-[400px] w-[400px] rounded-full bg-[#D53E0F]/10 blur-[130px]" />
 
         <div className="relative mx-auto grid max-w-7xl items-center gap-14 px-5 py-20 sm:px-8 lg:grid-cols-2 lg:px-12 lg:py-28">
           <div>
-            <div className="mb-6 inline-flex items-center gap-2 rounded-full border border-[#D91222]/30 bg-[#D91222]/10 px-4 py-2 text-sm text-red-300">
+            <div className="mb-6 inline-flex items-center gap-2 rounded-full border border-[#9B0F06]/30 bg-[#9B0F06]/10 px-4 py-2 text-sm text-[#EED9B9]">
               <PieChart size={17} />
               Portfolio Management
             </div>
 
             <h1 className="text-4xl font-bold leading-tight sm:text-5xl lg:text-6xl">
               A clearer view of your{" "}
-              <span className="text-[#D91222]">digital assets.</span>
+              <span className="text-[#D53E0F]">digital assets.</span>
             </h1>
 
             <p className="mt-6 max-w-xl text-base leading-8 text-[#ADAEB0] sm:text-lg">
               Keep track of your supported cryptocurrencies, monitor
               investment activity, and understand the value of your digital
-              asset holdings through the AvendCrest platform.
+              asset holdings through the InvestNovar platform.
             </p>
 
             <div className="mt-9 flex flex-wrap gap-4">
               <Link
                 to="/signup"
-                className="inline-flex items-center gap-2 rounded-lg bg-[#D91222] px-6 py-3.5 text-sm font-semibold transition hover:bg-red-700"
+                className="inline-flex items-center gap-2 rounded-lg bg-[#9B0F06] px-6 py-3.5 text-sm font-semibold transition hover:bg-[#D53E0F]"
               >
                 Get Started
                 <ArrowRight size={18} />
@@ -143,7 +142,7 @@ const PortfolioManagement = () => {
 
               <Link
                 to="/how-it-works"
-                className="inline-flex items-center gap-2 rounded-lg border border-white/15 px-6 py-3.5 text-sm font-semibold transition hover:border-[#D91222] hover:text-[#D91222]"
+                className="inline-flex items-center gap-2 rounded-lg border border-white/15 px-6 py-3.5 text-sm font-semibold transition hover:border-[#D53E0F] hover:text-[#D53E0F]"
               >
                 How It Works
               </Link>
@@ -152,25 +151,25 @@ const PortfolioManagement = () => {
 
           {/* Illustrative portfolio preview */}
           <div className="relative">
-            <div className="absolute inset-0 rounded-3xl bg-[#D91222]/10 blur-3xl" />
+            <div className="absolute inset-0 rounded-3xl bg-[#5E0006]/10 blur-3xl" />
 
-            <div className="relative rounded-3xl border border-white/10 bg-gradient-to-br from-[#191f2a] to-[#10141c] p-6 shadow-2xl sm:p-8">
+            <div className="relative rounded-3xl border border-white/10 bg-gradient-to-br from-[#351418] to-[#1C0B0E] p-6 shadow-2xl sm:p-8">
               <div className="flex items-center justify-between border-b border-white/10 pb-5">
                 <div>
                   <p className="text-sm text-[#ADAEB0]">
-                    AvendCrest Dashboard
+                    InvestNovar Dashboard
                   </p>
                   <h2 className="mt-1 text-xl font-bold">
                     Portfolio Overview
                   </h2>
                 </div>
 
-                <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-[#D91222]/10 text-[#D91222]">
+                <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-[#9B0F06]/10 text-[#D53E0F]">
                   <PieChart size={23} />
                 </div>
               </div>
 
-              <div className="mt-6 rounded-2xl border border-white/10 bg-[#0f1115]/80 p-5">
+              <div className="mt-6 rounded-2xl border border-white/10 bg-[#160609]/80 p-5">
                 <div className="flex items-center justify-between">
                   <p className="text-sm text-[#ADAEB0]">
                     Total portfolio value
@@ -195,7 +194,7 @@ const PortfolioManagement = () => {
                       className="flex items-center justify-between rounded-xl border border-white/10 bg-white/[0.03] p-4"
                     >
                       <div className="flex items-center gap-3">
-                        <div className="flex h-10 w-10 items-center justify-center rounded-full bg-[#D91222]/10 text-[#D91222]">
+                        <div className="flex h-10 w-10 items-center justify-center rounded-full bg-[#9B0F06]/10 text-[#D53E0F]">
                           <Icon size={19} />
                         </div>
 
@@ -224,7 +223,7 @@ const PortfolioManagement = () => {
       {/* Portfolio features */}
       <section className="mx-auto max-w-7xl px-5 py-20 sm:px-8 lg:px-12 lg:py-24">
         <div className="mx-auto max-w-2xl text-center">
-          <p className="text-sm font-semibold uppercase tracking-[0.2em] text-[#D91222]">
+          <p className="text-sm font-semibold uppercase tracking-[0.2em] text-[#D53E0F]">
             Portfolio Visibility
           </p>
 
@@ -233,7 +232,7 @@ const PortfolioManagement = () => {
           </h2>
 
           <p className="mt-5 text-sm leading-8 text-[#ADAEB0] sm:text-base">
-            AvendCrest brings together useful account tools to help users
+            InvestNovar brings together useful account tools to help users
             review their digital asset holdings and investment activity.
           </p>
         </div>
@@ -245,9 +244,9 @@ const PortfolioManagement = () => {
             return (
               <article
                 key={feature.title}
-                className="rounded-2xl border border-white/10 bg-gradient-to-br from-[#191f2a] to-[#1c2635] p-6 transition duration-300 hover:-translate-y-1 hover:border-[#D91222]/40"
+                className="rounded-2xl border border-white/10 bg-gradient-to-br from-[#351418] to-[#291316] p-6 transition duration-300 hover:-translate-y-1 hover:border-[#9B0F06]/40"
               >
-                <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-[#D91222]/10 text-[#D91222]">
+                <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-[#9B0F06]/10 text-[#D53E0F]">
                   <Icon size={23} />
                 </div>
 
@@ -263,10 +262,10 @@ const PortfolioManagement = () => {
       </section>
 
       {/* Supported assets */}
-      <section className="border-y border-white/10 bg-[#0f1115]">
+      <section className="border-y border-white/10 bg-[#1C0B0E]">
         <div className="mx-auto max-w-7xl px-5 py-20 sm:px-8 lg:px-12 lg:py-24">
           <div className="max-w-2xl">
-            <p className="text-sm font-semibold uppercase tracking-[0.2em] text-[#D91222]">
+            <p className="text-sm font-semibold uppercase tracking-[0.2em] text-[#D53E0F]">
               Supported Digital Assets
             </p>
 
@@ -276,7 +275,7 @@ const PortfolioManagement = () => {
 
             <p className="mt-5 text-sm leading-8 text-[#ADAEB0] sm:text-base">
               Your portfolio experience includes the digital assets currently
-              supported by the AvendCrest platform.
+              supported by the InvestNovar platform.
             </p>
           </div>
 
@@ -287,9 +286,9 @@ const PortfolioManagement = () => {
               return (
                 <div
                   key={asset.symbol}
-                  className="rounded-2xl border border-white/10 bg-[#191f2a]/70 p-5 transition hover:border-[#D91222]/40"
+                  className="rounded-2xl border border-white/10 bg-[#291316]/70 p-5 transition hover:border-[#9B0F06]/40"
                 >
-                  <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-[#D91222]/10 text-[#D91222]">
+                  <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-[#9B0F06]/10 text-[#D53E0F]">
                     <Icon size={23} />
                   </div>
 
@@ -310,7 +309,7 @@ const PortfolioManagement = () => {
       <section className="mx-auto max-w-7xl px-5 py-20 sm:px-8 lg:px-12 lg:py-24">
         <div className="grid gap-12 lg:grid-cols-2">
           <div>
-            <p className="text-sm font-semibold uppercase tracking-[0.2em] text-[#D91222]">
+            <p className="text-sm font-semibold uppercase tracking-[0.2em] text-[#D53E0F]">
               Managing Your Portfolio
             </p>
 
@@ -326,7 +325,7 @@ const PortfolioManagement = () => {
 
             <Link
               to="/how-it-works"
-              className="mt-7 inline-flex items-center gap-2 text-sm font-semibold text-[#D91222] transition hover:text-red-400"
+              className="mt-7 inline-flex items-center gap-2 text-sm font-semibold text-[#D53E0F] transition hover:text-[#EED9B9]"
             >
               Learn how the platform works
               <ArrowRight size={17} />
@@ -337,9 +336,9 @@ const PortfolioManagement = () => {
             {managementSteps.map((step) => (
               <div
                 key={step.number}
-                className="flex gap-5 rounded-2xl border border-white/10 bg-[#191f2a]/70 p-6"
+                className="flex gap-5 rounded-2xl border border-white/10 bg-[#291316]/70 p-6"
               >
-                <span className="text-2xl font-bold text-[#D91222]">
+                <span className="text-2xl font-bold text-[#D53E0F]">
                   {step.number}
                 </span>
 
@@ -356,9 +355,9 @@ const PortfolioManagement = () => {
       </section>
 
       {/* Wallet valuation explanation */}
-      <section className="border-y border-white/10 bg-[#0f1115]">
+      <section className="border-y border-white/10 bg-[#1C0B0E]">
         <div className="mx-auto grid max-w-7xl items-center gap-12 px-5 py-20 sm:px-8 lg:grid-cols-2 lg:px-12 lg:py-24">
-          <div className="rounded-3xl border border-white/10 bg-gradient-to-br from-[#191f2a] to-[#10141c] p-7 sm:p-9">
+          <div className="rounded-3xl border border-white/10 bg-gradient-to-br from-[#351418] to-[#1C0B0E] p-7 sm:p-9">
             <div className="flex items-center justify-between">
               <div>
                 <p className="text-sm text-[#ADAEB0]">
@@ -369,25 +368,25 @@ const PortfolioManagement = () => {
                 </h3>
               </div>
 
-              <BarChart3 size={25} className="text-[#D91222]" />
+              <BarChart3 size={25} className="text-[#D53E0F]" />
             </div>
 
             <div className="mt-8 grid grid-cols-2 gap-4">
-              <div className="rounded-2xl border border-white/10 bg-[#0f1115]/80 p-5">
+              <div className="rounded-2xl border border-white/10 bg-[#160609]/80 p-5">
                 <p className="text-xs text-[#ADAEB0]">Asset quantity</p>
                 <p className="mt-3 text-xl font-bold">0.50 BTC</p>
               </div>
 
-              <div className="rounded-2xl border border-white/10 bg-[#0f1115]/80 p-5">
+              <div className="rounded-2xl border border-white/10 bg-[#160609]/80 p-5">
                 <p className="text-xs text-[#ADAEB0]">USD valuation</p>
-                <p className="mt-3 text-xl font-bold text-[#D91222]">
+                <p className="mt-3 text-xl font-bold text-[#D53E0F]">
                   Variable
                 </p>
               </div>
             </div>
 
             <div className="mt-5 flex items-center gap-3 rounded-xl border border-white/10 bg-white/[0.03] p-4">
-              <RefreshCw size={20} className="text-[#D91222]" />
+              <RefreshCw size={20} className="text-[#D53E0F]" />
               <p className="text-xs leading-6 text-[#ADAEB0]">
                 Market prices change, so the estimated USD value of an asset
                 may change even when the asset quantity stays the same.
@@ -400,7 +399,7 @@ const PortfolioManagement = () => {
           </div>
 
           <div>
-            <p className="text-sm font-semibold uppercase tracking-[0.2em] text-[#D91222]">
+            <p className="text-sm font-semibold uppercase tracking-[0.2em] text-[#D53E0F]">
               Understanding Valuation
             </p>
 
@@ -422,7 +421,7 @@ const PortfolioManagement = () => {
 
             <Link
               to="/markets"
-              className="mt-7 inline-flex items-center gap-2 text-sm font-semibold text-[#D91222] transition hover:text-red-400"
+              className="mt-7 inline-flex items-center gap-2 text-sm font-semibold text-[#D53E0F] transition hover:text-[#EED9B9]"
             >
               Explore Digital Asset Markets
               <ArrowRight size={17} />
@@ -433,10 +432,10 @@ const PortfolioManagement = () => {
 
       {/* Important note */}
       <section className="mx-auto max-w-7xl px-5 py-16 sm:px-8 lg:px-12">
-        <div className="flex flex-col gap-5 rounded-2xl border border-amber-400/20 bg-amber-400/[0.04] p-6 sm:flex-row sm:items-start sm:p-8">
+        <div className="flex flex-col gap-5 rounded-2xl border border-[#D53E0F]/20 bg-[#D53E0F]/[0.04] p-6 sm:flex-row sm:items-start sm:p-8">
           <AlertTriangle
             size={25}
-            className="shrink-0 text-amber-400"
+            className="shrink-0 text-[#D53E0F]"
           />
 
           <div>
@@ -457,14 +456,14 @@ const PortfolioManagement = () => {
       </section>
 
       {/* CTA */}
-      <section className="border-t border-white/10 bg-[#0f1115]">
+      <section className="border-t border-white/10 bg-[#1C0B0E]">
         <div className="mx-auto max-w-7xl px-5 py-16 text-center sm:px-8 lg:px-12">
-          <div className="mx-auto flex h-14 w-14 items-center justify-center rounded-2xl bg-[#D91222]/10 text-[#D91222]">
+          <div className="mx-auto flex h-14 w-14 items-center justify-center rounded-2xl bg-[#9B0F06]/10 text-[#D53E0F]">
             <Layers3 size={27} />
           </div>
 
           <h2 className="mt-6 text-3xl font-bold sm:text-4xl">
-            Take a closer look at AvendCrest.
+            Take a closer look at InvestNovar.
           </h2>
 
           <p className="mx-auto mt-5 max-w-xl text-sm leading-8 text-[#ADAEB0] sm:text-base">
@@ -476,7 +475,7 @@ const PortfolioManagement = () => {
           <div className="mt-8 flex flex-wrap justify-center gap-4">
             <Link
               to="/signup"
-              className="inline-flex items-center gap-2 rounded-lg bg-[#D91222] px-6 py-3.5 text-sm font-semibold transition hover:bg-red-700"
+              className="inline-flex items-center gap-2 rounded-lg bg-[#9B0F06] px-6 py-3.5 text-sm font-semibold transition hover:bg-[#D53E0F]"
             >
               Create an Account
               <ArrowRight size={18} />
@@ -484,7 +483,7 @@ const PortfolioManagement = () => {
 
             <Link
               to="/contact"
-              className="inline-flex items-center gap-2 rounded-lg border border-white/15 px-6 py-3.5 text-sm font-semibold transition hover:border-[#D91222] hover:text-[#D91222]"
+              className="inline-flex items-center gap-2 rounded-lg border border-white/15 px-6 py-3.5 text-sm font-semibold transition hover:border-[#D53E0F] hover:text-[#D53E0F]"
             >
               Contact Us
             </Link>

@@ -1,4 +1,3 @@
-
 import React from "react";
 import { Link } from "react-router-dom";
 import {
@@ -87,22 +86,22 @@ const concepts = [
 
 const FinancialInsights = () => {
   return (
-    <main className="min-h-screen overflow-hidden bg-[#15181E] text-white">
+    <main className="min-h-screen overflow-hidden bg-[#160609] text-white">
       {/* Hero */}
-      <section className="relative overflow-hidden border-b border-white/10 bg-[#0f1115]">
-        <div className="absolute -right-32 -top-40 h-[480px] w-[480px] rounded-full bg-[#D91222]/10 blur-[130px]" />
-        <div className="absolute -bottom-40 -left-32 h-[400px] w-[400px] rounded-full bg-blue-500/10 blur-[130px]" />
+      <section className="relative overflow-hidden border-b border-white/10 bg-[#1C0B0E]">
+        <div className="absolute -right-32 -top-40 h-[480px] w-[480px] rounded-full bg-[#9B0F06]/10 blur-[130px]" />
+        <div className="absolute -bottom-40 -left-32 h-[400px] w-[400px] rounded-full bg-[#5E0006]/10 blur-[130px]" />
 
         <div className="relative mx-auto grid max-w-7xl items-center gap-14 px-5 py-20 sm:px-8 lg:grid-cols-2 lg:px-12 lg:py-28">
           <div>
-            <div className="mb-6 inline-flex items-center gap-2 rounded-full border border-[#D91222]/30 bg-[#D91222]/10 px-4 py-2 text-sm text-red-300">
+            <div className="mb-6 inline-flex items-center gap-2 rounded-full border border-[#9B0F06]/30 bg-[#9B0F06]/10 px-4 py-2 text-sm text-[#EED9B9]">
               <GraduationCap size={17} />
               Financial Education
             </div>
 
             <h1 className="text-4xl font-bold leading-tight sm:text-5xl lg:text-6xl">
               Knowledge for{" "}
-              <span className="text-[#D91222]">informed decisions.</span>
+              <span className="text-[#D53E0F]">informed decisions.</span>
             </h1>
 
             <p className="mt-6 max-w-xl text-base leading-8 text-[#ADAEB0] sm:text-lg">
@@ -114,7 +113,7 @@ const FinancialInsights = () => {
             <div className="mt-9 flex flex-wrap gap-4">
               <a
                 href="#insights"
-                className="inline-flex items-center gap-2 rounded-lg bg-[#D91222] px-6 py-3.5 text-sm font-semibold transition hover:bg-red-700"
+                className="inline-flex items-center gap-2 rounded-lg bg-[#9B0F06] px-6 py-3.5 text-sm font-semibold transition hover:bg-[#D53E0F]"
               >
                 Explore Insights
                 <ArrowRight size={18} />
@@ -122,7 +121,7 @@ const FinancialInsights = () => {
 
               <Link
                 to="/markets"
-                className="inline-flex items-center gap-2 rounded-lg border border-white/15 px-6 py-3.5 text-sm font-semibold transition hover:border-[#D91222] hover:text-[#D91222]"
+                className="inline-flex items-center gap-2 rounded-lg border border-white/15 px-6 py-3.5 text-sm font-semibold transition hover:border-[#D53E0F] hover:text-[#D53E0F]"
               >
                 Explore Markets
               </Link>
@@ -131,20 +130,20 @@ const FinancialInsights = () => {
 
           {/* Educational illustration */}
           <div className="relative">
-            <div className="absolute inset-0 rounded-3xl bg-[#D91222]/10 blur-3xl" />
+            <div className="absolute inset-0 rounded-3xl bg-[#9B0F06]/10 blur-3xl" />
 
-            <div className="relative rounded-3xl border border-white/10 bg-gradient-to-br from-[#191f2a] to-[#10141c] p-7 shadow-2xl sm:p-9">
+            <div className="relative rounded-3xl border border-white/10 bg-gradient-to-br from-[#351418] to-[#1C0B0E] p-7 shadow-2xl sm:p-9">
               <div className="flex items-center justify-between border-b border-white/10 pb-5">
                 <div>
                   <p className="text-sm text-[#ADAEB0]">
-                    AvendCrest Learning
+                    InvestNovar Learning
                   </p>
                   <h2 className="mt-1 text-xl font-bold">
                     Financial Insights
                   </h2>
                 </div>
 
-                <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-[#D91222]/10 text-[#D91222]">
+                <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-[#9B0F06]/10 text-[#D53E0F]">
                   <BookOpen size={24} />
                 </div>
               </div>
@@ -174,7 +173,7 @@ const FinancialInsights = () => {
                       key={item.title}
                       className="flex items-center gap-4 rounded-xl border border-white/10 bg-white/[0.03] p-4"
                     >
-                      <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-[#D91222]/10 text-[#D91222]">
+                      <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-[#9B0F06]/10 text-[#D53E0F]">
                         <Icon size={21} />
                       </div>
 
@@ -191,7 +190,7 @@ const FinancialInsights = () => {
                 })}
               </div>
 
-              <div className="mt-6 rounded-xl border border-[#D91222]/20 bg-[#D91222]/5 p-4">
+              <div className="mt-6 rounded-xl border border-[#9B0F06]/20 bg-[#9B0F06]/5 p-4">
                 <p className="text-sm font-semibold text-white">
                   Learn before you invest.
                 </p>
@@ -209,7 +208,7 @@ const FinancialInsights = () => {
       <section className="mx-auto max-w-7xl px-5 py-20 sm:px-8 lg:px-12 lg:py-24">
         <div className="grid gap-12 lg:grid-cols-2 lg:items-center">
           <div>
-            <p className="text-sm font-semibold uppercase tracking-[0.2em] text-[#D91222]">
+            <p className="text-sm font-semibold uppercase tracking-[0.2em] text-[#D53E0F]">
               Why Financial Insights Matter
             </p>
 
@@ -226,7 +225,7 @@ const FinancialInsights = () => {
             </p>
 
             <p>
-              AvendCrest's Financial Insights page is intended to provide
+              InvestNovar's Financial Insights page is intended to provide
               educational information that helps users become more familiar
               with the digital asset environment.
             </p>
@@ -241,10 +240,10 @@ const FinancialInsights = () => {
       </section>
 
       {/* Featured insights */}
-      <section id="insights" className="border-y border-white/10 bg-[#0f1115]">
+      <section id="insights" className="border-y border-white/10 bg-[#1C0B0E]">
         <div className="mx-auto max-w-7xl px-5 py-20 sm:px-8 lg:px-12 lg:py-24">
           <div className="max-w-2xl">
-            <p className="text-sm font-semibold uppercase tracking-[0.2em] text-[#D91222]">
+            <p className="text-sm font-semibold uppercase tracking-[0.2em] text-[#D53E0F]">
               Explore Financial Knowledge
             </p>
 
@@ -265,10 +264,10 @@ const FinancialInsights = () => {
               return (
                 <article
                   key={insight.title}
-                  className="rounded-2xl border border-white/10 bg-gradient-to-br from-[#191f2a] to-[#1c2635] p-7 transition duration-300 hover:-translate-y-1 hover:border-[#D91222]/40"
+                  className="rounded-2xl border border-white/10 bg-gradient-to-br from-[#351418] to-[#250F12] p-7 transition duration-300 hover:-translate-y-1 hover:border-[#9B0F06]/40"
                 >
                   <div className="flex items-center justify-between">
-                    <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-[#D91222]/10 text-[#D91222]">
+                    <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-[#9B0F06]/10 text-[#D53E0F]">
                       <Icon size={23} />
                     </div>
 
@@ -290,7 +289,7 @@ const FinancialInsights = () => {
                       href={insight.link}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-[#D91222] transition hover:text-red-400"
+                      className="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-[#D53E0F] transition hover:text-[#EED9B9]"
                     >
                       {insight.linkLabel}
                       <ArrowRight size={17} />
@@ -298,7 +297,7 @@ const FinancialInsights = () => {
                   ) : (
                     <Link
                       to={insight.link}
-                      className="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-[#D91222] transition hover:text-red-400"
+                      className="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-[#D53E0F] transition hover:text-[#EED9B9]"
                     >
                       {insight.linkLabel}
                       <ArrowRight size={17} />
@@ -314,7 +313,7 @@ const FinancialInsights = () => {
       {/* Key concepts */}
       <section className="mx-auto max-w-7xl px-5 py-20 sm:px-8 lg:px-12 lg:py-24">
         <div className="mx-auto max-w-2xl text-center">
-          <p className="text-sm font-semibold uppercase tracking-[0.2em] text-[#D91222]">
+          <p className="text-sm font-semibold uppercase tracking-[0.2em] text-[#D53E0F]">
             Important Concepts
           </p>
 
@@ -335,9 +334,9 @@ const FinancialInsights = () => {
             return (
               <article
                 key={concept.title}
-                className="rounded-2xl border border-white/10 bg-[#191f2a]/70 p-6"
+                className="rounded-2xl border border-white/10 bg-[#291316]/70 p-6"
               >
-                <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-[#D91222]/10 text-[#D91222]">
+                <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-[#9B0F06]/10 text-[#D53E0F]">
                   <Icon size={23} />
                 </div>
 
@@ -353,10 +352,10 @@ const FinancialInsights = () => {
       </section>
 
       {/* Learning principles */}
-      <section className="border-y border-white/10 bg-[#0f1115]">
+      <section className="border-y border-white/10 bg-[#1C0B0E]">
         <div className="mx-auto grid max-w-7xl gap-12 px-5 py-20 sm:px-8 lg:grid-cols-2 lg:px-12 lg:py-24">
           <div>
-            <p className="text-sm font-semibold uppercase tracking-[0.2em] text-[#D91222]">
+            <p className="text-sm font-semibold uppercase tracking-[0.2em] text-[#D53E0F]">
               Our Approach
             </p>
 
@@ -392,9 +391,9 @@ const FinancialInsights = () => {
             ].map((item, index) => (
               <div
                 key={item.title}
-                className="flex gap-5 rounded-2xl border border-white/10 bg-[#191f2a]/70 p-6"
+                className="flex gap-5 rounded-2xl border border-white/10 bg-[#291316]/70 p-6"
               >
-                <span className="text-2xl font-bold text-[#D91222]">
+                <span className="text-2xl font-bold text-[#D53E0F]">
                   0{index + 1}
                 </span>
 
@@ -412,8 +411,8 @@ const FinancialInsights = () => {
 
       {/* Disclaimer */}
       <section className="mx-auto max-w-7xl px-5 py-16 sm:px-8 lg:px-12">
-        <div className="flex flex-col gap-5 rounded-2xl border border-amber-400/20 bg-amber-400/[0.04] p-6 sm:flex-row sm:items-start sm:p-8">
-          <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-amber-400/10 text-amber-400">
+        <div className="flex flex-col gap-5 rounded-2xl border border-[#D53E0F]/20 bg-[#D53E0F]/[0.04] p-6 sm:flex-row sm:items-start sm:p-8">
+          <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-[#D53E0F]/10 text-[#D53E0F]">
             <AlertTriangle size={24} />
           </div>
 
@@ -433,7 +432,7 @@ const FinancialInsights = () => {
 
             <Link
               to="/risk-disclosure"
-              className="mt-5 inline-flex items-center gap-2 text-sm font-semibold text-[#D91222] hover:text-red-400"
+              className="mt-5 inline-flex items-center gap-2 text-sm font-semibold text-[#D53E0F] hover:text-[#EED9B9]"
             >
               Read our Risk Disclosure
               <ArrowRight size={17} />
@@ -443,14 +442,14 @@ const FinancialInsights = () => {
       </section>
 
       {/* CTA */}
-      <section className="border-t border-white/10 bg-[#0f1115]">
+      <section className="border-t border-white/10 bg-[#1C0B0E]">
         <div className="mx-auto max-w-7xl px-5 py-16 text-center sm:px-8 lg:px-12">
-          <div className="mx-auto flex h-14 w-14 items-center justify-center rounded-2xl bg-[#D91222]/10 text-[#D91222]">
+          <div className="mx-auto flex h-14 w-14 items-center justify-center rounded-2xl bg-[#9B0F06]/10 text-[#D53E0F]">
             <Layers3 size={27} />
           </div>
 
           <h2 className="mt-6 text-3xl font-bold sm:text-4xl">
-            Continue exploring AvendCrest.
+            Continue exploring InvestNovar.
           </h2>
 
           <p className="mx-auto mt-5 max-w-xl text-sm leading-8 text-[#ADAEB0] sm:text-base">
@@ -461,7 +460,7 @@ const FinancialInsights = () => {
           <div className="mt-8 flex flex-wrap justify-center gap-4">
             <Link
               to="/markets"
-              className="inline-flex items-center gap-2 rounded-lg bg-[#D91222] px-6 py-3.5 text-sm font-semibold transition hover:bg-red-700"
+              className="inline-flex items-center gap-2 rounded-lg bg-[#9B0F06] px-6 py-3.5 text-sm font-semibold transition hover:bg-[#D53E0F]"
             >
               Explore Markets
               <ArrowRight size={18} />
@@ -469,7 +468,7 @@ const FinancialInsights = () => {
 
             <Link
               to="/faqs"
-              className="inline-flex items-center gap-2 rounded-lg border border-white/15 px-6 py-3.5 text-sm font-semibold transition hover:border-[#D91222] hover:text-[#D91222]"
+              className="inline-flex items-center gap-2 rounded-lg border border-white/15 px-6 py-3.5 text-sm font-semibold transition hover:border-[#D53E0F] hover:text-[#D53E0F]"
             >
               Browse FAQs
             </Link>

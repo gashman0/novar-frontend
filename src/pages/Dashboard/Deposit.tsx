@@ -1,4 +1,3 @@
-
 import { useNavigate } from "react-router-dom";
 import {
   ArrowLeft,
@@ -20,35 +19,35 @@ const cryptoAssets: CryptoAsset[] = [
   {
     symbol: "BTC",
     name: "Bitcoin",
-    description: "Deposit Bitcoin into your AvendCrest wallet.",
+    description: "Deposit Bitcoin into your InvestNovar wallet.",
     color: "text-orange-500",
     background: "bg-orange-500/10",
   },
   {
     symbol: "ETH",
     name: "Ethereum",
-    description: "Deposit Ethereum into your AvendCrest wallet.",
+    description: "Deposit Ethereum into your InvestNovar wallet.",
     color: "text-indigo-400",
     background: "bg-indigo-500/10",
   },
   {
     symbol: "SOL",
     name: "Solana",
-    description: "Deposit Solana into your AvendCrest wallet.",
+    description: "Deposit Solana into your InvestNovar wallet.",
     color: "text-purple-400",
     background: "bg-purple-500/10",
   },
   {
     symbol: "BNB",
     name: "BNB",
-    description: "Deposit BNB into your AvendCrest wallet.",
+    description: "Deposit BNB into your InvestNovar wallet.",
     color: "text-yellow-500",
     background: "bg-yellow-500/10",
   },
   {
     symbol: "USDT",
     name: "Tether",
-    description: "Deposit Tether into your AvendCrest wallet.",
+    description: "Deposit Tether into your InvestNovar wallet.",
     color: "text-emerald-500",
     background: "bg-emerald-500/10",
   },
@@ -74,7 +73,7 @@ const Deposit = () => {
         </button>
 
         <div className="flex items-center gap-3">
-          <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-[#E1161F]/10 text-[#E1161F]">
+          <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-[#9B0F06]/10 text-[#D53E0F]">
             <Wallet size={24} />
           </div>
 
@@ -90,16 +89,16 @@ const Deposit = () => {
       </div>
 
       {/* Information */}
-      <div className="rounded-xl border border-[#E1161F]/20 bg-[#E1161F]/5 p-4">
+      <div className="rounded-xl border border-[#9B0F06]/20 bg-[#9B0F06]/5 p-4">
         <div className="flex items-start gap-3">
-          <Coins className="mt-0.5 shrink-0 text-[#E1161F]" size={20} />
+          <Coins className="mt-0.5 shrink-0 text-[#D53E0F]" size={20} />
           <div>
             <h3 className="text-sm font-medium text-white">
               Make a secure deposit
             </h3>
             <p className="mt-1 text-sm leading-6 text-gray-400">
               Select your preferred cryptocurrency to view the available
-              deposit network and AvendCrest receiving address.
+              deposit network and InvestNovar receiving address.
             </p>
           </div>
         </div>
@@ -117,7 +116,7 @@ const Deposit = () => {
               key={asset.symbol}
               type="button"
               onClick={() => handleAssetSelect(asset.symbol)}
-              className="group flex w-full items-center gap-4 rounded-xl border border-white/10 bg-[#1C2028] p-5 text-left transition duration-200 hover:border-[#E1161F]/60 hover:bg-[#222731]"
+              className="group flex w-full items-center gap-4 rounded-xl border border-white/10 bg-[#291316] p-5 text-left transition duration-200 hover:border-[#9B0F06]/60 hover:bg-[#351418]"
             >
               <div
                 className={`flex h-12 w-12 shrink-0 items-center justify-center rounded-full ${asset.background} ${asset.color}`}
@@ -138,7 +137,7 @@ const Deposit = () => {
 
               <ArrowRight
                 size={19}
-                className="shrink-0 text-gray-500 transition group-hover:translate-x-1 group-hover:text-[#E1161F]"
+                className="shrink-0 text-gray-500 transition group-hover:translate-x-1 group-hover:text-[#D53E0F]"
               />
             </button>
           ))}
@@ -146,7 +145,7 @@ const Deposit = () => {
       </div>
 
       {/* Security note */}
-      <div className="rounded-xl border border-white/10 bg-[#1C2028] p-4">
+      <div className="rounded-xl border border-white/10 bg-[#291316] p-4">
         <h3 className="text-sm font-medium text-white">
           Important Deposit Notice
         </h3>

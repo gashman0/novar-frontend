@@ -1,4 +1,3 @@
-
 import { useMemo, useState } from "react";
 import { useQuery } from "@tanstack/react-query";
 import {
@@ -99,7 +98,6 @@ const formatDate = (date: string) => {
   });
 };
 
-
 const getTypeIcon = (type: TransactionType) => {
   switch (type) {
     case "Deposit":
@@ -191,7 +189,6 @@ const getStatusIcon = (status: TransactionStatus) => {
       return <Clock3 size={13} />;
   }
 };
-
 
 const Transactions = () => {
   const [search, setSearch] = useState("");
@@ -363,14 +360,14 @@ const Transactions = () => {
               value={search}
               onChange={(event) => setSearch(event.target.value)}
               placeholder="Search transaction reference, asset, or type..."
-              className="w-full rounded-lg border border-white/10 bg-[#1B1F27] py-3 pl-11 pr-4 text-sm text-white outline-none placeholder:text-white/30 focus:border-[#E1161F]/60"
+              className="w-full rounded-lg border border-white/10 bg-[#1B1F27] py-3 pl-11 pr-4 text-sm text-white outline-none placeholder:text-white/30 focus:border-[#9B0F06]/60"
             />
           </div>
 
           <select
             value={selectedType}
             onChange={(event) => setSelectedType(event.target.value)}
-            className="rounded-lg border border-white/10 bg-[#1B1F27] px-4 py-3 text-sm text-white outline-none focus:border-[#E1161F]/60"
+            className="rounded-lg border border-white/10 bg-[#1B1F27] px-4 py-3 text-sm text-white outline-none focus:border-[#9B0F06]/60"
           >
             {typeOptions.map((option) => (
               <option key={option} value={option} className="bg-[#1B1F27]">
@@ -382,7 +379,7 @@ const Transactions = () => {
           <select
             value={selectedStatus}
             onChange={(event) => setSelectedStatus(event.target.value)}
-            className="rounded-lg border border-white/10 bg-[#1B1F27] px-4 py-3 text-sm text-white outline-none focus:border-[#E1161F]/60"
+            className="rounded-lg border border-white/10 bg-[#1B1F27] px-4 py-3 text-sm text-white outline-none focus:border-[#9B0F06]/60"
           >
             {statusOptions.map((option) => (
               <option key={option} value={option} className="bg-[#1B1F27]">
@@ -395,7 +392,7 @@ const Transactions = () => {
         {/* Loading state */}
         {isLoading && (
           <div className="rounded-xl border border-white/10 bg-[#1B1F27] px-5 py-16 text-center">
-            <div className="mx-auto h-8 w-8 animate-spin rounded-full border-2 border-white/20 border-t-[#E1161F]" />
+            <div className="mx-auto h-8 w-8 animate-spin rounded-full border-2 border-white/20 border-t-[#9B0F06]" />
             <p className="mt-4 text-sm text-white/45">
               Loading your transactions...
             </p>
@@ -413,7 +410,7 @@ const Transactions = () => {
               type="button"
               onClick={() => refetch()}
               disabled={isFetching}
-              className="mt-4 rounded-lg bg-[#E1161F] px-5 py-2.5 text-sm font-medium text-white transition hover:bg-[#c9131b] disabled:opacity-50"
+              className="mt-4 rounded-lg bg-[#9B0F06] px-5 py-2.5 text-sm font-medium text-white transition hover:bg-[#D53E0F] disabled:opacity-50"
             >
               {isFetching ? "Retrying..." : "Try Again"}
             </button>
@@ -626,7 +623,7 @@ const Transactions = () => {
             <button
               type="button"
               onClick={() => setSelectedTransaction(null)}
-              className="mt-6 w-full rounded-lg bg-[#E1161F] px-4 py-3 text-sm font-semibold text-white transition hover:bg-[#c9131b]"
+              className="mt-6 w-full rounded-lg bg-[#9B0F06] px-4 py-3 text-sm font-semibold text-white transition hover:bg-[#D53E0F]"
             >
               Close Details
             </button>
