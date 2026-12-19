@@ -448,3 +448,17 @@ export interface SubmitWithdrawalResponse {
   };
   fetchedAt?: string;
 }
+
+export interface SubmitContactPayload {
+  name: string;
+  email: string;
+  enquiryType: string;
+  subject: string;
+  message: string;
+}
+
+export interface SubmitContactResponse {
+  success: boolean;
+  message: string;
+  contactId: string;
+}

@@ -15,6 +15,7 @@ import {
   createInvestment,
   referralDashboard,
   submitWithdrawal,
+  submitContactMessage,
 } from ".";
 
 import queryKeys from "../query-keys";
@@ -36,6 +37,8 @@ import type {
   ReferralDashboardResponse,
   SubmitWithdrawalPayload,
   SubmitWithdrawalResponse,
+  SubmitContactPayload,
+  SubmitContactResponse
 } from "./types";
 
 export const useMe = () => {
@@ -238,5 +241,15 @@ export const useSubmitWithdrawal = () => {
         queryKey: [queryKeys.users.getUserTransactions],
       });
     },
+  });
+};
+
+export const useSubmitContactMessage = () => {
+  return useMutation<
+    SubmitContactResponse,
+    Error,
+    SubmitContactPayload
+  >({
+    mutationFn: submitContactMessage,
   });
 };

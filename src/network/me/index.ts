@@ -1,7 +1,7 @@
 
 import api from "../../api/axios";
 import routes from "../routes";
-import type{ CreateInvestmentPayload, SubmitWithdrawalPayload } from "./types";
+import type{ CreateInvestmentPayload, SubmitWithdrawalPayload, SubmitContactPayload } from "./types";
 
 export const me = async () => {
   const response = await api.get(routes.dashboard.me);
@@ -106,6 +106,18 @@ export const submitWithdrawal = async (
 ) => {
   const response = await api.post(
     routes.dashboard.withdrawals,
+    payload
+  );
+
+  return response.data;
+};
+
+// Submit Contact Us message
+export const submitContactMessage = async (
+  payload: SubmitContactPayload
+) => {
+  const response = await api.post(
+    routes.auth.contact,
     payload
   );
 

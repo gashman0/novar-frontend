@@ -5,6 +5,7 @@ const routes = {
         logout: '/logout',
         forgotPassword: '/forgot-password',
         resetPassword: (token: string) => `/reset-password/${encodeURIComponent(token)}`,
+        contact: '/contact',
     },
 
     dashboard: {
