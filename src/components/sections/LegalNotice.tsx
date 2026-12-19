@@ -38,34 +38,55 @@ const LegalNotice: React.FC<LegalNoticeProps> = ({
                 General information
               </h3>
               <p>
-                Information presented on this website is provided for general
-                informational purposes. It should not be interpreted as
-                personalized financial, investment, tax, or legal advice.
+                Information presented on this website is provided to explain
+                the platform, its services, and available investment options.
+                It should not be interpreted as personalized financial,
+                investment, tax, or legal advice. Users should review the
+                applicable investment terms and consider their individual
+                circumstances before participating.
               </p>
             </div>
 
             <div>
               <h3 className="mb-2 font-semibold text-white">
-                Investment risk
+                Investment commitments
               </h3>
               <p>
-                All investments involve risk, and the value of investments
-                may rise or fall. You may receive less than the amount you
-                invest, and past performance does not guarantee future
-                results. Consider your financial circumstances and risk
-                tolerance before making investment decisions.
+                {companyName} operates an investment model based on defined
+                returns under the applicable investment plans. Once an
+                investment is accepted under the relevant terms, the company
+                is committed to paying the agreed ROI according to the stated
+                investment schedule. These agreed returns are designed to
+                remain independent of cryptocurrency market price movements.
               </p>
             </div>
 
             <div>
               <h3 className="mb-2 font-semibold text-white">
-                No guarantee of returns
+                Defined returns and investment terms
               </h3>
               <p>
-                Any information about potential returns, projections, or
-                investment opportunities is not a promise or guarantee of
-                future performance. Actual results may differ from estimates
-                or expectations.
+                Investment plans provide information about applicable ROI
+                rates, investment amounts, durations, and payment conditions.
+                Returns are determined by the agreed terms of the selected
+                plan. Investors should review the relevant plan details and
+                understand the conditions governing their investment,
+                including maturity and withdrawal requirements.
+              </p>
+            </div>
+
+            <div>
+              <h3 className="mb-2 font-semibold text-white">
+                Platform and operational considerations
+              </h3>
+              <p>
+                Although agreed investment returns are designed not to depend
+                on cryptocurrency market performance, the availability of
+                platform services, blockchain networks, and withdrawal
+                processing may be affected by technical, operational, or
+                external conditions. The company's ability to fulfil its
+                payment obligations is also an important consideration.
+                Applicable investment and platform terms govern these matters.
               </p>
             </div>
 
@@ -89,7 +110,7 @@ const LegalNotice: React.FC<LegalNoticeProps> = ({
                 Access to and use of the platform are subject to the applicable
                 terms, policies, eligibility requirements, and product-specific
                 conditions. Please review the relevant documents before using
-                any service.
+                any service or confirming an investment.
               </p>
             </div>
           </div>

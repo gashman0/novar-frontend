@@ -71,7 +71,7 @@ const router = createBrowserRouter(
       <Route path="/reset-password/:token" element={<ResetPassword />} />
 
       {/* Navbar pages */}
-      <Route path="/why-avendcrest" element={<Overview />} />
+      <Route path="/why-investnovar" element={<Overview />} />
       <Route path="/advantages" element={<Advantages />} />
       <Route path="/security" element={<Security />} />
       <Route path="/contact" element={<Contact />} />

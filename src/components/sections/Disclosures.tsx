@@ -14,35 +14,35 @@ export interface DisclosuresProps {
 
 const defaultDisclosures: Disclosure[] = [
   {
-    title: "Investment Risk",
+    title: "Committed Investment Returns",
     content:
-      "All investments involve risk, including the possible loss of some or all of the capital invested. The value of investments can rise or fall, and past performance is not a reliable indicator of future results.",
+      "InvestNovar's investment model is designed around defined ROI commitments. Returns are based on the terms of the selected investment plan rather than fluctuations in cryptocurrency market prices.",
   },
   {
-    title: "No Guaranteed Returns",
+    title: "ROI Payment Commitment",
     content:
-      "No investment return is guaranteed unless explicitly stated in applicable, verified product documentation. Be cautious of claims suggesting that an investment is risk-free or that profits are certain.",
+      "Once an investment is accepted under the applicable plan terms, InvestNovar is committed to paying the agreed returns according to the stated investment schedule, regardless of changes in prevailing digital asset market conditions.",
   },
   {
-    title: "Independent Decisions",
+    title: "Clear and Defined Investment Terms",
     content:
-      "Information provided through the platform should not be treated as a substitute for independent research or professional financial advice. Consider your financial circumstances, objectives, and risk tolerance before making an investment decision.",
+      "Each investment plan provides defined information about its expected returns, duration, and applicable conditions. Investors can review these details before committing funds so they understand what their selected plan provides.",
   },
   {
-    title: "Product Terms and Fees",
+    title: "Transparent Account Management",
     content:
-      "Investment options may have different eligibility requirements, fees, holding periods, withdrawal conditions, and other terms. Review the relevant product documentation carefully before participating.",
+      "InvestNovar provides account tools that allow users to monitor their investments, review transaction activity, and track relevant balances and investment information throughout their participation on the platform.",
   },
   {
-    title: "Digital Asset Risk",
+    title: "Platform and Operational Considerations",
     content:
-      "Digital assets can be highly volatile and may involve additional risks, including liquidity, technology, custody, and regulatory risks. Only consider exposure after understanding the risks involved.",
+      "Although agreed investment returns are designed not to depend on market performance, investors should understand that participation still depends on InvestNovar's ability to meet its obligations and on the availability of its platform, account, and withdrawal services. Applicable terms and conditions should always be reviewed.",
   },
 ];
 
 const Disclosures: React.FC<DisclosuresProps> = ({
-  title = "Important Information & Disclosures",
-  description = "Please take time to review the following information before using InvestNovar or making an investment decision.",
+  title = "Our Investment Commitments & Disclosures",
+  description = "InvestNovar is built around defined investment terms and a commitment to delivering the agreed returns. Review the following information to understand how our investment model works.",
   disclosures = defaultDisclosures,
   className = "",
 }) => {
@@ -56,7 +56,7 @@ const Disclosures: React.FC<DisclosuresProps> = ({
         <div className="mb-10 max-w-3xl">
           <span className="mb-4 inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.2em] text-[#D53E0F]">
             <span className="h-px w-7 bg-[#D53E0F]" />
-            Important Information
+            Investment Information
           </span>
 
           <h2 className="text-2xl font-semibold tracking-tight text-white sm:text-3xl">
@@ -93,10 +93,10 @@ const Disclosures: React.FC<DisclosuresProps> = ({
 
         <div className="mt-8 border-t border-white/[0.08] pt-6">
           <p className="text-xs leading-6 text-[#777d87]">
-            This information is general in nature and does not describe
-            every risk or condition that may apply to a particular
-            investment. Always consult the applicable product terms and
-            documentation.
+            Investment returns are subject to the applicable investment plan
+            terms and InvestNovar's ability to fulfil its commitments.
+            Please review the relevant product documentation and platform
+            terms before participating.
           </p>
         </div>
       </div>

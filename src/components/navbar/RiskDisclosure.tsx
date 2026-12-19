@@ -2,7 +2,7 @@ import React from "react";
 import { Link } from "react-router-dom";
 import {
   AlertTriangle,
-  TrendingDown,
+  TrendingUp,
   Bitcoin,
   ShieldAlert,
   Wallet,
@@ -18,52 +18,52 @@ import {
 const riskSections = [
   {
     id: "market-volatility",
-    icon: TrendingDown,
-    title: "1. Cryptocurrency Market Volatility",
+    icon: TrendingUp,
+    title: "1. Investment Returns and Market Conditions",
     paragraphs: [
-      "Cryptocurrency markets can experience significant price fluctuations over short periods. The value of digital assets may rise or fall rapidly due to market demand, investor sentiment, economic developments, technological changes, regulatory announcements, and other factors.",
-      "A digital asset's market value at the time you acquire it may differ substantially from its value at a later date. You may receive less value than you originally committed.",
-      "Past market performance does not guarantee future results.",
+      "InvestNovar's investment model is designed around defined ROI commitments. The agreed returns under an accepted investment plan are based on the plan's stated terms and are not calculated from daily cryptocurrency market price movements.",
+      "Changes in the market value of supported digital assets do not, by themselves, change the agreed ROI payable under an investment plan.",
+      "Investors should review the applicable plan details to understand the agreed return, investment duration, payment schedule, and other conditions.",
     ],
   },
   {
-    id: "loss-of-capital",
-    icon: CircleAlert,
-    title: "2. Risk of Financial Loss",
+    id: "investment-commitment",
+    icon: ShieldAlert,
+    title: "2. Investment and ROI Commitment",
     paragraphs: [
-      "Participation in digital asset-related investments involves financial risk. You may lose some or all of the funds committed to an investment.",
-      "You should never invest money that you cannot afford to lose or rely on projected investment outcomes to meet essential financial obligations.",
-      "Consider your financial position, investment objectives, and tolerance for risk before committing funds.",
+      "InvestNovar is committed to paying the returns specified in an accepted investment plan in accordance with the applicable investment terms.",
+      "The investment model is designed to provide investors with defined returns rather than making their agreed ROI dependent on cryptocurrency market performance.",
+      "As with any financial commitment, the company's ability to fulfil its obligations is an important consideration. Investors should review the applicable terms and understand the arrangements governing their investment.",
     ],
   },
   {
     id: "investment-plans",
-    icon: TrendingDown,
-    title: "3. Investment Plan Risks",
+    icon: TrendingUp,
+    title: "3. Investment Plan Terms",
     paragraphs: [
-      "InvestNovar may offer investment plans with specified amounts, durations, and stated daily ROI figures. These terms should be reviewed carefully before an investment is confirmed.",
-      "Projected ROI and estimated returns are calculations based on the terms displayed for a particular plan. They should not be interpreted as a guarantee that an investment will achieve a particular financial outcome.",
-      "Investment funds may be subject to restrictions during an active investment period. Early access to committed principal may be limited by the applicable plan terms.",
-      "Before investing, understand the plan duration, applicable conditions, maturity process, and withdrawal requirements.",
+      "InvestNovar offers investment plans with specified investment amounts, durations, and stated daily ROI figures. Each plan provides information about the returns applicable to that investment.",
+      "The ROI and projected returns displayed for a plan are calculated using its stated terms. The applicable investment agreement determines the amount payable and the conditions governing payment.",
+      "Investment funds may be subject to restrictions during an active investment period. Access to committed principal before maturity may be limited by the applicable plan terms.",
+      "Before confirming an investment, review the plan duration, return terms, maturity process, and withdrawal requirements.",
     ],
   },
   {
     id: "digital-assets",
     icon: Bitcoin,
-    title: "4. Digital Asset Risks",
+    title: "4. Digital Asset Considerations",
     paragraphs: [
-      "Digital assets are different from traditional currencies and financial instruments. They may not be supported by a central bank or government, and their value can be affected by market and technology-related developments.",
-      "The cryptocurrency ecosystem may be affected by software vulnerabilities, protocol changes, cyberattacks, network disruptions, regulatory developments, and other unexpected events.",
-      "Some digital assets may experience reduced liquidity, loss of market demand, or substantial reductions in value.",
+      "InvestNovar supports digital assets that operate on their respective blockchain networks. These assets may have different technical characteristics, network requirements, and market values.",
+      "Although agreed investment ROI under the applicable plan is designed not to depend on cryptocurrency market movements, digital assets themselves can still experience changes in market value.",
+      "Investors should understand the supported assets and networks involved in their account activity and follow the platform's instructions when making digital asset transfers.",
     ],
   },
   {
     id: "blockchain",
     icon: Network,
-    title: "5. Blockchain and Transaction Risks",
+    title: "5. Blockchain and Transaction Considerations",
     paragraphs: [
       "Digital asset transfers take place on blockchain networks that operate independently of InvestNovar.",
-      "Transactions may be delayed because of network congestion, confirmation requirements, technical interruptions, or other network conditions.",
+      "Transactions may take time to receive network confirmations due to congestion, confirmation requirements, technical interruptions, or other network conditions.",
       "Blockchain transactions are generally difficult or impossible to reverse once confirmed. Sending funds to an incorrect wallet address or through an unsupported network may result in permanent loss.",
       "Always verify the destination address, asset, and network before confirming a transfer.",
     ],
@@ -71,47 +71,50 @@ const riskSections = [
   {
     id: "wallet",
     icon: Wallet,
-    title: "6. Wallet and Custody Risks",
+    title: "6. Wallet and Account Security",
     paragraphs: [
-      "The storage, management, and transfer of digital assets involve risks relating to wallet technology, private keys, access credentials, and third-party infrastructure.",
-      "Unauthorized access, compromised credentials, lost recovery information, or security incidents may result in the loss of digital assets.",
-      "Users should protect their login details, avoid suspicious links, use secure devices, and never disclose private keys or wallet recovery phrases.",
+      "InvestNovar provides account and wallet features for managing supported digital assets and viewing relevant account activity.",
+      "Users are responsible for protecting their login details and maintaining the security of the devices and email accounts they use to access the platform.",
+      "Unauthorized access, compromised credentials, lost recovery information, or security incidents may affect account access and digital asset security.",
+      "Use secure devices, avoid suspicious links, and never disclose private keys or wallet recovery phrases.",
     ],
   },
   {
     id: "liquidity",
     icon: Clock,
-    title: "7. Liquidity and Withdrawal Risks",
+    title: "7. Withdrawals and Payment Processing",
     paragraphs: [
-      "The ability to convert or transfer digital assets may depend on market liquidity, blockchain network availability, platform procedures, and applicable restrictions.",
-      "Withdrawal requests may require processing or review, and the time required to complete a request may vary.",
-      "Funds committed to an active investment plan may be subject to the conditions of that plan. Users should review the withdrawal rules before confirming an investment.",
+      "InvestNovar provides withdrawal features through supported digital asset networks, subject to the applicable platform and investment terms.",
+      "Withdrawal requests may require processing, verification, or review before completion. Processing times may vary depending on platform procedures and blockchain network conditions.",
+      "Funds committed to an active investment plan remain subject to that plan's duration and withdrawal conditions. At maturity, the applicable investment proceeds are handled in accordance with the agreed investment terms.",
+      "Users should review withdrawal requirements and applicable fees before submitting a request.",
     ],
   },
   {
     id: "stablecoins",
     icon: Scale,
-    title: "8. Stablecoin Risks",
+    title: "8. Stablecoin Considerations",
     paragraphs: [
-      "Stablecoins such as USDT are designed to maintain a value linked to a reference currency, commonly the US dollar. However, their market price may fluctuate and may temporarily or materially differ from the intended reference value.",
-      "Stablecoins may also be exposed to issuer, reserve, redemption, regulatory, liquidity, and blockchain-related risks.",
-      "Holding a stablecoin does not eliminate the possibility of financial loss.",
+      "Stablecoins such as USDT are designed to maintain a value linked to a reference currency, commonly the US dollar. Their market prices and redemption values may nevertheless fluctuate.",
+      "Stablecoins may also be subject to issuer, reserve, redemption, regulatory, liquidity, and blockchain-related considerations.",
+      "The agreed ROI under an applicable InvestNovar investment plan is determined by the plan terms rather than changes in the market price of the supported stablecoin.",
     ],
   },
   {
     id: "technology",
     icon: ShieldAlert,
-    title: "9. Technology and Operational Risks",
+    title: "9. Technology and Operational Considerations",
     paragraphs: [
       "Access to digital asset platforms depends on internet connectivity, software systems, external infrastructure, and blockchain networks.",
-      "System maintenance, service interruptions, software defects, cyber incidents, or third-party service failures may affect the availability or functionality of certain platform features.",
-      "Although appropriate safeguards should be used, no online platform can guarantee uninterrupted service or complete protection against every security threat.",
+      "System maintenance, service interruptions, software defects, cyber incidents, or third-party service failures may temporarily affect the availability or functionality of certain platform features.",
+      "InvestNovar seeks to maintain appropriate security and operational safeguards. However, no online platform can guarantee uninterrupted service or complete protection against every security threat.",
+      "Operational disruptions may affect account access or processing times and should be considered separately from the agreed ROI terms of an investment plan.",
     ],
   },
   {
     id: "regulatory",
     icon: Scale,
-    title: "10. Regulatory and Legal Risks",
+    title: "10. Regulatory and Legal Considerations",
     paragraphs: [
       "Laws and regulatory requirements relating to digital assets differ between countries and may change over time.",
       "Changes in applicable laws, government policies, or regulatory interpretations may affect the availability, use, or treatment of digital asset services.",
@@ -121,11 +124,11 @@ const riskSections = [
   {
     id: "independent",
     icon: FileText,
-    title: "11. Independent Financial Decisions",
+    title: "11. Independent Investment Decisions",
     paragraphs: [
-      "Information presented on the InvestNovar platform is intended to explain platform features and investment plan terms.",
+      "Information presented on the InvestNovar platform is intended to explain platform features, investment options, and applicable investment plan terms.",
       "Unless expressly agreed otherwise in a separate written arrangement, platform information should not be treated as individualized financial, investment, tax, or legal advice.",
-      "You are responsible for your own investment decisions and should seek independent professional advice where appropriate.",
+      "Investors should review the available information, understand the applicable investment terms, and seek independent professional advice where appropriate.",
     ],
   },
 ];
@@ -140,19 +143,20 @@ const RiskDisclosure = () => {
 
         <div className="relative mx-auto max-w-7xl px-5 py-20 sm:px-8 lg:px-12 lg:py-28">
           <div className="mb-6 inline-flex items-center gap-2 rounded-full border border-[#D53E0F]/20 bg-[#D53E0F]/5 px-4 py-2 text-sm text-[#EED9B9]">
-            <AlertTriangle size={17} />
-            Important Investment Information
+            <ShieldAlert size={17} />
+            Investment Information
           </div>
 
           <h1 className="max-w-3xl text-4xl font-bold leading-tight sm:text-5xl lg:text-6xl">
-            Understand the{" "}
-            <span className="text-[#D53E0F]">risks.</span>
+            Understand our{" "}
+            <span className="text-[#D53E0F]">investment commitments.</span>
           </h1>
 
           <p className="mt-6 max-w-2xl text-base leading-8 text-[#ADAEB0] sm:text-lg">
-            Digital assets and cryptocurrency-related investments involve
-            risks. Understanding these risks is an important part of making
-            informed financial decisions.
+            InvestNovar's investment model is built around defined ROI
+            commitments. Understand how our investment plans work, how agreed
+            returns are determined, and the operational considerations
+            associated with digital asset services.
           </p>
 
           <p className="mt-8 text-sm text-[#ADAEB0]">
@@ -161,53 +165,59 @@ const RiskDisclosure = () => {
         </div>
       </section>
 
-      {/* Main warning */}
+      {/* Main information */}
       <section className="mx-auto max-w-7xl px-5 pt-12 sm:px-8 lg:px-12">
-        <div className="rounded-2xl border border-[#9B0F06]/25 bg-[#9B0F06]/[0.05] p-6 sm:p-8">
+        <div className="rounded-2xl border border-[#D53E0F]/25 bg-gradient-to-br from-[#351418] to-[#1C0B0E] p-6 sm:p-8">
           <div className="flex gap-4">
-            <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-[#9B0F06]/10 text-[#D53E0F]">
-              <AlertTriangle size={25} />
+            <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-[#D53E0F]/10 text-[#D53E0F]">
+              <ShieldAlert size={25} />
             </div>
 
             <div>
               <h2 className="text-lg font-bold">
-                You could lose some or all of your investment.
+                Defined returns, independent of market movements.
               </h2>
 
               <p className="mt-3 text-sm leading-8 text-[#ADAEB0] sm:text-base">
-                Cryptocurrency prices can be highly volatile. Investment
-                outcomes are uncertain, and there is no guarantee that you
-                will recover the amount you commit. Only proceed after
-                understanding the relevant risks and considering whether the
-                investment is appropriate for your circumstances.
+                InvestNovar's investment plans are structured around stated
+                ROI commitments. The agreed returns under an accepted plan
+                are determined by its applicable terms, rather than daily
+                cryptocurrency price fluctuations. Investors should
+                understand the investment agreement, including the company's
+                payment obligations and the conditions governing their
+                investment.
               </p>
             </div>
           </div>
         </div>
       </section>
 
-      {/* Risk summary cards */}
+      {/* Investment overview cards */}
       <section className="mx-auto grid max-w-7xl gap-5 px-5 py-12 sm:grid-cols-2 sm:px-8 lg:grid-cols-4 lg:px-12">
         {[
           {
-            icon: TrendingDown,
-            title: "Market Volatility",
-            description: "Digital asset values can change significantly.",
+            icon: TrendingUp,
+            title: "Defined ROI",
+            description:
+              "Investment returns are determined by the agreed terms of the selected plan.",
           },
           {
-            icon: Wallet,
-            title: "Capital Risk",
-            description: "You may lose part or all of your invested funds.",
+            icon: ShieldAlert,
+            title: "ROI Commitment",
+            description:
+              "InvestNovar is committed to the agreed returns under accepted investment plans.",
           },
           {
             icon: Network,
-            title: "Transaction Risk",
-            description: "Blockchain transfers may be irreversible.",
+            title: "Transfer Awareness",
+            description:
+              "Verify blockchain networks and wallet addresses when making transfers.",
           },
           {
             icon: LockKeyhole,
-            title: "Security Risk",
-            description: "Compromised credentials can expose your assets.",
+            title: "Account Security",
+            description:
+              "Protect your account credentials and follow recommended security practices.",
           },
         ].map((item) => {
           const Icon = item.icon;
@@ -231,18 +241,17 @@ const RiskDisclosure = () => {
       <section className="mx-auto max-w-5xl space-y-5 px-5 pb-20 sm:px-8 lg:px-12">
         <div className="mb-8">
           <p className="text-sm font-semibold uppercase tracking-[0.2em] text-[#D53E0F]">
-            Risk Factors
+            Investment Considerations
           </p>
 
           <h2 className="mt-3 text-3xl font-bold sm:text-4xl">
-            Risks you should understand.
+            Important information about your investment.
           </h2>
 
           <p className="mt-4 text-sm leading-8 text-[#ADAEB0] sm:text-base">
-            The following information highlights important risks associated
-            with digital asset activities and investment features available
-            through InvestNovar. It is not an exhaustive list of every possible
-            risk.
+            The following information explains InvestNovar's investment
+            commitments and important considerations associated with digital
+            asset activities and the platform's services.
           </p>
         </div>
 
@@ -291,14 +300,16 @@ const RiskDisclosure = () => {
             </div>
 
             <h2 className="mt-6 text-2xl font-bold sm:text-3xl">
-              Make informed decisions.
+              Invest with clarity and confidence.
             </h2>
 
             <p className="mt-5 text-sm leading-8 text-[#ADAEB0] sm:text-base">
-              Take time to understand the nature of digital assets, the terms
-              of each investment plan, and the possibility of financial loss.
-              Do not rely solely on projected returns when making investment
-              decisions.
+              Take time to understand the agreed returns, duration, and
+              conditions of your selected investment plan. While the ROI
+              commitment is designed to remain independent of cryptocurrency
+              market movements, platform operations, blockchain transactions,
+              and the company's ability to fulfil its obligations remain
+              important considerations.
             </p>
 
             <div className="mt-8 flex flex-wrap justify-center gap-4">
