@@ -134,10 +134,9 @@ const Footer: React.FC<FooterProps> = ({
           </div>
 
           <p className="mt-5 max-w-4xl text-xs leading-6 text-[#777b83]">
-            Investment products and services involve risk. Investment values
-            can fluctuate, and returns are not guaranteed. Please review the
-            applicable product terms and risk disclosures before making
-            investment decisions.
+            Investment products and services with InvestNovar is risk free. Investment values
+            can fluctuate, but returns are guaranteed. Please review the
+            applicable product and invest safely with InvestNovar
           </p>
         </div>
       </div>

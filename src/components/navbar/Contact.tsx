@@ -1,4 +1,6 @@
+
 import React, { useState } from "react";
+import { useSubmitContactMessage } from "../../network/me/queries";
 
 const enquiryTypes = [
   "General Enquiry",
@@ -42,6 +44,8 @@ interface ContactFormData {
   message: string;
 }
 
+type SubmissionStatus = "success" | "error" | "";
+
 const initialForm: ContactFormData = {
   name: "",
   email: "",
@@ -53,6 +57,11 @@ const initialForm: ContactFormData = {
 const Contact: React.FC = () => {
   const [formData, setFormData] = useState<ContactFormData>(initialForm);
   const [submissionMessage, setSubmissionMessage] = useState("");
+  const [submissionStatus, setSubmissionStatus] =
+    useState<SubmissionStatus>("");
+
+  const { mutate: submitContactMessage, isPending } =
+    useSubmitContactMessage();
 
   const handleChange = (
     event: React.ChangeEvent<
@@ -67,17 +76,45 @@ const Contact: React.FC = () => {
     }));
 
     setSubmissionMessage("");
+    setSubmissionStatus("");
   };
 
   const handleSubmit = (event: React.FormEvent<HTMLFormElement>) => {
     event.preventDefault();
 
-    // TODO: Connect the contact form API endpoint here.
-    // Send formData to your backend when the endpoint is ready.
+    if (isPending) return;
 
-    setSubmissionMessage(
-      "The contact form is ready, but message submission has not been connected yet."
-    );
+    setSubmissionMessage("");
+    setSubmissionStatus("");
+
+    submitContactMessage(formData, {
+      onSuccess: (response) => {
+        setSubmissionMessage(
+          response.message || "Your message has been received. Our team will get back to you soon."
+        );
+
+        setSubmissionStatus("success");
+        setFormData(initialForm);
+      },
+
+      onError: (error) => {
+        const apiError = error as Error & {
+          response?: {
+            data?: {
+              message?: string;
+            };
+          };
+        };
+
+        setSubmissionMessage(
+          apiError.response?.data?.message ||
+            error.message ||
+            "Something went wrong. Please try again."
+        );
+
+        setSubmissionStatus("error");
+      },
+    });
   };
 
   return (
@@ -135,6 +172,7 @@ const Contact: React.FC = () => {
                   <h3 className="font-semibold text-white">
                     General enquiries
                   </h3>
+
                   <p className="mt-2 text-sm leading-7 text-[#ADAEB0]">
                     Questions about InvestNovar, its services or how the
                     platform works.
@@ -151,6 +189,7 @@ const Contact: React.FC = () => {
                   <h3 className="font-semibold text-white">
                     Account and transaction support
                   </h3>
+
                   <p className="mt-2 text-sm leading-7 text-[#ADAEB0]">
                     Enquiries involving account access, deposits,
                     withdrawals and investment activity.
@@ -167,11 +206,13 @@ const Contact: React.FC = () => {
                   <h3 className="font-semibold text-white">
                     Security concerns
                   </h3>
+
                   <p className="mt-2 text-sm leading-7 text-[#ADAEB0]">
                     If you notice suspicious account activity, report
                     your concern through the appropriate official
                     support channel.
                   </p>
+
                   <a
                     href="/security"
                     className="mt-2 inline-flex items-center gap-2 text-sm font-semibold text-white transition-colors hover:text-[#D53E0F]"
@@ -228,7 +269,8 @@ const Contact: React.FC = () => {
                     autoComplete="name"
                     required
                     maxLength={100}
-                    className="w-full rounded-lg border border-white/10 bg-[#160609] px-4 py-3.5 text-sm text-white outline-none transition-colors placeholder:text-[#777b83] focus:border-[#D53E0F]"
+                    disabled={isPending}
+                    className="w-full rounded-lg border border-white/10 bg-[#160609] px-4 py-3.5 text-sm text-white outline-none transition-colors placeholder:text-[#777b83] focus:border-[#D53E0F] disabled:cursor-not-allowed disabled:opacity-60"
                   />
                 </div>
 
@@ -250,7 +292,8 @@ const Contact: React.FC = () => {
                     autoComplete="email"
                     required
                     maxLength={254}
-                    className="w-full rounded-lg border border-white/10 bg-[#160609] px-4 py-3.5 text-sm text-white outline-none transition-colors placeholder:text-[#777b83] focus:border-[#D53E0F]"
+                    disabled={isPending}
+                    className="w-full rounded-lg border border-white/10 bg-[#160609] px-4 py-3.5 text-sm text-white outline-none transition-colors placeholder:text-[#777b83] focus:border-[#D53E0F] disabled:cursor-not-allowed disabled:opacity-60"
                   />
                 </div>
               </div>
@@ -269,7 +312,8 @@ const Contact: React.FC = () => {
                   value={formData.enquiryType}
                   onChange={handleChange}
                   required
-                  className="w-full rounded-lg border border-white/10 bg-[#160609] px-4 py-3.5 text-sm text-white outline-none transition-colors focus:border-[#D53E0F]"
+                  disabled={isPending}
+                  className="w-full rounded-lg border border-white/10 bg-[#160609] px-4 py-3.5 text-sm text-white outline-none transition-colors focus:border-[#D53E0F] disabled:cursor-not-allowed disabled:opacity-60"
                 >
                   {enquiryTypes.map((type) => (
                     <option key={type} value={type}>
@@ -296,7 +340,8 @@ const Contact: React.FC = () => {
                   placeholder="What is your message about?"
                   required
                   maxLength={150}
-                  className="w-full rounded-lg border border-white/10 bg-[#160609] px-4 py-3.5 text-sm text-white outline-none transition-colors placeholder:text-[#777b83] focus:border-[#D53E0F]"
+                  disabled={isPending}
+                  className="w-full rounded-lg border border-white/10 bg-[#160609] px-4 py-3.5 text-sm text-white outline-none transition-colors placeholder:text-[#777b83] focus:border-[#D53E0F] disabled:cursor-not-allowed disabled:opacity-60"
                 />
               </div>
 
@@ -318,7 +363,8 @@ const Contact: React.FC = () => {
                   required
                   minLength={10}
                   maxLength={3000}
-                  className="w-full resize-y rounded-lg border border-white/10 bg-[#160609] px-4 py-3.5 text-sm leading-7 text-white outline-none transition-colors placeholder:text-[#777b83] focus:border-[#D53E0F]"
+                  disabled={isPending}
+                  className="w-full resize-y rounded-lg border border-white/10 bg-[#160609] px-4 py-3.5 text-sm leading-7 text-white outline-none transition-colors placeholder:text-[#777b83] focus:border-[#D53E0F] disabled:cursor-not-allowed disabled:opacity-60"
                 />
 
                 <p className="mt-2 text-right text-xs text-[#777b83]">
@@ -337,27 +383,61 @@ const Contact: React.FC = () => {
                 </a>.
               </p>
 
+              {/* Submission feedback */}
               {submissionMessage && (
                 <div
-                  role="status"
-                  className="rounded-lg border border-[#9B0F06]/30 bg-[#9B0F06]/10 px-4 py-3 text-sm leading-6 text-white"
+                  role={submissionStatus === "error" ? "alert" : "status"}
+                  aria-live="polite"
+                  className={`rounded-lg border px-4 py-3 text-sm leading-6 ${
+                    submissionStatus === "success"
+                      ? "border-green-500/30 bg-green-500/10 text-green-300"
+                      : "border-red-500/30 bg-red-500/10 text-red-300"
+                  }`}
                 >
                   {submissionMessage}
                 </div>
               )}
 
+              {/* Submit button */}
               <button
                 type="submit"
-                className="flex w-full items-center justify-center gap-3 rounded-md bg-[#9B0F06] px-6 py-4 text-sm font-semibold text-white transition-colors hover:bg-[#D53E0F] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white"
+                disabled={isPending}
+                className="flex w-full items-center justify-center gap-3 rounded-md bg-[#9B0F06] px-6 py-4 text-sm font-semibold text-white transition-colors hover:bg-[#D53E0F] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white disabled:cursor-not-allowed disabled:opacity-60 disabled:hover:bg-[#9B0F06]"
               >
-                Send Message
-                <span aria-hidden="true">→</span>
-              </button>
+                {isPending ? (
+                  <>
+                    <svg
+                      className="h-5 w-5 animate-spin"
+                      xmlns="http://www.w3.org/2000/svg"
+                      fill="none"
+                      viewBox="0 0 24 24"
+                      aria-hidden="true"
+                    >
+                      <circle
+                        className="opacity-25"
+                        cx="12"
+                        cy="12"
+                        r="10"
+                        stroke="currentColor"
+                        strokeWidth="4"
+                      />
 
-              <p className="text-center text-xs text-[#777b83]">
-                Message submission will be enabled once the contact
-                endpoint is connected.
-              </p>
+                      <path
+                        className="opacity-75"
+                        fill="currentColor"
+                        d="M4 12a8 8 0 018-8v4a4 4 0 00-4 4H4z"
+                      />
+                    </svg>
+
+                    Sending Message...
+                  </>
+                ) : (
+                  <>
+                    Send Message
+                    <span aria-hidden="true">→</span>
+                  </>
+                )}
+              </button>
             </form>
           </div>
         </div>

@@ -33,7 +33,7 @@ const LegalNotice: React.FC<LegalNoticeProps> = ({
           </div>
 
           <div className="space-y-6 text-sm leading-7 text-[#ADAEB0]">
-            <div>
+            {/* <div>
               <h3 className="mb-2 font-semibold text-white">
                 General information
               </h3>
@@ -45,7 +45,7 @@ const LegalNotice: React.FC<LegalNoticeProps> = ({
                 applicable investment terms and consider their individual
                 circumstances before participating.
               </p>
-            </div>
+            </div> */}
 
             <div>
               <h3 className="mb-2 font-semibold text-white">

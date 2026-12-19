@@ -31,7 +31,7 @@ const defaultStats: FinancialStrengthStat[] = [
     value: "03",
     label: "Responsible decisions",
     description:
-      "Understand the risks and make decisions based on your own financial goals.",
+      "Understand the investment security and make decisions based on your own financial goals.",
   },
 ];
 
@@ -127,10 +127,8 @@ const FinancialStrength: React.FC<FinancialStrengthProps> = ({
       {/* Risk notice */}
       <div className="relative mx-auto mt-14 max-w-7xl border-t border-white/[0.08] pt-6">
         <p className="max-w-4xl text-xs leading-6 text-[#777d87]">
-          All investments involve risk, and losses are possible. Past
-          performance does not guarantee future results. Review the
-          relevant investment documentation and terms before committing
-          funds.
+          All investments with InvestNovar is risk free, and InvestNovar bears any loss and give customers their returns back. Market
+          performance does not affect our investment policy.
         </p>
       </div>
     </section>
