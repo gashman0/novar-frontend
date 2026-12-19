@@ -12,6 +12,7 @@ import PricingPlans from "../components/sections/PricingPlans";
 import AiIntegration from "../components/sections/AiIntegration";
 import FinancialStrength from "../components/sections/FinancialStrength";
 import GetStarted from "../components/sections/GetStarted";
+import Reviews from "../components/sections/Reviews";
 import Disclosures from "../components/sections/Disclosures";
 import LegalNotice from "../components/sections/LegalNotice";
 import Footer from "../components/sections/Footer";
@@ -77,6 +78,8 @@ const Home = () => {
       <FinancialStrength />
 
       <GetStarted backgroundSrc="bg-page-cta-xl.jpg" />
+      <Reviews />
+      
 
       <Disclosures />
 

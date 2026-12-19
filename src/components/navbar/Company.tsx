@@ -1,4 +1,4 @@
-import React from "react";
+import React, { useState } from "react";
 import { Link } from "react-router-dom";
 import {
   ArrowRight,
@@ -14,6 +14,45 @@ import {
   CircleDollarSign,
   BookOpen,
 } from "lucide-react";
+
+interface SignInHintProps {
+  children: React.ReactNode;
+}
+
+const SignInHint = ({ children }: SignInHintProps) => {
+  const [showHint, setShowHint] = useState(false);
+
+  return (
+    <div
+      className="group relative cursor-pointer"
+      onClick={() => setShowHint((previous) => !previous)}
+      onKeyDown={(event) => {
+        if (event.key === "Enter" || event.key === " ") {
+          event.preventDefault();
+          setShowHint((previous) => !previous);
+        }
+      }}
+      role="button"
+      tabIndex={0}
+      aria-label="Preview only. Sign in to access this feature."
+    >
+      {children}
+
+      <div
+        className={`pointer-events-none absolute bottom-3 left-1/2 z-20 w-max max-w-[calc(100%-24px)] -translate-x-1/2 rounded-lg border border-[#EED9B9]/20 bg-[#160609] px-3 py-2 text-center text-xs font-medium text-[#EED9B9] shadow-xl transition-all duration-200 ${
+          showHint
+            ? "visible translate-y-0 opacity-100"
+            : "invisible translate-y-1 opacity-0 group-hover:visible group-hover:translate-y-0 group-hover:opacity-100 group-focus-visible:visible group-focus-visible:translate-y-0 group-focus-visible:opacity-100"
+        }`}
+      >
+        <span className="flex items-center justify-center gap-2">
+          <ShieldCheck size={14} className="shrink-0 text-[#D53E0F]" />
+          Sign in to access this feature
+        </span>
+      </div>
+    </div>
+  );
+};
 
 const values = [
   {
@@ -118,63 +157,65 @@ const Company = () => {
           <div className="relative">
             <div className="absolute inset-0 rounded-3xl bg-[#9B0F06]/10 blur-3xl" />
 
-            <div className="relative rounded-3xl border border-white/10 bg-gradient-to-br from-[#351418] to-[#1C0B0E] p-6 shadow-2xl sm:p-8">
-              <div className="flex items-center justify-between border-b border-white/10 pb-5">
-                <div>
+            <SignInHint>
+              <div className="relative rounded-3xl border border-white/10 bg-gradient-to-br from-[#351418] to-[#1C0B0E] p-6 shadow-2xl sm:p-8 transition duration-200 group-hover:border-[#D53E0F]/40">
+                <div className="flex items-center justify-between border-b border-white/10 pb-5">
+                  <div>
+                    <p className="text-sm text-[#ADAEB0]">
+                      InvestNovar Platform
+                    </p>
+                    <h2 className="mt-1 text-xl font-semibold">
+                      Your investment overview
+                    </h2>
+                  </div>
+
+                  <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-[#D53E0F]/10 text-[#D53E0F]">
+                    <Layers3 size={22} />
+                  </div>
+                </div>
+
+                <div className="mt-6 rounded-2xl border border-white/10 bg-[#160609]/80 p-5">
                   <p className="text-sm text-[#ADAEB0]">
-                    InvestNovar Platform
+                    Digital asset account
                   </p>
-                  <h2 className="mt-1 text-xl font-semibold">
-                    Your investment overview
-                  </h2>
+                  <div className="mt-3 flex items-center justify-between">
+                    <span className="text-2xl font-bold">USDT</span>
+                    <span className="rounded-full bg-white/5 px-3 py-1 text-xs text-[#ADAEB0]">
+                      Account overview
+                    </span>
+                  </div>
+                  <div className="mt-5 h-2 overflow-hidden rounded-full bg-white/10">
+                    <div className="h-full w-2/3 rounded-full bg-[#D53E0F]" />
+                  </div>
+                  <p className="mt-3 text-xs text-[#ADAEB0]">
+                    Illustrative platform preview
+                  </p>
                 </div>
 
-                <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-[#D53E0F]/10 text-[#D53E0F]">
-                  <Layers3 size={22} />
+                <div className="mt-5 grid grid-cols-2 gap-4">
+                  {[
+                    { icon: Wallet, label: "Wallet Management" },
+                    { icon: TrendingUp, label: "Investment Plans" },
+                    { icon: Layers3, label: "Activity Tracking" },
+                    { icon: CircleDollarSign, label: "Transactions" },
+                  ].map((item) => {
+                    const Icon = item.icon;
+
+                    return (
+                      <div
+                        key={item.label}
+                        className="rounded-xl border border-white/10 bg-white/[0.03] p-4 transition duration-200 group-hover:border-[#EED9B9]/20"
+                      >
+                        <Icon size={20} className="text-[#D53E0F]" />
+                        <p className="mt-3 text-sm font-medium text-white">
+                          {item.label}
+                        </p>
+                      </div>
+                    );
+                  })}
                 </div>
               </div>
-
-              <div className="mt-6 rounded-2xl border border-white/10 bg-[#160609]/80 p-5">
-                <p className="text-sm text-[#ADAEB0]">
-                  Digital asset account
-                </p>
-                <div className="mt-3 flex items-center justify-between">
-                  <span className="text-2xl font-bold">USDT</span>
-                  <span className="rounded-full bg-white/5 px-3 py-1 text-xs text-[#ADAEB0]">
-                    Account overview
-                  </span>
-                </div>
-                <div className="mt-5 h-2 overflow-hidden rounded-full bg-white/10">
-                  <div className="h-full w-2/3 rounded-full bg-[#D53E0F]" />
-                </div>
-                <p className="mt-3 text-xs text-[#ADAEB0]">
-                  Illustrative platform preview
-                </p>
-              </div>
-
-              <div className="mt-5 grid grid-cols-2 gap-4">
-                {[
-                  { icon: Wallet, label: "Wallet Management" },
-                  { icon: TrendingUp, label: "Investment Plans" },
-                  { icon: Layers3, label: "Activity Tracking" },
-                  { icon: CircleDollarSign, label: "Transactions" },
-                ].map((item) => {
-                  const Icon = item.icon;
-
-                  return (
-                    <div
-                      key={item.label}
-                      className="rounded-xl border border-white/10 bg-white/[0.03] p-4"
-                    >
-                      <Icon size={20} className="text-[#D53E0F]" />
-                      <p className="mt-3 text-sm font-medium text-white">
-                        {item.label}
-                      </p>
-                    </div>
-                  );
-                })}
-              </div>
-            </div>
+            </SignInHint>
           </div>
         </div>
       </section>
@@ -217,46 +258,50 @@ const Company = () => {
       {/* Mission and vision */}
       <section className="border-y border-white/10 bg-[#1C0B0E]">
         <div className="mx-auto grid max-w-7xl gap-6 px-5 py-20 sm:px-8 md:grid-cols-2 lg:px-12 lg:py-24">
-          <div className="rounded-2xl border border-white/10 bg-gradient-to-br from-[#351418] to-[#1C0B0E] p-8 sm:p-10">
-            <div className="flex h-14 w-14 items-center justify-center rounded-2xl bg-[#D53E0F]/10 text-[#D53E0F]">
-              <Target size={27} />
+          <SignInHint>
+            <div className="h-full rounded-2xl border border-white/10 bg-gradient-to-br from-[#351418] to-[#1C0B0E] p-8 transition duration-200 group-hover:border-[#D53E0F]/40 sm:p-10">
+              <div className="flex h-14 w-14 items-center justify-center rounded-2xl bg-[#D53E0F]/10 text-[#D53E0F]">
+                <Target size={27} />
+              </div>
+
+              <p className="mt-8 text-sm font-semibold uppercase tracking-[0.2em] text-[#D53E0F]">
+                Our Mission
+              </p>
+
+              <h2 className="mt-4 text-2xl font-bold leading-snug sm:text-3xl">
+                Make digital asset investment tools more accessible and
+                understandable.
+              </h2>
+
+              <p className="mt-5 text-sm leading-8 text-[#ADAEB0] sm:text-base">
+                Our mission is to provide a structured platform where users can
+                access digital asset account tools, explore investment options,
+                and monitor their activity with greater clarity.
+              </p>
             </div>
+          </SignInHint>
 
-            <p className="mt-8 text-sm font-semibold uppercase tracking-[0.2em] text-[#D53E0F]">
-              Our Mission
-            </p>
+          <SignInHint>
+            <div className="h-full rounded-2xl border border-white/10 bg-gradient-to-br from-[#351418] to-[#1C0B0E] p-8 transition duration-200 group-hover:border-[#D53E0F]/40 sm:p-10">
+              <div className="flex h-14 w-14 items-center justify-center rounded-2xl bg-[#9B0F06]/10 text-[#D53E0F]">
+                <Eye size={27} />
+              </div>
 
-            <h2 className="mt-4 text-2xl font-bold leading-snug sm:text-3xl">
-              Make digital asset investment tools more accessible and
-              understandable.
-            </h2>
+              <p className="mt-8 text-sm font-semibold uppercase tracking-[0.2em] text-[#D53E0F]">
+                Our Vision
+              </p>
 
-            <p className="mt-5 text-sm leading-8 text-[#ADAEB0] sm:text-base">
-              Our mission is to provide a structured platform where users can
-              access digital asset account tools, explore investment options,
-              and monitor their activity with greater clarity.
-            </p>
-          </div>
+              <h2 className="mt-4 text-2xl font-bold leading-snug sm:text-3xl">
+                Build a more organized digital asset investment experience.
+              </h2>
 
-          <div className="rounded-2xl border border-white/10 bg-gradient-to-br from-[#351418] to-[#1C0B0E] p-8 sm:p-10">
-            <div className="flex h-14 w-14 items-center justify-center rounded-2xl bg-[#9B0F06]/10 text-[#D53E0F]">
-              <Eye size={27} />
+              <p className="mt-5 text-sm leading-8 text-[#ADAEB0] sm:text-base">
+                We aim to continually develop a platform that brings useful
+                digital asset features together, supports informed decisions,
+                and evolves alongside the changing digital asset environment.
+              </p>
             </div>
-
-            <p className="mt-8 text-sm font-semibold uppercase tracking-[0.2em] text-[#D53E0F]">
-              Our Vision
-            </p>
-
-            <h2 className="mt-4 text-2xl font-bold leading-snug sm:text-3xl">
-              Build a more organized digital asset investment experience.
-            </h2>
-
-            <p className="mt-5 text-sm leading-8 text-[#ADAEB0] sm:text-base">
-              We aim to continually develop a platform that brings useful
-              digital asset features together, supports informed decisions,
-              and evolves alongside the changing digital asset environment.
-            </p>
-          </div>
+          </SignInHint>
         </div>
       </section>
 
@@ -282,22 +327,21 @@ const Company = () => {
             const Icon = service.icon;
 
             return (
-              <div
-                key={service.title}
-                className="rounded-2xl border border-white/10 bg-[#291316]/70 p-6 transition duration-300 hover:-translate-y-1 hover:border-[#D53E0F]/40"
-              >
-                <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-[#D53E0F]/10 text-[#D53E0F]">
-                  <Icon size={23} />
+              <SignInHint key={service.title}>
+                <div className="h-full rounded-2xl border border-white/10 bg-[#291316]/70 p-6 transition duration-300 hover:-translate-y-1 hover:border-[#D53E0F]/40">
+                  <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-[#D53E0F]/10 text-[#D53E0F]">
+                    <Icon size={23} />
+                  </div>
+
+                  <h3 className="mt-6 text-lg font-semibold">
+                    {service.title}
+                  </h3>
+
+                  <p className="mt-3 text-sm leading-7 text-[#ADAEB0]">
+                    {service.description}
+                  </p>
                 </div>
-
-                <h3 className="mt-6 text-lg font-semibold">
-                  {service.title}
-                </h3>
-
-                <p className="mt-3 text-sm leading-7 text-[#ADAEB0]">
-                  {service.description}
-                </p>
-              </div>
+              </SignInHint>
             );
           })}
         </div>
@@ -327,18 +371,17 @@ const Company = () => {
               const Icon = value.icon;
 
               return (
-                <div
-                  key={value.title}
-                  className="rounded-2xl border border-white/10 bg-[#291316]/70 p-6"
-                >
-                  <Icon size={25} className="text-[#D53E0F]" />
+                <SignInHint key={value.title}>
+                  <div className="h-full rounded-2xl border border-white/10 bg-[#291316]/70 p-6 transition duration-200 hover:border-[#D53E0F]/40">
+                    <Icon size={25} className="text-[#D53E0F]" />
 
-                  <h3 className="mt-5 font-semibold">{value.title}</h3>
+                    <h3 className="mt-5 font-semibold">{value.title}</h3>
 
-                  <p className="mt-3 text-sm leading-7 text-[#ADAEB0]">
-                    {value.description}
-                  </p>
-                </div>
+                    <p className="mt-3 text-sm leading-7 text-[#ADAEB0]">
+                      {value.description}
+                    </p>
+                  </div>
+                </SignInHint>
               );
             })}
           </div>
