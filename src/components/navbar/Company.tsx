@@ -396,16 +396,18 @@ const Company = () => {
               <BookOpen size={23} />
             </div>
 
-            <h2 className="mt-6 text-2xl font-bold sm:text-3xl">
-              Understand the opportunities and the risks.
-            </h2>
+              <h2 className="mt-6 text-2xl font-bold sm:text-3xl">
+                Invest with confidence. Grow with certainty.
+              </h2>
 
-            <p className="mt-4 text-sm leading-8 text-[#ADAEB0] sm:text-base">
-              Digital assets can be volatile, and investment outcomes are not
-              guaranteed. We encourage users to review investment terms,
-              understand the risks, and make decisions based on their own
-              circumstances.
-            </p>
+              <p className="mt-4 text-sm leading-8 text-[#ADAEB0] sm:text-base">
+                At InvestNovar, your investment is guided by clearly defined terms
+                and a commitment to delivering the agreed returns. Your stated ROI
+                is determined by your selected investment plan, not by short-term
+                cryptocurrency market movements. We are committed to honouring
+                the investment terms and ensuring a transparent, dependable
+                investment experience from deposit to withdrawal.
+              </p>
           </div>
 
           <div className="flex shrink-0 flex-wrap gap-3">
