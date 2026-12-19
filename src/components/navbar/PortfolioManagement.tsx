@@ -440,16 +440,18 @@ const PortfolioManagement = () => {
 
           <div>
             <h3 className="font-semibold">
-              Important information about portfolio management
+              Your investment confidence is our priority
             </h3>
 
             <p className="mt-3 text-sm leading-8 text-[#ADAEB0] sm:text-base">
-              The portfolio features described on this page relate to account
-              visibility and management tools. They should not be interpreted
-              as a promise of investment performance, personalized financial
-              advice, or a guarantee against financial loss. Digital asset
-              prices fluctuate, and investment risks remain the responsibility
-              of the user.
+              InvestNovar is committed to providing a dependable investment
+              experience built around clearly defined plans, agreed returns,
+              and transparent investment terms. The ROI attached to your
+              selected plan is determined by its agreed terms rather than
+              short-term cryptocurrency market fluctuations. We are dedicated
+              to honouring those commitments and ensuring that you can monitor
+              your investments, track your earnings, and manage your portfolio
+              with confidence.
             </p>
           </div>
         </div>
