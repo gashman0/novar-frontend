@@ -299,7 +299,7 @@ const HowItWorks = () => {
       </section>
 
       {/* Important information */}
-      <section className="border-y border-white/10 bg-[#1C0B0E]">
+      {/* <section className="border-y border-white/10 bg-[#1C0B0E]">
         <div className="mx-auto max-w-7xl px-5 py-14 sm:px-8 lg:px-12">
           <div className="flex flex-col gap-5 rounded-2xl border border-[#D53E0F]/20 bg-[#D53E0F]/5 p-6 sm:flex-row sm:items-start sm:p-8">
             <AlertTriangle
@@ -322,7 +322,7 @@ const HowItWorks = () => {
             </div>
           </div>
         </div>
-      </section>
+      </section> */}
 
       {/* CTA */}
       <section className="bg-[#1C0B0E]">

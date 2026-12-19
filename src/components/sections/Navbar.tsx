@@ -140,7 +140,7 @@ function Logo() {
       className="group inline-flex shrink-0 items-center gap-2"
     >
       <img
-        src="/InvestNovar.svg"
+        src="/novar8 1.svg"
         alt=""
         className="h-9 w-9 object-contain transition-transform duration-200 group-hover:scale-105 sm:h-10 sm:w-10"
       />

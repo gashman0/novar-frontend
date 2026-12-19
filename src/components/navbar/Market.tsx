@@ -329,7 +329,7 @@ const Markets = () => {
       </section>
 
       {/* Risk awareness */}
-      <section className="mx-auto max-w-7xl px-5 py-20 sm:px-8 lg:px-12 lg:py-24">
+      {/* <section className="mx-auto max-w-7xl px-5 py-20 sm:px-8 lg:px-12 lg:py-24">
         <div className="rounded-3xl border border-[#D53E0F]/20 bg-[#D53E0F]/[0.04] p-7 sm:p-10">
           <div className="flex flex-col gap-5 sm:flex-row sm:items-start">
             <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-[#D53E0F]/10 text-[#D53E0F]">
@@ -360,7 +360,7 @@ const Markets = () => {
             </div>
           </div>
         </div>
-      </section>
+      </section> */}
 
       {/* CTA */}
       <section className="border-t border-white/10 bg-[#1C0B0E]">

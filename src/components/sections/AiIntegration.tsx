@@ -1,3 +1,4 @@
+
 import React from "react";
 
 export interface AiIntegrationProps {
@@ -19,9 +20,9 @@ const defaultTools = [
 ];
 
 const AiIntegration: React.FC<AiIntegrationProps> = ({
-  eyebrow = "Smarter Research",
-  title = "Bring AI Into Your Research Workflow.",
-  description = "Artificial intelligence tools can help you explore financial topics, understand market information, and organise your research. Use them alongside your own judgement when evaluating investment opportunities.",
+  eyebrow = "A Smarter Investment Experience",
+  title = "Make Your Financial Goals a Priority.",
+  description = "Take a more organized approach to growing your digital assets with InvestNovar. Explore clearly defined investment plans, understand your expected returns, and manage your investment journey through one convenient platform. We're committed to delivering the returns outlined in your selected investment plan.",
   imageSrc,
   imageAlt = "InvestNovar investment dashboard",
   tools = defaultTools,
@@ -52,19 +53,24 @@ const AiIntegration: React.FC<AiIntegrationProps> = ({
             {description}
           </p>
 
-          {/* AI tools */}
+          {/* Platform benefits */}
           <div className="mt-9">
             <p className="mb-4 text-xs font-semibold uppercase tracking-[0.16em] text-[#777d87]">
-              AI tools for independent research
+              The InvestNovar experience
             </p>
 
             <div className="flex flex-wrap gap-3">
-              {tools.map((tool, index) => (
+              {[
+                "Clearly Defined Plans",
+                "Agreed Investment Returns",
+                "Portfolio Tracking",
+                "Convenient Withdrawals",
+              ].map((benefit, index) => (
                 <span
-                  key={`${tool}-${index}`}
-                  className="inline-flex items-center rounded-lg border border-white/10 bg-[#291316] px-4 py-2.5 text-sm font-medium text-white/90 transition-colors hover:border-white/20 hover:bg-[#351418]"
+                  key={`${benefit}-${index}`}
+                  className="inline-flex items-center rounded-lg border border-white/10 bg-[#291316] px-4 py-2.5 text-sm font-medium text-white/90 transition-colors hover:border-[#D53E0F]/40 hover:bg-[#351418]"
                 >
-                  {tool}
+                  {benefit}
                 </span>
               ))}
             </div>
@@ -78,7 +84,7 @@ const AiIntegration: React.FC<AiIntegrationProps> = ({
                 onClick={onGetStarted}
                 className="inline-flex min-h-12 items-center justify-center gap-3 rounded-md bg-[#9B0F06] px-7 py-3 text-sm font-semibold text-white transition-colors hover:bg-[#D53E0F] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
               >
-                Get Started
+                Start Your Investment Journey
                 <span className="text-lg">→</span>
               </button>
             ) : (
@@ -86,17 +92,15 @@ const AiIntegration: React.FC<AiIntegrationProps> = ({
                 href="/signup"
                 className="inline-flex min-h-12 items-center justify-center gap-3 rounded-md bg-[#9B0F06] px-7 py-3 text-sm font-semibold text-white transition-colors hover:bg-[#D53E0F] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
               >
-                Get Started
+                Start Your Investment Journey
                 <span className="text-lg">→</span>
               </a>
             )}
           </div>
 
           <p className="mt-5 max-w-lg text-xs leading-6 text-[#777d87]">
-            AI-generated information may be inaccurate or incomplete.
-            Always verify information independently. AI tools do not
-            replace professional financial advice or your own investment
-            decisions.
+            Explore each investment plan, including its duration, agreed ROI,
+            and applicable terms, before getting started.
           </p>
         </div>
 
@@ -108,10 +112,10 @@ const AiIntegration: React.FC<AiIntegrationProps> = ({
             <div className="mb-8 flex items-center justify-between border-b border-white/10 pb-5">
               <div>
                 <p className="text-sm font-semibold text-white">
-                  Research workspace
+                  Your InvestNovar Journey
                 </p>
                 <p className="mt-1 text-xs text-[#777d87]">
-                  Explore. Understand. Evaluate.
+                  Plan. Invest. Track. Grow.
                 </p>
               </div>
 
@@ -144,30 +148,30 @@ const AiIntegration: React.FC<AiIntegrationProps> = ({
                 <div className="mb-5 flex items-center gap-2">
                   <span className="h-2 w-2 rounded-full bg-[#D53E0F]" />
                   <span className="text-xs font-medium text-[#ADAEB0]">
-                    Research workflow
+                    Your investment journey
                   </span>
                 </div>
 
                 <div className="space-y-4">
                   <div className="max-w-[85%] rounded-xl rounded-tl-none border border-white/10 bg-[#291316] p-4">
                     <p className="text-xs leading-6 text-white/80 sm:text-sm">
-                      What factors should I research before evaluating an
-                      investment opportunity?
+                      What's the first step towards investing with
+                      InvestNovar?
                     </p>
                   </div>
 
                   <div className="ml-auto max-w-[90%] rounded-xl rounded-tr-none border border-[#9B0F06]/20 bg-[#250F12] p-4">
                     <p className="text-xs leading-6 text-[#EED9B9] sm:text-sm">
-                      Consider the business model, financial position,
-                      risks, fees, market conditions, and the terms of
-                      the investment.
+                      Create your account, explore the available plans,
+                      review the agreed returns and investment duration,
+                      and choose the option that suits your goals.
                     </p>
                   </div>
 
                   <div className="flex items-center gap-2 pt-1">
                     <span className="h-1.5 w-1.5 rounded-full bg-[#D53E0F]" />
                     <span className="text-[10px] uppercase tracking-[0.16em] text-[#777d87]">
-                      Illustrative example
+                      Your journey starts here
                     </span>
                   </div>
                 </div>
@@ -176,16 +180,16 @@ const AiIntegration: React.FC<AiIntegrationProps> = ({
 
             <div className="grid grid-cols-2 gap-3">
               <div className="rounded-xl border border-white/[0.08] bg-white/[0.03] p-4">
-                <p className="text-xs text-[#777d87]">Research</p>
+                <p className="text-xs text-[#777d87]">Investment Plans</p>
                 <p className="mt-2 text-sm font-semibold text-white">
-                  Explore information
+                  Defined Terms
                 </p>
               </div>
 
               <div className="rounded-xl border border-white/[0.08] bg-white/[0.03] p-4">
-                <p className="text-xs text-[#777d87]">Evaluation</p>
+                <p className="text-xs text-[#777d87]">Account Management</p>
                 <p className="mt-2 text-sm font-semibold text-white">
-                  Review the risks
+                  Track Your Progress
                 </p>
               </div>
             </div>
