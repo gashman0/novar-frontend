@@ -4,6 +4,10 @@ export interface MeResponse {
   phone: string;
   username: string;
   country: string;
+  dateOfBirth: string | null;
+  emailVerified: boolean;
+  status: "Active" | "Inactive" | "Suspended";
+  createdAt: string;
 }
 
 
@@ -461,4 +465,61 @@ export interface SubmitContactResponse {
   success: boolean;
   message: string;
   contactId: string;
+}
+
+// Update profile information
+export interface UpdateProfilePayload {
+  name: string;
+  phone: string;
+  dateOfBirth: string | null;
+}
+
+export interface UpdateProfileResponse {
+  success: boolean;
+  message: string;
+}
+
+// Update email address
+export interface UpdateEmailPayload {
+  email: string;
+  currentPassword: string;
+}
+
+export interface UpdateEmailResponse {
+  success: boolean;
+  message: string;
+  email: string;
+  emailVerified: boolean;
+}
+
+// Request email verification OTP
+export interface RequestEmailVerificationResponse {
+  success: boolean;
+  message: string;
+  email: string;
+  expiresIn: number;
+  resendAfter: number;
+}
+
+// Verify email OTP
+export interface VerifyEmailPayload {
+  otp: string;
+}
+
+export interface VerifyEmailResponse {
+  success: boolean;
+  message: string;
+  emailVerified: boolean;
+}
+
+// Change password
+export interface ChangePasswordPayload {
+  currentPassword: string;
+  newPassword: string;
+  confirmPassword: string;
+}
+
+export interface ChangePasswordResponse {
+  success: boolean;
+  message: string;
 }

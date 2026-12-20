@@ -24,7 +24,14 @@ const routes = {
 
         createInvestment: '/investments/create',
         referrals: '/referrals',
-        withdrawals: '/withdrawals'
+        withdrawals: '/withdrawals',
+
+        updateProfile: "/profile",
+        updateEmail: "/profile/email",
+        changePassword: "/profile/change-password",
+
+        requestEmailVerification: "/profile/email/request-verification",
+        verifyEmail: "/profile/email/verify", 
     }
 }
 

@@ -211,9 +211,9 @@ export default function Signup() {
         {/* Logo */}
 
         <Link to="/" className="relative z-10 flex w-fit items-center gap-3">
-          <div className="flex h-16 w-22 items-center justify-center bg-[#FFFFFF] text-2xl font-black">
-            <img src="/novar2 7.svg" alt="" className="w-10"/>
-          </div>
+          {/* <div className="flex h-16 w-22 items-center justify-center bg-[#FFFFFF] text-2xl font-black"> */}
+            <img src="/whiteLogo.svg" alt="" className="w-8"/>
+          {/* </div> */}
 
           <span className="text-xl font-extrabold tracking-[0.18em]">
             INVESTNOVAR
@@ -315,7 +315,7 @@ export default function Signup() {
               {/* <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-[#9B0F06] text-xl font-black text-white">
 
               </div> */}
-              <img src="/novar2 7.svg" alt="InvestNovar Logo" className="w-10 h-10"/>
+              <img src="/darkLogo.svg" alt="InvestNovar Logo" className="w-10 h-10"/>
 
               <span className="text-lg font-extrabold tracking-[0.15em]">
                 INVESTNOVAR

@@ -47,6 +47,7 @@ import Deposit from "./pages/Dashboard/Deposit";
 import DepositDetails from "./pages/Dashboard/DepositDetails";
 import DepositConfirmation from "./pages/Dashboard/DepositConfirmation";
 import Withdrawal from "./pages/Dashboard/Withdrawal";
+import Settings from "./pages/Dashboard/Settings";
 
 
 const RootLayout = () => {
@@ -126,6 +127,10 @@ const router = createBrowserRouter(
         <Route
           path="/dashboard/wallet/withdraw"
           element={<Withdrawal />}
+        />
+        <Route
+          path="/dashboard/settings"
+          element={<Settings />}
         />
       </Route>
 
