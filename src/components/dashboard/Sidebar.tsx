@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { NavLink, useLocation } from "react-router-dom";
+import { NavLink, useLocation, useNavigate } from "react-router-dom";
 import { useLogout } from "../../network/auth/queries";
 import Modal from "../Ui/Modal";
 
@@ -59,6 +59,7 @@ const Sidebar = ({ isOpen, onClose }: SidebarProps) => {
   const [isLogoutModalOpen, setIsLogoutModalOpen] = useState(false);
 
   const location = useLocation();
+  const navigate = useNavigate();
   const logoutMutation = useLogout();
 
   const handleLogout = () => {
@@ -92,9 +93,9 @@ const Sidebar = ({ isOpen, onClose }: SidebarProps) => {
         <div className="mb-10 flex items-center justify-between">
           <div className="flex items-center gap-3">
             <img
-              src="/InvestNovar.svg"
+              src="/whiteLogo.svg"
               alt="InvestNovar"
-              className="w-12"
+              className="w-8"
             />
 
             <span className="text-2xl font-bold tracking-wide text-white">
@@ -148,7 +149,7 @@ const Sidebar = ({ isOpen, onClose }: SidebarProps) => {
         <div className="space-y-2 border-t border-white/10 pt-5">
           <button
             type="button"
-            onClick={onClose}
+            onClick={() => navigate('/dashboard/settings')}
             className="flex w-full items-center gap-3 rounded-lg px-3 py-3 text-sm text-white/65 transition-colors hover:bg-white/5 hover:text-white"
           >
             <Settings size={19} strokeWidth={1.8} />

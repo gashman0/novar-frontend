@@ -1,6 +1,6 @@
 
 import { useQuery, useMutation, useQueryClient } from "@tanstack/react-query";
-
+import { AxiosError } from "axios";
 import {
   me,
   dashboard,
@@ -16,6 +16,11 @@ import {
   referralDashboard,
   submitWithdrawal,
   submitContactMessage,
+  updateProfile,
+  updateEmail,
+  requestEmailVerification,
+  verifyEmail,
+  changePassword,
 } from ".";
 
 import queryKeys from "../query-keys";
@@ -38,7 +43,16 @@ import type {
   SubmitWithdrawalPayload,
   SubmitWithdrawalResponse,
   SubmitContactPayload,
-  SubmitContactResponse
+  SubmitContactResponse,
+  UpdateProfilePayload,
+  UpdateProfileResponse,
+  UpdateEmailPayload,
+  UpdateEmailResponse,
+  RequestEmailVerificationResponse,
+  VerifyEmailPayload,
+  VerifyEmailResponse,
+  ChangePasswordPayload,
+  ChangePasswordResponse,
 } from "./types";
 
 export const useMe = () => {
@@ -251,5 +265,84 @@ export const useSubmitContactMessage = () => {
     SubmitContactPayload
   >({
     mutationFn: submitContactMessage,
+  });
+};
+
+// Update profile information
+export const useUpdateProfile = () => {
+  const queryClient = useQueryClient();
+
+  return useMutation<
+    UpdateProfileResponse,
+    AxiosError<{ message: string }>,
+    UpdateProfilePayload
+  >({
+    mutationFn: updateProfile,
+
+    onSuccess: async () => {
+      await queryClient.invalidateQueries({
+        queryKey: [queryKeys.users.getMe],
+      });
+    },
+  });
+};
+
+// Update email address
+export const useUpdateEmail = () => {
+  const queryClient = useQueryClient();
+
+  return useMutation<
+    UpdateEmailResponse,
+    AxiosError<{ message: string }>,
+    UpdateEmailPayload
+  >({
+    mutationFn: updateEmail,
+
+    onSuccess: async () => {
+      await queryClient.invalidateQueries({
+        queryKey: [queryKeys.users.getMe],
+      });
+    },
+  });
+};
+
+// Request email verification
+export const useRequestEmailVerification = () => {
+  return useMutation<
+    RequestEmailVerificationResponse,
+    AxiosError<{ message: string }>,
+    void
+  >({
+    mutationFn: requestEmailVerification,
+  });
+};
+
+// Verify email address
+export const useVerifyEmail = () => {
+  const queryClient = useQueryClient();
+
+  return useMutation<
+    VerifyEmailResponse,
+    AxiosError<{ message: string }>,
+    VerifyEmailPayload
+  >({
+    mutationFn: verifyEmail,
+
+    onSuccess: async () => {
+      await queryClient.invalidateQueries({
+        queryKey: [queryKeys.users.getMe],
+      });
+    },
+  });
+};
+
+// Change password
+export const useChangePassword = () => {
+  return useMutation<
+    ChangePasswordResponse,
+    AxiosError<{ message: string }>,
+    ChangePasswordPayload
+  >({
+    mutationFn: changePassword,
   });
 };

@@ -96,7 +96,7 @@ export default function Login() {
 
         <Link to="/" className="relative z-10 flex w-fit items-center gap-3">
           
-            <img src="/novar8 1.svg" alt="" className="w-10"/>
+            <img src="/whiteLogo.svg" alt="" className="w-10"/>
           
 
           <span className="text-xl font-extrabold tracking-[0.18em]">
@@ -194,7 +194,7 @@ export default function Login() {
                 I
               </div> */}
               <img
-                src="/novar2 7.svg"
+                src="/darkLogo.svg"
                 alt="InvestNovar Logo"
                 className="w-10 h-10"
               />

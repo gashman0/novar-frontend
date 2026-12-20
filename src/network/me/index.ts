@@ -1,11 +1,24 @@
 
 import api from "../../api/axios";
 import routes from "../routes";
-import type{ CreateInvestmentPayload, SubmitWithdrawalPayload, SubmitContactPayload } from "./types";
+import type{ 
+  CreateInvestmentPayload, 
+  SubmitWithdrawalPayload, 
+  SubmitContactPayload,
+  UpdateProfilePayload,
+  UpdateProfileResponse,
+  UpdateEmailPayload,
+  UpdateEmailResponse,
+  RequestEmailVerificationResponse,
+  VerifyEmailPayload,
+  VerifyEmailResponse,
+  ChangePasswordPayload,
+  ChangePasswordResponse,
+} from "./types";
 
 export const me = async () => {
   const response = await api.get(routes.dashboard.me);
-  return response.data;
+  return response.data.user;
 };
 
 export const dashboard = async () => {
@@ -118,6 +131,64 @@ export const submitContactMessage = async (
 ) => {
   const response = await api.post(
     routes.auth.contact,
+    payload
+  );
+
+  return response.data;
+};
+
+// Update personal information
+export const updateProfile = async (
+  payload: UpdateProfilePayload
+): Promise<UpdateProfileResponse> => {
+  const response = await api.patch(
+    routes.dashboard.updateProfile,
+    payload
+  );
+
+  return response.data;
+};
+
+// Change email address
+export const updateEmail = async (
+  payload: UpdateEmailPayload
+): Promise<UpdateEmailResponse> => {
+  const response = await api.patch(
+    routes.dashboard.updateEmail,
+    payload
+  );
+
+  return response.data;
+};
+
+// Request email verification OTP
+export const requestEmailVerification =
+  async (): Promise<RequestEmailVerificationResponse> => {
+    const response = await api.post(
+      routes.dashboard.requestEmailVerification
+    );
+
+    return response.data;
+  };
+
+// Verify email address
+export const verifyEmail = async (
+  payload: VerifyEmailPayload
+): Promise<VerifyEmailResponse> => {
+  const response = await api.post(
+    routes.dashboard.verifyEmail,
+    payload
+  );
+
+  return response.data;
+};
+
+// Change account password
+export const changePassword = async (
+  payload: ChangePasswordPayload
+): Promise<ChangePasswordResponse> => {
+  const response = await api.patch(
+    routes.dashboard.changePassword,
     payload
   );
 
