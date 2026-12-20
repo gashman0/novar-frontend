@@ -95,9 +95,9 @@ export default function Login() {
         {/* Logo */}
 
         <Link to="/" className="relative z-10 flex w-fit items-center gap-3">
-          <div className="flex h-16 w-22 items-center justify-center bg-[#FFFFFF] text-2xl font-black">
-            <img src="/novar2 7.svg" alt="" className="w-10"/>
-          </div>
+          
+            <img src="/novar8 1.svg" alt="" className="w-10"/>
+          
 
           <span className="text-xl font-extrabold tracking-[0.18em]">
             INVESTNOVAR
