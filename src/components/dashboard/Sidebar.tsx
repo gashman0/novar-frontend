@@ -145,29 +145,35 @@ const Sidebar = ({ isOpen, onClose }: SidebarProps) => {
           </nav>
         </div>
 
-        {/* Bottom navigation */}
-        <div className="space-y-2 border-t border-white/10 pt-5">
-          <button
-            type="button"
-            onClick={() => navigate('/dashboard/settings')}
-            className="flex w-full items-center gap-3 rounded-lg px-3 py-3 text-sm text-white/65 transition-colors hover:bg-white/5 hover:text-white"
-          >
-            <Settings size={19} strokeWidth={1.8} />
-            Settings
-          </button>
+{/* Bottom navigation */}
+<div className="space-y-2 border-t border-white/10 pt-5">
+  <NavLink
+    to="/dashboard/settings"
+    onClick={onClose}
+    className={({ isActive }) =>
+      `flex items-center gap-3 rounded-lg px-3 py-3 text-sm font-medium transition-all duration-200 ${
+        isActive
+          ? "bg-[#9B0F06] text-white"
+          : "text-white/65 hover:bg-white/5 hover:text-white"
+      }`
+    }
+  >
+    <Settings size={19} strokeWidth={1.8} />
+    Settings
+  </NavLink>
 
-          <button
-            type="button"
-            onClick={() => {
-              setIsLogoutModalOpen(true);
-              onClose();
-            }}
-            className="flex w-full items-center gap-3 rounded-lg px-3 py-3 text-sm text-white/65 transition-colors hover:bg-[#9B0F06]/10 hover:text-[#D53E0F]"
-          >
-            <LogOut size={19} strokeWidth={1.8} />
-            Sign out
-          </button>
-        </div>
+  <button
+    type="button"
+    onClick={() => {
+      setIsLogoutModalOpen(true);
+      onClose();
+    }}
+    className="flex w-full items-center gap-3 rounded-lg px-3 py-3 text-sm text-white/65 transition-colors hover:bg-[#9B0F06]/10 hover:text-[#D53E0F]"
+  >
+    <LogOut size={19} strokeWidth={1.8} />
+    Sign out
+  </button>
+</div>
       </aside>
 
       {/* Logout confirmation modal */}
