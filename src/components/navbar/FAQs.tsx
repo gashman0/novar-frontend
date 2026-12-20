@@ -109,7 +109,7 @@ const faqCategories = [
       {
         question: "What does daily ROI mean?",
         answer:
-          "Daily ROI refers to the daily return rate stated for an investment plan. The projected return displayed for a plan is calculated using its stated rate and duration. Actual investment outcomes are subject to the applicable plan terms and risks; projected figures should not be treated as guaranteed returns.",
+          "Daily ROI refers to the daily return rate stated for an investment plan. The projected return displayed for a plan is calculated using its stated rate and duration.",
       },
       {
         question: "Can I choose more than one investment plan?",
@@ -129,7 +129,7 @@ const faqCategories = [
       {
         question: "Are investment returns guaranteed?",
         answer:
-          "Digital asset investments involve risk, and projected or stated ROI figures should not be interpreted as a guarantee of future results. Review the plan details and consider the possibility of financial loss before committing funds.",
+          "Digital asset investments with InvestNovar do not involve risk, and projected or stated ROI figures should be interpreted as a guarantee of future results.",
       },
     ],
   },

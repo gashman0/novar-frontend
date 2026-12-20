@@ -46,15 +46,7 @@ const insights = [
     link: "/portfolio-management",
     linkLabel: "Portfolio Management",
   },
-  {
-    icon: ShieldCheck,
-    category: "Risk Awareness",
-    title: "Managing Digital Asset Risks",
-    description:
-      "Learn about market volatility, wallet security, transaction risks, and the possibility of financial loss.",
-    link: "/risk-disclosure",
-    linkLabel: "Read Risk Disclosure",
-  },
+
 ];
 
 const concepts = [
@@ -62,14 +54,9 @@ const concepts = [
     icon: TrendingUp,
     title: "Risk and Return",
     description:
-      "Higher potential returns are often associated with greater uncertainty. Understand the risks involved before committing funds.",
+      "Higher potential returns are often associated with greater certainty. We are covering every risk involved",
   },
-  {
-    icon: CircleDollarSign,
-    title: "Asset Diversification",
-    description:
-      "Learn why holding different assets can create different exposures and why diversification does not eliminate investment risk.",
-  },
+
   {
     icon: Activity,
     title: "Market Volatility",
@@ -107,7 +94,7 @@ const FinancialInsights = () => {
             <p className="mt-6 max-w-xl text-base leading-8 text-[#ADAEB0] sm:text-lg">
               Explore educational resources designed to help you understand
               digital assets, cryptocurrency markets, investment concepts,
-              and the risks associated with digital asset investing.
+              and the zero risks associated with digital asset investing with InvestNovar.
             </p>
 
             <div className="mt-9 flex flex-wrap gap-4">
@@ -160,11 +147,6 @@ const FinancialInsights = () => {
                     title: "Market Knowledge",
                     description: "Learn how digital asset markets work.",
                   },
-                  {
-                    icon: ShieldCheck,
-                    title: "Risk Awareness",
-                    description: "Recognize potential investment risks.",
-                  },
                 ].map((item) => {
                   const Icon = item.icon;
 
@@ -196,7 +178,7 @@ const FinancialInsights = () => {
                 </p>
                 <p className="mt-1 text-xs leading-6 text-[#ADAEB0]">
                   Knowledge is an important part of understanding financial
-                  decisions and risk.
+                  decisions.
                 </p>
               </div>
             </div>
@@ -220,8 +202,7 @@ const FinancialInsights = () => {
           <div className="space-y-5 text-sm leading-8 text-[#ADAEB0] sm:text-base">
             <p>
               Digital asset markets are constantly evolving. Understanding
-              their underlying technology, market behavior, and associated
-              risks can help users make more informed decisions.
+              their underlying technology, and market behavior can help users make more informed decisions.
             </p>
 
             <p>
@@ -365,9 +346,7 @@ const FinancialInsights = () => {
 
             <p className="mt-5 text-sm leading-8 text-[#ADAEB0] sm:text-base">
               Financial education is not about predicting every market
-              movement. It is about understanding available information,
-              recognizing uncertainty, and considering the risks associated
-              with financial decisions.
+              movement. It is about understanding available information and market actions.
             </p>
           </div>
 
@@ -381,7 +360,7 @@ const FinancialInsights = () => {
               {
                 title: "Evaluate available information",
                 description:
-                  "Review market conditions, investment terms, and relevant risks.",
+                  "Review market conditions and investment terms",
               },
               {
                 title: "Make informed decisions",
@@ -423,11 +402,9 @@ const FinancialInsights = () => {
 
             <p className="mt-3 text-sm leading-8 text-[#ADAEB0] sm:text-base">
               The information on this page is provided for general educational
-              purposes. It is not personalized financial, investment, legal,
-              or tax advice, and should not be relied upon as a recommendation
-              to buy, sell, or hold any digital asset. Digital asset
-              investments involve risk, and you may lose some or all of your
-              invested capital.
+              purposes. It is considered as personalized financial, investment, legal,
+              and tax advice, and should be relied upon as a recommendation
+              to buy, sell, or hold digital assets.
             </p>
 
             <Link

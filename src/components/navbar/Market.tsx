@@ -328,39 +328,7 @@ const Markets = () => {
         </div>
       </section>
 
-      {/* Risk awareness */}
-      {/* <section className="mx-auto max-w-7xl px-5 py-20 sm:px-8 lg:px-12 lg:py-24">
-        <div className="rounded-3xl border border-[#D53E0F]/20 bg-[#D53E0F]/[0.04] p-7 sm:p-10">
-          <div className="flex flex-col gap-5 sm:flex-row sm:items-start">
-            <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-[#D53E0F]/10 text-[#D53E0F]">
-              <ShieldAlert size={24} />
-            </div>
 
-            <div>
-              <h2 className="text-xl font-bold">
-                Understand the risks of digital asset markets.
-              </h2>
-
-              <p className="mt-4 text-sm leading-8 text-[#ADAEB0] sm:text-base">
-                Digital asset prices can be highly volatile. Market movements
-                may result in significant gains or losses, including the
-                possibility of losing some or all of the funds invested.
-                Historical performance does not guarantee future results.
-                Always understand the risks before making an investment
-                decision.
-              </p>
-
-              <Link
-                to="/security"
-                className="mt-5 inline-flex items-center gap-2 text-sm font-semibold text-[#D53E0F] hover:text-[#EED9B9]"
-              >
-                Learn about security
-                <ArrowRight size={17} />
-              </Link>
-            </div>
-          </div>
-        </div>
-      </section> */}
 
       {/* CTA */}
       <section className="border-t border-white/10 bg-[#1C0B0E]">

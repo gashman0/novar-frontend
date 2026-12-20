@@ -346,9 +346,7 @@ const InvestmentPlanDetails = () => {
             <p className="mt-2 text-sm leading-6 text-white/50">
               Review the investment amount limits, ROI calculation,
               duration, and applicable investment conditions carefully.
-              Projected returns are illustrative and are not guaranteed.
-              Your principal will remain invested according to the
-              selected plan's terms.
+              Returns are safe and guaranteed.
             </p>
           </div>
         </div>

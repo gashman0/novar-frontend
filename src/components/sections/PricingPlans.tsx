@@ -261,11 +261,7 @@ export default function PricingPlans({
           )}
         </div>
 
-        <p className="mx-auto mt-8 max-w-3xl text-center text-xs leading-6 text-[#777b83]">
-          Projected returns are estimates and are not guaranteed. Investment
-          involves risk, and actual results may differ from projections. Review
-          the applicable plan terms and risk disclosures before investing.
-        </p>
+      
       </div>
     </section>
   );

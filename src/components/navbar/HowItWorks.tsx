@@ -298,31 +298,6 @@ const HowItWorks = () => {
         </div>
       </section>
 
-      {/* Important information */}
-      {/* <section className="border-y border-white/10 bg-[#1C0B0E]">
-        <div className="mx-auto max-w-7xl px-5 py-14 sm:px-8 lg:px-12">
-          <div className="flex flex-col gap-5 rounded-2xl border border-[#D53E0F]/20 bg-[#D53E0F]/5 p-6 sm:flex-row sm:items-start sm:p-8">
-            <AlertTriangle
-              size={25}
-              className="shrink-0 text-[#D53E0F]"
-            />
-
-            <div>
-              <h3 className="font-semibold text-white">
-                Important investment information
-              </h3>
-
-              <p className="mt-3 text-sm leading-7 text-[#ADAEB0]">
-                Digital asset investments involve risk, including market
-                volatility and the possible loss of capital. Stated ROI figures
-                and projected outcomes are subject to the applicable plan
-                terms and should not be interpreted as a guarantee of future
-                results. Review all available information before investing.
-              </p>
-            </div>
-          </div>
-        </div>
-      </section> */}
 
       {/* CTA */}
       <section className="bg-[#1C0B0E]">

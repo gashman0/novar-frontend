@@ -55,12 +55,7 @@ const SignInHint = ({ children }: SignInHintProps) => {
 };
 
 const values = [
-  {
-    icon: ShieldCheck,
-    title: "Responsibility",
-    description:
-      "We believe financial decisions should be approached with care, clear information, and an understanding of the risks involved.",
-  },
+ 
   {
     icon: Eye,
     title: "Transparency",
@@ -244,12 +239,6 @@ const Company = () => {
               The platform gives users a place to review available investment
               plans, manage supported asset balances, monitor account activity,
               and access deposit and withdrawal features.
-            </p>
-
-            <p>
-              Our focus is on building an accessible and organized platform
-              experience while recognizing that digital asset investments
-              involve financial and market risks.
             </p>
           </div>
         </div>
