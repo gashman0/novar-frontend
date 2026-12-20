@@ -153,7 +153,7 @@ const Security: React.FC = () => {
             <p className="mt-4 text-sm leading-8 text-[#ADAEB0] sm:text-base">
               At InvestNovar, we want users to understand the importance
               of protecting their accounts, reviewing transaction details
-              and being aware of the risks associated with digital assets.
+              and being aware of the actions associated with digital assets.
             </p>
           </div>
 
@@ -411,8 +411,7 @@ const Security: React.FC = () => {
           </h2>
 
           <p className="mx-auto mt-5 max-w-2xl text-sm leading-7 text-[#ADAEB0] sm:text-base">
-            Explore the platform, understand the risks of digital assets
-            and take responsibility for protecting your account.
+            Explore the platform, understand the importance of investments and proceed
           </p>
 
           <div className="mt-9 flex flex-col justify-center gap-4 sm:flex-row">

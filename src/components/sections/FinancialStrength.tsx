@@ -66,13 +66,7 @@ const FinancialStrength: React.FC<FinancialStrengthProps> = ({
             {description}
           </p>
 
-          <div className="mt-9 flex items-center gap-3">
-            <span className="h-10 w-1 rounded-full bg-[#D53E0F]" />
-            <p className="max-w-md text-sm leading-6 text-white/80">
-              Understand what you're investing in, the terms that apply,
-              and the risks involved.
-            </p>
-          </div>
+          
         </div>
 
         {/* Information cards */}

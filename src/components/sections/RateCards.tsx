@@ -37,16 +37,7 @@ const defaultCards: RateCard[] = [
     linkLabel: "View your portfolio",
     href: "/portfolio",
   },
-  // {
-  //   intro: "Digital assets",
-  //   rate: "",
-  //   description: [
-  //     "Explore supported digital asset options and available features.",
-  //     "Review applicable terms, fees, and risks before participating.",
-  //   ],
-  //   linkLabel: "Explore digital assets",
-  //   href: "/digital-assets",
-  // },
+
 ];
 
 const RateCards: React.FC<RateCardsProps> = ({
@@ -148,11 +139,7 @@ const RateCards: React.FC<RateCardsProps> = ({
           ))}
         </div>
 
-        <p className="mt-8 text-xs leading-6 text-[#777d87]">
-          Investment products and services may involve risk. Review the
-          relevant product information, fees, and terms before making
-          investment decisions.
-        </p>
+        
       </div>
     </section>
   );

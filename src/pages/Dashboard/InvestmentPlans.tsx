@@ -246,7 +246,7 @@ const InvestmentPlans = () => {
           *Projected ROI is illustrative and calculated using the displayed
           daily rate multiplied by the plan duration. Actual investment
           terms, eligibility and returns must be confirmed before investing.
-          Cryptocurrency investments involve risk.
+        
         </p>
       </section>
 

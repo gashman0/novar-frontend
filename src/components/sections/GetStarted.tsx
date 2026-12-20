@@ -76,10 +76,7 @@ const GetStarted: React.FC<GetStartedProps> = ({
           )}
         </div>
 
-        <p className="mt-6 text-xs leading-6 text-[#777d87]">
-          Investment opportunities involve risk. Review all relevant
-          information and terms before making a decision.
-        </p>
+        
       </div>
     </section>
   );

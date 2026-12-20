@@ -98,16 +98,7 @@ const sections = [
       "You should review any applicable charges before confirming a transaction.",
     ],
   },
-  {
-    id: "risks",
-    title: "10. Investment and Digital Asset Risks",
-    paragraphs: [
-      "Digital assets and cryptocurrency-related investments involve substantial risks. Prices can fluctuate significantly, and users may lose some or all of the funds committed.",
-      "Blockchain transactions may be irreversible, and network congestion, technical issues, security incidents, or other events may affect transaction processing.",
-      "You should understand the risks associated with digital assets and carefully consider your financial circumstances before using investment features.",
-      "Please read our Risk Disclosure page before making an investment decision.",
-    ],
-  },
+
   {
     id: "prohibited",
     title: "11. Prohibited Activities",
@@ -211,14 +202,7 @@ const TermsOfService = () => {
         <div className="flex gap-4 rounded-2xl border border-[#D53E0F]/20 bg-[#D53E0F]/[0.04] p-5 sm:p-6">
           <AlertTriangle className="shrink-0 text-[#D53E0F]" size={23} />
 
-          <div>
-            <h2 className="font-semibold">Important information</h2>
-            <p className="mt-2 text-sm leading-7 text-[#ADAEB0]">
-              Digital asset services involve risk. Please review these Terms
-              alongside the Risk Disclosure and Privacy Policy before using
-              the platform.
-            </p>
-          </div>
+      
         </div>
       </section>
 
@@ -240,11 +224,7 @@ const TermsOfService = () => {
             title: "Investment Terms",
             description: "Review the conditions of every investment plan.",
           },
-          {
-            icon: ShieldCheck,
-            title: "Risk Awareness",
-            description: "Understand the risks before committing funds.",
-          },
+      
         ].map((item) => {
           const Icon = item.icon;
 
