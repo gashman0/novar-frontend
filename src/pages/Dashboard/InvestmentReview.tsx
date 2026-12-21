@@ -185,7 +185,10 @@ const InvestmentReview = () => {
     Boolean(selectedAsset) &&
     validAmount &&
     amount >= (plan?.minInvestment ?? Infinity) &&
-    amount <= (plan?.maxInvestment ?? 0) &&
+    (
+      plan?.maxInvestment === null ||
+      amount <= (plan?.maxInvestment ?? 0)
+    ) &&
     assetPrice > 0 &&
     Number.isFinite(assetPrice) &&
     cryptoBalance > 0 &&

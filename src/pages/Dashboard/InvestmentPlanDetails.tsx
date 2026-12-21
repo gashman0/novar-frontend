@@ -20,6 +20,9 @@ const formatCurrency = (amount: number) =>
     maximumFractionDigits: 2,
   }).format(amount);
 
+const formatInvestmentMaximum = (amount: number | null) =>
+  amount === null ? "Unlimited" : formatCurrency(amount);
+
 const InvestmentPlanDetails = () => {
   const navigate = useNavigate();
   const [searchParams] = useSearchParams();
@@ -210,7 +213,7 @@ const InvestmentPlanDetails = () => {
             </div>
 
             <h4 className="mt-3 text-2xl font-semibold">
-              {formatCurrency(plan.maxInvestment)}
+              {formatInvestmentMaximum(plan.maxInvestment)}
             </h4>
           </div>
 
