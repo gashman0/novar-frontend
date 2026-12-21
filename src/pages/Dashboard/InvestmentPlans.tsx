@@ -17,6 +17,9 @@ const formatCurrency = (amount: number) =>
     maximumFractionDigits: 0,
   }).format(amount);
 
+const formatInvestmentMaximum = (amount: number | null) =>
+  amount === null ? "Unlimited" : formatCurrency(amount);
+
 const InvestmentPlans = () => {
   const navigate = useNavigate();
 
@@ -177,7 +180,7 @@ const InvestmentPlans = () => {
                     </span>
 
                     <span className="text-sm font-medium">
-                      {formatCurrency(plan.maxInvestment)}
+                      {formatInvestmentMaximum(plan.maxInvestment)}
                     </span>
                   </div>
 

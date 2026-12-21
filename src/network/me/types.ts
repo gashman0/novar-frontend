@@ -123,7 +123,7 @@ export interface InvestmentPlan {
   name: string;
   description: string;
   minInvestment: number;
-  maxInvestment: number;
+  maxInvestment: number | null;
   dailyRoi: number;
   durationDays: number;
   features: string[];

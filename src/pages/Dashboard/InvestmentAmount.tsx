@@ -33,6 +33,9 @@ const formatCurrency = (amount: number) =>
     maximumFractionDigits: 2,
   }).format(amount);
 
+const formatInvestmentMaximum = (amount: number | null) =>
+  amount === null ? "Unlimited" : formatCurrency(amount);
+
 const formatCrypto = (amount: number) =>
   new Intl.NumberFormat("en-US", {
     minimumFractionDigits: 0,
@@ -190,7 +193,10 @@ const InvestmentAmount = () => {
       )}.`;
     }
 
-    if (investmentAmount > plan.maxInvestment) {
+    if (
+      plan.maxInvestment !== null &&
+      investmentAmount > plan.maxInvestment
+    ) {
       return `Maximum investment for this plan is ${formatCurrency(
         plan.maxInvestment
       )}.`;
@@ -581,7 +587,7 @@ const InvestmentAmount = () => {
             </span>
 
             <span>
-              Maximum: {formatCurrency(plan.maxInvestment)}
+              Maximum: {formatInvestmentMaximum(plan.maxInvestment)}
             </span>
           </div>
 
@@ -637,7 +643,7 @@ const InvestmentAmount = () => {
               const suggestedAmount =
                 Math.round(
                   Math.min(
-                    plan.maxInvestment,
+                    plan.maxInvestment ?? selectedAssetValue,
                     selectedAssetValue
                   ) *
                     percentage *
