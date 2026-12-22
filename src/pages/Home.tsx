@@ -16,6 +16,7 @@ import Reviews from "../components/sections/Reviews";
 import Disclosures from "../components/sections/Disclosures";
 import LegalNotice from "../components/sections/LegalNotice";
 import Footer from "../components/sections/Footer";
+import VideoSection from "../components/sections/VideoSection";
 import ScrollToHash from "../components/config/ScrollToHash";
 
 const Home = () => {
@@ -51,6 +52,7 @@ const Home = () => {
       )}
 
       <Hero />
+      <VideoSection />
 
       <HeroBackdrop>
         <img
