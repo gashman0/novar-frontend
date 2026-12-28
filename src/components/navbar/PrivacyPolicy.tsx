@@ -174,9 +174,7 @@ const PrivacyPolicy = () => {
             when you interact with our platform.
           </p>
 
-          <p className="mt-8 text-sm text-[#ADAEB0]">
-            Effective date: [Insert effective date]
-          </p>
+         
         </div>
       </section>
 
