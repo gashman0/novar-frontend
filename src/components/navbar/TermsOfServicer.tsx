@@ -191,9 +191,9 @@ const TermsOfService = () => {
             governing your access to and use of the InvestNovar platform.
           </p>
 
-          <p className="mt-8 text-sm text-[#ADAEB0]">
+          {/* <p className="mt-8 text-sm text-[#ADAEB0]">
             Effective date: [Insert effective date]
-          </p>
+          </p> */}
         </div>
       </section>
 

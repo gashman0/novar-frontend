@@ -159,9 +159,9 @@ const RiskDisclosure = () => {
             associated with digital asset services.
           </p>
 
-          <p className="mt-8 text-sm text-[#ADAEB0]">
+          {/* <p className="mt-8 text-sm text-[#ADAEB0]">
             Effective date: [Insert effective date]
-          </p>
+          </p> */}
         </div>
       </section>
 
