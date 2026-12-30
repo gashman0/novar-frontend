@@ -45,3 +45,6 @@ Thumbs.db
 *.tmp
 *.swp
 *.swo
+.vercel
+.env*
+.env.local

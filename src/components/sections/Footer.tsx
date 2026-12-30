@@ -57,7 +57,7 @@ const Footer: React.FC<FooterProps> = ({
   companyName = "InvestNovar",
   description = "A modern platform for exploring investment opportunities and managing your financial journey with clarity.",
   groups = defaultGroups,
-  logoSrc = "/novar8 1.svg",
+  logoSrc = "/whiteLogo.svg",
   className = "",
 }) => {
   return (
